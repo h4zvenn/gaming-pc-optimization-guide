@@ -1,15 +1,22 @@
+<p align="center">
+  <img src="site/assets/img/favicon.svg" alt="Trionix Gaming logo" width="80" height="80">
+</p>
 
-# Trionix Gaming — Windows 11 Gaming Optimization Guide (2026)
+<h1 align="center">Trionix Gaming</h1>
+
+<p align="center">Evidence-based Windows 11 optimization, diagnostics and benchmarks.</p>
+
+<p align="center">
+  <a href="https://h4zvenn.github.io/trionix-gaming/">Read the guide</a> ·
+  <a href="https://discord.com/invite/U7uGQzK48F">Discord</a> ·
+  <a href="https://github.com/h4zvenn/trionix-gaming/issues">Issues</a>
+</p>
 
 > **Trionix ecosystem.** Evidence-based PC gaming documentation and benchmark resources. Trionix Gaming uses the new repository and Pages path. Existing page routes are retained, but old Pages URLs may no longer resolve. Trionix Control is a related Windows diagnostics project currently in private development, not a guarantee of higher FPS. The guide remains independently usable.
 
 **Less guesswork. More consistent gameplay.**
 
 A practical, evidence-based approach to optimizing Windows 11 and PC gaming performance. No miracle tweaks, no universal presets — just changes you can **test, understand, and reverse**.
-
-[![Main Guide](https://img.shields.io/badge/MAIN_GUIDE-2563EB?style=for-the-badge)](https://h4zvenn.github.io/trionix-gaming/docs/ultimate-pc-gaming-guide-2026.html)
-[![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge)](https://discord.com/invite/U7uGQzK48F)
-[![Issues](https://img.shields.io/badge/ISSUES-DC2626?style=for-the-badge)](https://github.com/h4zvenn/trionix-gaming/issues)
 
 ---
 
