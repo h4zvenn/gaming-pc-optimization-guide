@@ -69,3 +69,5 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: python3 -m unittest discover -s studio/tests -v
       - run: node --check studio/app.js
+      - run: node --check studio/blocks.js
+      - run: node studio/tests/test_blocks.cjs

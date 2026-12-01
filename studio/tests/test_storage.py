@@ -1,7 +1,8 @@
+import base64
 import tempfile
 import unittest
 from pathlib import Path
-from studio.server import catalog, load, save
+from studio.server import catalog, load, save, upload_media, read_media
 
 class StudioTests(unittest.TestCase):
     def test_roundtrip_conflict_and_path(self):
@@ -30,3 +31,18 @@ class StudioTests(unittest.TestCase):
             p.write_text("invalid",encoding="utf-8")
             with self.assertRaises(ValueError):
                 load(root,"_ru/test.md")
+
+    def test_media_storage_and_rejection(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            raw=base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a0uUAAAAASUVORK5CYII=")
+            encoded=base64.b64encode(raw).decode()
+            first=upload_media(root,encoded)
+            self.assertEqual(first,upload_media(root,encoded))
+            self.assertEqual(read_media(root,first["name"]),(raw,"image/png"))
+            with self.assertRaises(ValueError):
+                upload_media(root,base64.b64encode(b"<svg></svg>").decode())
+            with self.assertRaises(ValueError):
+                read_media(root,"../../README.md")
+            with self.assertRaises(ValueError):
+                upload_media(root,"!!!")
