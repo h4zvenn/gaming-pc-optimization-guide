@@ -32,4 +32,4 @@ Choose a resource for your task. Markdown pages provide instructions or workshee
 3. Copy the benchmark worksheet and record a baseline.
 4. Apply one documented change, repeat the measurements, and keep or revert it.
 
-Resources use the [repository license](https://raw.githubusercontent.com/h4zvenn/gaming-pc-optimization-guide/main/LICENSE). Read each resource's limitations before use.
+Resources use the [repository license]({{ site.data.links.license }}). Read each resource's limitations before use.

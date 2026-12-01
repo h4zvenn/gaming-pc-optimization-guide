@@ -226,6 +226,8 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
+- Prepare migration to Trionix Gaming with updated Pages base path, repository links, branding and CI paths. Existing page permalinks remain unchanged.
+
 ### Added
 
 - Added an English and Russian Ryzen 7 9800X3D BIOS guide and organized CS2 into a performance guide with separate bilingual pages for Trust Factor and CFG setup. Existing article and download URLs remain available.

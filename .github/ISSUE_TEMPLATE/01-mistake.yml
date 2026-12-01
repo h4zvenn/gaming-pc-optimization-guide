@@ -27,7 +27,7 @@ body:
     attributes:
       label: Page or file
       description: Link to the page on the site, or the file path in the repository.
-      placeholder: https://h4zvenn.github.io/gaming-pc-optimization-guide/docs/06-gpu-settings.html
+      placeholder: https://h4zvenn.github.io/trionix-gaming/docs/06-gpu-settings.html
     validations:
       required: true
 

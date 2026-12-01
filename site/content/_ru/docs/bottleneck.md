@@ -11,7 +11,7 @@ permalink: /ru/docs/02-find-the-bottleneck.html
 
 > **Status:** Translation complete.  
 > The authoritative English version is available here:  
-> [Find the Bottleneck](https://h4zvenn.github.io/gaming-pc-optimization-guide/docs/02-find-the-bottleneck.html)
+> [Find the Bottleneck]({{ '/docs/02-find-the-bottleneck.html' | relative_url }})
 
 ## Что вы узнаете
 
