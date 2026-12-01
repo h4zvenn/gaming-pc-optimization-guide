@@ -37,7 +37,7 @@ Existing Markdown sections are retained as source, not automatically converted t
 .\studio\Verify.ps1
 ```
 
-Review the Git diff and new files. Stage only reviewed content and images on a dedicated branch, commit and open a pull request. Require CI and human review before merging to main. Pages deployment uses the existing workflow. Studio does not execute publishing commands or push automatically.
+Review the Git diff and new files. Stage only reviewed content and images on a dedicated branch, commit and open a pull request. Require CI and human review before merging to main. Pages deployment uses the existing workflow. After the Studio PR is merged, create a dedicated `content/` branch from current main, stage and commit reviewed files, then use `./studio/Publish-Content.ps1 -Title 'Update guides'`. The helper requires a clean working tree, runs verification and asks for explicit confirmation before pushing the current content branch and opening a draft PR. It does not merge or deploy. Studio itself does not execute publishing commands.
 
 ## Acceptance
 
