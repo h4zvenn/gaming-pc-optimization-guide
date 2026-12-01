@@ -1,15 +1,15 @@
 
 # Trionix Gaming — Windows 11 Gaming Optimization Guide (2026)
 
-> **Trionix ecosystem.** Evidence-based PC gaming documentation and benchmark resources. The current repository name and public GitHub Pages URLs remain unchanged until a publishing migration is planned and validated. Trionix Control is a related Windows diagnostics project currently in private development, not a guarantee of higher FPS. The guide remains independently usable.
+> **Trionix ecosystem.** Evidence-based PC gaming documentation and benchmark resources. The guide is moving to the Trionix Gaming repository and Pages path. Existing page routes are retained, but old Pages URLs may no longer resolve. Trionix Control is a related Windows diagnostics project currently in private development, not a guarantee of higher FPS. The guide remains independently usable.
 
 **Less guesswork. More consistent gameplay.**
 
 A practical, evidence-based approach to optimizing Windows 11 and PC gaming performance. No miracle tweaks, no universal presets — just changes you can **test, understand, and reverse**.
 
-[![Main Guide](https://img.shields.io/badge/MAIN_GUIDE-2563EB?style=for-the-badge)](https://h4zvenn.github.io/gaming-pc-optimization-guide/docs/ultimate-pc-gaming-guide-2026.html)
+[![Main Guide](https://img.shields.io/badge/MAIN_GUIDE-2563EB?style=for-the-badge)](https://h4zvenn.github.io/trionix-gaming/docs/ultimate-pc-gaming-guide-2026.html)
 [![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge)](https://discord.com/invite/U7uGQzK48F)
-[![Issues](https://img.shields.io/badge/ISSUES-DC2626?style=for-the-badge)](https://github.com/h4zvenn/gaming-pc-optimization-guide/issues)
+[![Issues](https://img.shields.io/badge/ISSUES-DC2626?style=for-the-badge)](https://github.com/h4zvenn/trionix-gaming/issues)
 
 ---
 
@@ -33,7 +33,7 @@ The process is simple: **Measure → Diagnose → Change → Compare → Keep or
 
 ## Help improve the guide
 
-Found an outdated recommendation, a broken link, or a result worth sharing? [Open an issue](https://github.com/h4zvenn/gaming-pc-optimization-guide/issues).
+Found an outdated recommendation, a broken link, or a result worth sharing? [Open an issue](https://github.com/h4zvenn/trionix-gaming/issues).
 
 Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 

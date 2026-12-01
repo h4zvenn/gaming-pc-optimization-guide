@@ -44,8 +44,8 @@ jobs:
 
       - name: Prepare site for root-relative links
         run: |
-          mkdir -p site-check/gaming-pc-optimization-guide
-          cp -a _site/. site-check/gaming-pc-optimization-guide/
+          mkdir -p site-check/trionix-gaming
+          cp -a _site/. site-check/trionix-gaming/
 
 
       - name: Check links
@@ -60,9 +60,9 @@ jobs:
             --offline
             --root-dir ./site-check
             --index-files index.html
-            --remap "^https://h4zvenn\\.github\\.io/gaming-pc-optimization-guide/ file://${{ github.workspace }}/site-check/gaming-pc-optimization-guide/"
+            --remap "^https://h4zvenn\\.github\\.io/trionix-gaming/ file://${{ github.workspace }}/site-check/trionix-gaming/"
             --max-concurrency 4
-            './site-check/gaming-pc-optimization-guide/**/*.html'
+            './site-check/trionix-gaming/**/*.html'
 
 
       - name: Upload link-check report
