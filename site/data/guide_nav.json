@@ -2,7 +2,8 @@
   {
     "id": "start",
     "en": "Start here",
-    "ru": "Начни здесь",
+    "ru": "Начало",
+    "icon": "·",
     "items": [
       {
         "key": "start-here",
@@ -18,24 +19,44 @@
         "key": "find-the-bottleneck",
         "en": "3. Find the cause",
         "ru": "3. Найди причину"
-      },
-      {
-        "key": "benchmark-templates",
-        "en": "4. Compare results",
-        "ru": "4. Сравни результат"
       }
-    ],
-    "icon": "🧭"
+    ]
   },
   {
-    "id": "diagnosis",
-    "en": "Find a problem",
-    "ru": "Найти проблему",
+    "id": "hardware",
+    "en": "BIOS & Hardware",
+    "ru": "BIOS и оборудование",
+    "icon": "·",
     "items": [
       {
-        "key": "troubleshooting-decision-trees",
-        "en": "Crashes & freezes",
-        "ru": "Вылеты и зависания"
+        "key": "hardware-guides",
+        "en": "Choose CPU / GPU",
+        "ru": "Выбрать CPU / GPU"
+      },
+      {
+        "key": "bios-and-hardware",
+        "en": "BIOS & memory",
+        "ru": "BIOS и память"
+      },
+      {
+        "key": "hardware-amd",
+        "en": "AMD CPU & GPU",
+        "ru": "CPU и GPU AMD"
+      },
+      {
+        "key": "hardware-9800x3d",
+        "en": "Ryzen 9800X3D tuning",
+        "ru": "Настройка Ryzen 9800X3D"
+      },
+      {
+        "key": "hardware-intel",
+        "en": "Intel CPU & GPU",
+        "ru": "CPU и GPU Intel"
+      },
+      {
+        "key": "hardware-nvidia",
+        "en": "NVIDIA GPU",
+        "ru": "Видеокарта NVIDIA"
       },
       {
         "key": "temperatures-stability",
@@ -43,22 +64,27 @@
         "ru": "Нагрев и стабильность"
       },
       {
-        "key": "network-and-wifi",
-        "en": "Ping & Wi-Fi",
-        "ru": "Пинг и Wi-Fi"
+        "key": "overclocking-and-undervolting",
+        "en": "Clocks & voltage",
+        "ru": "Частоты и напряжение"
       },
       {
-        "key": "powershell-diagnostics",
-        "en": "PC diagnostics",
-        "ru": "Диагностика ПК"
+        "key": "laptops-and-handhelds",
+        "en": "Laptops",
+        "ru": "Ноутбуки"
+      },
+      {
+        "key": "common-builds-quick-cards",
+        "en": "Example PC builds",
+        "ru": "Примеры сборок"
       }
-    ],
-    "icon": "🔎"
+    ]
   },
   {
-    "id": "settings",
-    "en": "Adjust settings",
-    "ru": "Настроить ПК",
+    "id": "windows",
+    "en": "Windows",
+    "ru": "Windows",
+    "icon": "·",
     "items": [
       {
         "key": "windows-11",
@@ -69,11 +95,6 @@
         "key": "drivers-and-updates",
         "en": "Drivers",
         "ru": "Драйверы"
-      },
-      {
-        "key": "gpu-settings",
-        "en": "Graphics & display",
-        "ru": "Графика и экран"
       },
       {
         "key": "background-apps",
@@ -96,27 +117,69 @@
         "ru": "Защита Windows"
       },
       {
-        "key": "bios-and-hardware",
-        "en": "BIOS & memory",
-        "ru": "BIOS и память"
-      },
-      {
-        "key": "laptops-and-handhelds",
-        "en": "Laptops",
-        "ru": "Ноутбуки"
-      },
-      {
-        "key": "streaming-and-capture",
-        "en": "Recording & streams",
-        "ru": "Запись и стримы"
+        "key": "windows-10-legacy",
+        "en": "Windows 10",
+        "ru": "Windows 10"
       }
-    ],
-    "icon": "⚙️"
+    ]
+  },
+  {
+    "id": "graphics",
+    "en": "Graphics",
+    "ru": "Графика",
+    "icon": "·",
+    "items": [
+      {
+        "key": "gpu-settings",
+        "en": "Graphics & display",
+        "ru": "Графика и экран"
+      }
+    ]
+  },
+  {
+    "id": "display",
+    "en": "Display",
+    "ru": "Мониторы",
+    "icon": "·",
+    "items": [
+      {
+        "key": "display-basics",
+        "en": "Refresh rate, VRR & HDR",
+        "ru": "Герцовка, VRR и HDR"
+      }
+    ]
+  },
+  {
+    "id": "gaming-gear",
+    "en": "Gaming Gear",
+    "ru": "Игровые устройства",
+    "icon": "·",
+    "items": [
+      {
+        "key": "gaming-gear",
+        "en": "Mouse, keyboard & audio",
+        "ru": "Мышь, клавиатура и звук"
+      }
+    ]
+  },
+  {
+    "id": "network",
+    "en": "Network",
+    "ru": "Сеть",
+    "icon": "·",
+    "items": [
+      {
+        "key": "network-and-wifi",
+        "en": "Ping & Wi-Fi",
+        "ru": "Пинг и Wi-Fi"
+      }
+    ]
   },
   {
     "id": "games",
-    "en": "Set up a game",
-    "ru": "Настроить игру",
+    "en": "Games",
+    "ru": "Игры",
+    "icon": "·",
     "items": [
       {
         "key": "game-guides",
@@ -148,84 +211,77 @@
         "en": "World of Tanks",
         "ru": "World of Tanks"
       }
-    ],
-    "icon": "🎮"
+    ]
   },
   {
-    "id": "hardware",
-    "en": "Choose hardware",
-    "ru": "Моё оборудование",
+    "id": "diagnosis",
+    "en": "Troubleshooting",
+    "ru": "Решение проблем",
+    "icon": "·",
     "items": [
       {
-        "key": "hardware-guides",
-        "en": "Choose CPU / GPU",
-        "ru": "Выбрать CPU / GPU"
-      },
-      {
-        "key": "hardware-amd",
-        "en": "AMD CPU & GPU",
-        "ru": "CPU и GPU AMD"
-      },
-      {
-        "key": "hardware-9800x3d",
-        "en": "Ryzen 9800X3D tuning",
-        "ru": "Настройка Ryzen 9800X3D"
-      },
-      {
-        "key": "hardware-intel",
-        "en": "Intel CPU & GPU",
-        "ru": "CPU и GPU Intel"
-      },
-      {
-        "key": "hardware-nvidia",
-        "en": "NVIDIA GPU",
-        "ru": "Видеокарта NVIDIA"
-      }
-    ],
-    "icon": "🖥️"
-  },
-  {
-    "id": "advanced",
-    "en": "Optional tuning",
-    "ru": "Дополнительно",
-    "items": [
-      {
-        "key": "quick-start-presets",
-        "en": "Settings checklists",
-        "ru": "Чек-листы настроек"
-      },
-      {
-        "key": "safe-optimization-playbook",
-        "en": "Step-by-step tweaks",
-        "ru": "Изменения по шагам"
-      },
-      {
-        "key": "overclocking-and-undervolting",
-        "en": "Clocks & voltage",
-        "ru": "Частоты и напряжение"
-      },
-      {
-        "key": "windows-10-legacy",
-        "en": "Windows 10",
-        "ru": "Windows 10"
-      }
-    ],
-    "icon": "🛠️"
-  },
-  {
-    "id": "reference",
-    "en": "Reference",
-    "ru": "Справка",
-    "items": [
-      {
-        "key": "ultimate-pc-gaming-guide-2026",
-        "en": "How optimization works",
-        "ru": "Как работает оптимизация"
+        "key": "troubleshooting-decision-trees",
+        "en": "Crashes & freezes",
+        "ru": "Вылеты и зависания"
       },
       {
         "key": "what-not-to-do",
         "en": "Mistakes to avoid",
         "ru": "Опасные советы"
+      }
+    ]
+  },
+  {
+    "id": "benchmarks",
+    "en": "Benchmarks",
+    "ru": "Тестирование",
+    "icon": "·",
+    "items": [
+      {
+        "key": "benchmark-templates",
+        "en": "4. Compare results",
+        "ru": "4. Сравни результат"
+      },
+      {
+        "key": "methodology",
+        "en": "Testing method",
+        "ru": "Методика тестов"
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "en": "Tools",
+    "ru": "Инструменты",
+    "icon": "·",
+    "items": [
+      {
+        "key": "powershell-diagnostics",
+        "en": "PC diagnostics",
+        "ru": "Диагностика ПК"
+      },
+      {
+        "key": "system-tools",
+        "en": "Diagnostic tools",
+        "ru": "Утилиты диагностики"
+      },
+      {
+        "key": "optimization-tools-evidence",
+        "en": "Tool claims",
+        "ru": "Обещания утилит"
+      }
+    ]
+  },
+  {
+    "id": "reference",
+    "en": "Knowledge Base",
+    "ru": "База знаний",
+    "icon": "·",
+    "items": [
+      {
+        "key": "ultimate-pc-gaming-guide-2026",
+        "en": "How optimization works",
+        "ru": "Как работает оптимизация"
       },
       {
         "key": "faq",
@@ -238,31 +294,25 @@
         "ru": "Термины"
       },
       {
-        "key": "methodology",
-        "en": "Testing method",
-        "ru": "Методика тестов"
-      },
-      {
         "key": "sources",
         "en": "Sources",
         "ru": "Источники"
       },
       {
-        "key": "optimization-tools-evidence",
-        "en": "Tool claims",
-        "ru": "Обещания утилит"
+        "key": "quick-start-presets",
+        "en": "Settings checklists",
+        "ru": "Чек-листы настроек"
       },
       {
-        "key": "system-tools",
-        "en": "Diagnostic tools",
-        "ru": "Утилиты диагностики"
+        "key": "safe-optimization-playbook",
+        "en": "Step-by-step tweaks",
+        "ru": "Изменения по шагам"
       },
       {
-        "key": "common-builds-quick-cards",
-        "en": "Example PC builds",
-        "ru": "Примеры сборок"
+        "key": "streaming-and-capture",
+        "en": "Recording & streams",
+        "ru": "Запись и стримы"
       }
-    ],
-    "icon": "📖"
+    ]
   }
 ]
