@@ -13,7 +13,6 @@
 {% assign copied_label = 'Copied' %}
 {% assign copy_failed_label = 'Copy failed' %}
 {% assign issues_label = 'Report an issue' %}
-{% assign discussions_label = 'Discussions' %}
 {% assign footer_text = 'Find the bottleneck. Change one setting. Measure the result.' %}
 {% assign breadcrumb_section = 'Guides' %}
 {% assign breadcrumb_section_url = '/docs/' %}
@@ -30,7 +29,6 @@
 {% assign copied_label = 'Скопировано' %}
 {% assign copy_failed_label = 'Не удалось скопировать' %}
 {% assign issues_label = 'Сообщить об ошибке' %}
-{% assign discussions_label = 'Обсуждения' %}
 {% assign footer_text = 'Найди узкое место. Измени одну настройку. Измерь результат.' %}
 {% assign breadcrumb_section = 'Руководства' %}
 {% assign breadcrumb_section_url = '/ru/docs/' %}
@@ -152,8 +150,8 @@
       <p>{{ footer_text }}</p>
       <p>{{ site_name | escape }} · MIT License</p>
       <div class="footer-links">
-        <a href="https://github.com/h4zvenn/trionix-gaming">GitHub</a>
-        <a href="https://github.com/h4zvenn/trionix-gaming/issues">{{ issues_label }}</a>
+        <a href="{{ site.data.links.repository | escape }}">GitHub</a>
+        <a href="{{ site.data.links.issues | escape }}">{{ issues_label }}</a>
       </div>
     </div>
   </footer>

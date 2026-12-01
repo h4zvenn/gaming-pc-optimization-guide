@@ -1,7 +1,7 @@
 
 # Trionix Gaming — Windows 11 Gaming Optimization Guide (2026)
 
-> **Trionix ecosystem.** Evidence-based PC gaming documentation and benchmark resources. The guide is moving to the Trionix Gaming repository and Pages path. Existing page routes are retained, but old Pages URLs may no longer resolve. Trionix Control is a related Windows diagnostics project currently in private development, not a guarantee of higher FPS. The guide remains independently usable.
+> **Trionix ecosystem.** Evidence-based PC gaming documentation and benchmark resources. Trionix Gaming uses the new repository and Pages path. Existing page routes are retained, but old Pages URLs may no longer resolve. Trionix Control is a related Windows diagnostics project currently in private development, not a guarantee of higher FPS. The guide remains independently usable.
 
 **Less guesswork. More consistent gameplay.**
 
