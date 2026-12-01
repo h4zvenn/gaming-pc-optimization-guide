@@ -1,5 +1,7 @@
 
-# Windows 11 Gaming Optimization Guide (2026)
+# Trionix Gaming — Windows 11 Gaming Optimization Guide (2026)
+
+> **Trionix ecosystem.** Evidence-based PC gaming documentation and benchmark resources. The current repository name and public GitHub Pages URLs remain unchanged until a publishing migration is planned and validated. [Trionix Control](https://github.com/h4zvenn/trionix-control) is a related Windows diagnostics project, not a guarantee of higher FPS. The guide remains independently usable.
 
 **Less guesswork. More consistent gameplay.**
 
