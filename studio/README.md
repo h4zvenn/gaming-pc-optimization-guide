@@ -1,26 +1,52 @@
-# Gaming Studio — 2.0.0-beta.1
+# Gaming Studio — 2.0.0 release candidate
 
-Run from the repository root with Python 3.10 or later:
+This is a candidate pending CI and Windows browser acceptance, not a stable release.
+
+## Start
+
+Requires Python 3.10 or later. Node is needed for editor tests; Ruby and Bundler are needed for the real Jekyll preview.
 
 ```powershell
 python studio/server.py
 ```
 
-Open `http://127.0.0.1:8790` in a browser. Select EN or RU articles, edit Markdown sections, reorder, add or remove a section, inspect the combined Markdown and save locally. YAML front matter and permalinks are read-only. Review changes with `git diff` and use the existing Jekyll build and pull-request workflow. No automatic publication, command execution or Git writes.
+Open `http://127.0.0.1:8790`. Use a separate terminal for the public-site preview:
 
-The server binds to loopback only; do not expose it through a proxy or LAN. Use one editor instance and avoid simultaneous external edits. A revision check detects changes made before save; it is not a cross-process locking protocol. The Markdown preview is source text, not the rendered public site. New blocks have dedicated forms for text, heading, settings, warnings, code, tables and images. Drag handles and keyboard-accessible arrow buttons reorder blocks. Existing Markdown is kept as raw sections. Structured blocks saved in this browser are cached by article revision in localStorage. If the Markdown changes externally, the browser cache is missing or full, or a different browser is used, Studio falls back to Markdown sections without overwriting content. Markdown remains the source of truth. The media library stores PNG, JPEG and WebP by content hash, up to 5 MiB; image signatures are checked, not fully decoded. Uploads are saved immediately and may remain unreferenced if the article is discarded. Review media and Git diff before publication. Existing articles are retained without migration.
+```powershell
+bundle install
+.\studio\Start-Preview.ps1
+```
 
-## Page and navigation management
+The preview opens from the Studio sidebar; Jekyll rebuilds saved source files. It does not preview unsaved blocks. Keep both services on loopback. Do not expose them on a network or through a proxy.
 
-Create new English or Russian articles using a unique slug. The editor assigns a stable permalink and translation key; using the same slug in the other language creates its counterpart. Edit guide navigation categories, labels and ordering separately. Existing routes and articles are never deleted or renamed by these controls. Review new files and menu edits using Git before publishing. The top-level site menu and home page are not editable yet.
+## Editor scope
 
-## Gaming 2.0 roadmap
+- Existing EN/RU Markdown, page creation, section ordering and guide navigation.
+- Dedicated forms for text, heading, settings, warnings, code, tables and images.
+- Revision-bound block cache in the ignored local directory `.studio-cache/`; Markdown remains authoritative. Old browser cache is a fallback. External edits invalidate cached blocks.
+- Media uploads are stored immediately by content hash, up to 5 MiB. Signatures are checked, not fully decoded. Review unused images before committing.
+- Edit existing home-page text and labels in both languages; the layout, route fields and row counts stay fixed.
+- Read-only Git status, tracked site diff and recent history. Untracked files must be reviewed separately.
+- Inventory reports metadata and review requirements; it does not fact-check recommendations.
 
-- Inventory EN/RU content, duplicate topics and source verification dates.
-- Define taxonomy: Start, BIOS & Hardware, Windows, Graphics, Display, Gaming Gear (Mouse, Keyboard, Audio, Controllers), Network, Games, Troubleshooting, Benchmarks, Tools and Knowledge Base.
-- Keep existing permalinks during navigation migration.
-- Add structured setting, warning, evidence, benchmark and rollback blocks after lossless migration tests.
-- Add rendered Jekyll preview, navigation editing, translations and review workflow.
-- Audit game-specific claims against current primary sources; do not mark unverified advice as verified.
+Existing Markdown sections are retained as source, not automatically converted to rich text. YAML front matter, existing page URLs and article deletion are not editable. Use one editor instance and avoid simultaneous external edits.
 
-Run storage regressions with `python -m unittest discover -s studio/tests -v`, block tests with `node studio/tests/test_blocks.cjs` and syntax-check the UI with `node --check studio/app.js`.
+## Review and publish
+
+```powershell
+.\studio\Verify.ps1
+```
+
+Review the Git diff and new files. Stage only reviewed content and images on a dedicated branch, commit and open a pull request. Require CI and human review before merging to main. Pages deployment uses the existing workflow. Studio does not execute publishing commands or push automatically.
+
+## Acceptance
+
+- Open existing EN and RU articles and verify unchanged content round-trips.
+- Create a synthetic article, edit a table and an image, save, reopen after restarting Studio, and confirm the visual forms return.
+- Change source externally and confirm stale edits are rejected.
+- Edit menu labels and home copy, run Jekyll preview and inspect desktop and mobile layouts.
+- Inspect Git diff and untracked files; never publish test content.
+- Confirm new Display and Gaming Gear pages and old permalinks.
+- Check every technical claim against current primary documentation before marking reviewed.
+
+The 92 legacy Markdown files have not been comprehensively fact-checked. New introductory guides are not hardware benchmarks. No production publication is part of this candidate.

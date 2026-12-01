@@ -72,3 +72,4 @@ jobs:
       - run: node --check studio/blocks.js
       - run: node studio/tests/test_blocks.cjs
       - run: node --check studio/manage.js
+      - run: node --check studio/review.js

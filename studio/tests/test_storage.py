@@ -2,7 +2,7 @@ import base64
 import tempfile
 import unittest
 from pathlib import Path
-from studio.server import catalog, load, save, upload_media, read_media, create_article, navigation, save_navigation
+from studio.server import catalog, load, save, upload_media, read_media, create_article, navigation, save_navigation, save_blocks, with_blocks, home, save_home
 
 class StudioTests(unittest.TestCase):
     def test_roundtrip_conflict_and_path(self):
@@ -72,3 +72,23 @@ class StudioTests(unittest.TestCase):
             groups[0]["items"][0]["key"]="nonexistent"
             with self.assertRaises(ValueError):
                 save_navigation(root,new["revision"],groups)
+
+    def test_persistent_blocks_and_home(self):
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            a=create_article(root,"en","test","Test")
+            updated=save_blocks(root,a["key"],a["revision"],"\nhello\n",[{"type":"markdown","raw":"\nhello\n"}])
+            self.assertEqual(with_blocks(root,load(root,a["key"])[1])["blocks"],updated["blocks"])
+            save(root,a["key"],updated["revision"],"\nexternal change\n")
+            self.assertNotIn("blocks",with_blocks(root,load(root,a["key"])[1]))
+            p=root/"site/data/home.json"
+            p.parent.mkdir(parents=True,exist_ok=True)
+            p.write_text(json.dumps({"en":{"title":"Before","rows":[["Text","/docs/"]]}}),encoding="utf-8")
+            _, h=home(root)
+            data={"en":{"title":"After","rows":[["Text","/docs/"]]}}
+            new=save_home(root,h["revision"],data)
+            self.assertEqual(new["content"],data)
+            data["en"]["rows"][0][1]="/other/"
+            with self.assertRaises(ValueError):
+                save_home(root,new["revision"],data)

@@ -41,3 +41,6 @@ __pycache__/
 
 # AI assistant history
 .aider*
+
+# Local Studio block cache (not public content)
+.studio-cache/

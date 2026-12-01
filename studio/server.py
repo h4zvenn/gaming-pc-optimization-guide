@@ -10,6 +10,7 @@ import secrets
 import tempfile
 import threading
 import os
+import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 UI = Path(__file__).resolve().parent
@@ -221,6 +222,103 @@ def save_navigation(root, revision, groups):
         return navigation(root)[1]
 
 
+
+def cache_path(root, key):
+    directory = root / ".studio-cache"
+    if directory.resolve() != directory.absolute():
+        raise ValueError("Invalid cache directory")
+    path = directory / (hashlib.sha256(key.encode()).hexdigest() + ".json")
+    if path.is_symlink():
+        raise ValueError("Invalid cache file")
+    return path
+
+def with_blocks(root, article):
+    try:
+        path = cache_path(root, article["key"])
+        if path.is_file() and path.stat().st_size <= LIMIT * 4:
+            entry = json.loads(path.read_bytes())
+            if entry.get("revision") == article["revision"] and isinstance(entry.get("blocks"), list):
+                article["blocks"] = entry["blocks"]
+    except (OSError, ValueError, AttributeError):
+        pass
+    return article
+
+def save_blocks(root, key, revision, body, blocks):
+    if not isinstance(blocks, list) or len(blocks) > 2000:
+        raise ValueError("Invalid block list")
+    kinds = {"markdown", "heading", "text", "warning", "code", "table", "image", "setting"}
+    if any(not isinstance(b, dict) or b.get("type") not in kinds for b in blocks):
+        raise ValueError("Invalid block type")
+    payload = json.dumps(blocks, ensure_ascii=False).encode()
+    if len(payload) > LIMIT * 3:
+        raise ValueError("Block data exceeds limit")
+    article = save(root, key, revision, body)
+    try:
+        path = cache_path(root, key)
+        path.parent.mkdir(exist_ok=True)
+        atomic_write(path, json.dumps({"revision": article["revision"], "blocks": blocks}, ensure_ascii=False).encode())
+        article["blocks"] = blocks
+    except (OSError, ValueError):
+        article["cache_warning"] = True
+    return article
+
+def home(root):
+    p = root / "site/data/home.json"
+    if p.resolve() != p.absolute():
+        raise ValueError("Invalid home path")
+    raw = p.read_bytes()
+    if len(raw) > LIMIT:
+        raise ValueError("Home file too large")
+    return p, {"content": json.loads(raw), "revision": hashlib.sha256(raw).hexdigest()}
+
+def safe_home_value(old, new):
+    # Preserve the existing schema, routes and row count. No arbitrary HTML or Liquid.
+    if isinstance(old, dict):
+        return isinstance(new, dict) and old.keys() == new.keys() and all(safe_home_value(old[k], new[k]) for k in old)
+    if isinstance(old, list):
+        return isinstance(new, list) and len(old) == len(new) and all(safe_home_value(a, b) for a, b in zip(old, new))
+    if not isinstance(old, str) or not isinstance(new, str):
+        return False
+    if old.startswith("/"):
+        return old == new
+    return len(new) <= 1500 and not any(x in new for x in ("<", ">", "{{", "{%")) and not any(ord(c) < 32 for c in new)
+
+def save_home(root, revision, content):
+    with LOCK:
+        p, old = home(root)
+        if old["revision"] != revision:
+            raise RuntimeError("Home changed on disk; reload")
+        if not safe_home_value(old["content"], content):
+            raise ValueError("Invalid home content or changed route/schema")
+        if content != old["content"]:
+            raw = (json.dumps(content, ensure_ascii=False, indent=2) + "\n").encode()
+            if len(raw) > LIMIT:
+                raise ValueError("Home file exceeds limit")
+            atomic_write(p, raw)
+        return home(root)[1]
+
+def git_review(root):
+    def run(*args):
+        env = dict(os.environ, GIT_OPTIONAL_LOCKS="0", GIT_TERMINAL_PROMPT="0", GIT_PAGER="cat")
+        p = subprocess.run(["git", "--no-pager", "-c", "core.quotepath=false", *args],
+                           cwd=root, env=env, capture_output=True, timeout=15, check=True)
+        return p.stdout[:256000].decode("utf-8", errors="replace") + ("\n[truncated]" if len(p.stdout) > 256000 else "")
+    return {"status": run("status", "--short"), "diff": run("diff", "--no-ext-diff", "--no-textconv", "HEAD", "--", "site"),
+            "history": run("log", "-12", "--format=%h %s"), "notice": "Diff includes tracked site files only. Status lists untracked files; review them separately."}
+
+def inventory(root):
+    result = []
+    for key in catalog(root):
+        try:
+            _, a = load(root, key)
+            h = a["header"]
+            result.append({"key": key, "title": scalar(h, "title"), "translation_key": scalar(h, "translation_key"),
+                           "permalink": scalar(h, "permalink"), "last_checked": scalar(h, "last_checked"),
+                           "links": len(re.findall(r"https?://", a["body"])), "state": "review_required"})
+        except (ValueError, OSError):
+            result.append({"key": key, "state": "parse_error"})
+    return result
+
 class Handler(BaseHTTPRequestHandler):
     def reply(self, status, data, kind="application/json; charset=utf-8"):
         payload = json.dumps(data, ensure_ascii=False).encode() if kind.startswith("application/json") else data
@@ -245,7 +343,13 @@ class Handler(BaseHTTPRequestHandler):
             if url.path == "/api/catalog":
                 return self.reply(200, {"articles": list(catalog(ROOT)), "metadata": metadata(ROOT), "token": TOKEN})
             if url.path == "/api/article":
-                return self.reply(200, load(ROOT, parse_qs(url.query).get("key", [""])[0])[1])
+                return self.reply(200, with_blocks(ROOT, load(ROOT, parse_qs(url.query).get("key", [""])[0])[1]))
+            if url.path == "/api/home":
+                return self.reply(200, home(ROOT)[1])
+            if url.path == "/api/inventory":
+                return self.reply(200, {"articles": inventory(ROOT)})
+            if url.path == "/api/review":
+                return self.reply(200, git_review(ROOT))
             if url.path == "/api/navigation":
                 return self.reply(200, navigation(ROOT)[1])
             if url.path == "/api/media":
@@ -253,19 +357,19 @@ class Handler(BaseHTTPRequestHandler):
             if url.path.startswith("/media/"):
                 raw, mime = read_media(ROOT, url.path[len("/media/"):])
                 return self.reply(200, raw, mime)
-            files = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"), "/blocks.js": ("blocks.js", "text/javascript"), "/manage.js": ("manage.js", "text/javascript"), "/style.css": ("style.css", "text/css")}
+            files = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"), "/blocks.js": ("blocks.js", "text/javascript"), "/manage.js": ("manage.js", "text/javascript"), "/review.js": ("review.js", "text/javascript"), "/style.css": ("style.css", "text/css")}
             if url.path in files:
                 name, kind = files[url.path]
                 return self.reply(200, (UI / name).read_bytes(), kind + "; charset=utf-8")
             self.reply(404, {"error": "Not found"})
-        except (ValueError, OSError, UnicodeError):
+        except (ValueError, OSError, UnicodeError, subprocess.SubprocessError):
             self.reply(400, {"error": "Article unavailable or invalid"})
 
     def do_POST(self):
         origin = f"http://127.0.0.1:{self.server.server_port}"
         if not self.valid_host() or self.headers.get("Origin") != origin or not secrets.compare_digest(self.headers.get("X-Studio-Token", ""), TOKEN):
             return self.reply(403, {"error": "Invalid request origin or token"})
-        if self.path not in ("/api/article", "/api/media", "/api/create", "/api/navigation") or self.headers.get_content_type() != "application/json":
+        if self.path not in ("/api/article", "/api/media", "/api/create", "/api/navigation", "/api/home") or self.headers.get_content_type() != "application/json":
             return self.reply(400, {"error": "Invalid request"})
         try:
             size = int(self.headers.get("Content-Length", "0"))
@@ -274,13 +378,15 @@ class Handler(BaseHTTPRequestHandler):
             data = json.loads(self.rfile.read(size))
             if not isinstance(data, dict):
                 raise ValueError("Invalid JSON")
+            if self.path == "/api/home":
+                return self.reply(200, save_home(ROOT, data["revision"], data["content"]))
             if self.path == "/api/create":
                 return self.reply(200, create_article(ROOT, data["language"], data["slug"], data["title"]))
             if self.path == "/api/navigation":
                 return self.reply(200, save_navigation(ROOT, data["revision"], data["groups"]))
             if self.path == "/api/media":
                 return self.reply(200, upload_media(ROOT, data["image"]))
-            self.reply(200, save(ROOT, data["key"], data["revision"], data["body"]))
+            self.reply(200, save_blocks(ROOT, data["key"], data["revision"], data["body"], data["blocks"]))
         except RuntimeError as e:
             self.reply(409, {"error": str(e)})
         except (ValueError, KeyError, TypeError, OSError):

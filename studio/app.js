@@ -81,13 +81,13 @@ $('save').onclick=async()=>{
   if(blocks.some(b=>b.type==='image'&&!b.alt.trim())){$('status').textContent='Заполни альтернативный текст изображения';return;}
   if(!confirm('Сохранить Markdown локально? Публикации не будет.'))return;
   lock(true);
-  try{current=await post('/api/article',{key:current.key,revision:current.revision,body:B.join(blocks)});const kept=cacheBlocks(current);update();$('status').textContent=kept?'Сохранено локально. Проверь git diff.':'Markdown сохранён; браузер не сохранил визуальные блоки.';}
+  try{current=await post('/api/article',{key:current.key,revision:current.revision,body:B.join(blocks),blocks});const kept=!current.cache_warning;update();$('status').textContent=kept?'Сохранено локально. Проверь git diff.':'Markdown сохранён; не удалось сохранить структуру блоков на диске.';}
   catch(e){$('status').textContent=e.message;}finally{lock(false);}
 };
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 function cacheKey(a){return 'gaming-studio:v1:'+a.key;}
 function restoreBlocks(a){
-  try{const entry=JSON.parse(localStorage.getItem(cacheKey(a)));if(entry?.revision===a.revision&&Array.isArray(entry.blocks)&&B.join(entry.blocks)===a.body)return entry.blocks;}catch{}
+  try{if(Array.isArray(a.blocks)&&B.join(a.blocks)===a.body)return a.blocks;const entry=JSON.parse(localStorage.getItem(cacheKey(a)));if(entry?.revision===a.revision&&Array.isArray(entry.blocks)&&B.join(entry.blocks)===a.body)return entry.blocks;}catch{}
   return B.split(a.body);
 }
 function cacheBlocks(a){
