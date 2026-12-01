@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const B=window.StudioBlocks;
-let articles=[],token='',current=null,blocks=[],dirty=false,busy=false,drag=-1;
+let articleMeta=[],articles=[],token='',current=null,blocks=[],dirty=false,busy=false,drag=-1;
 async function api(url,opts){const res=await fetch(url,opts);const data=await res.json();if(!res.ok)throw Error(data.error||res.status);return data;}
 function post(url,data){return api(url,{method:'POST',headers:{'Content-Type':'application/json','X-Studio-Token':token},body:JSON.stringify(data)});}
 function el(tag,text,cls){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node;}
@@ -46,14 +46,14 @@ function render(){
 }
 function list(){
   $('articles').replaceChildren();const q=$('search').value.toLowerCase(),lang=$('lang').value;
-  for(const key of articles.filter(k=>k.startsWith(lang)&&k.toLowerCase().includes(q))){
-    const b=button(key.replace(/^_(en|ru)\//,'$1 / ').replace(/\.md$/,''),()=>openArticle(key));b.title=key;if(current?.key===key)b.setAttribute('aria-current','page');$('articles').append(b);
+  for(const key of articles.filter(k=>k.startsWith(lang)&&(k+' '+(articleMeta.find(a=>a.key===k)?.title||'')).toLowerCase().includes(q))){
+    const b=button((key.startsWith('_ru/')?'RU · ':'EN · ')+(articleMeta.find(a=>a.key===key)?.title||key),()=>openArticle(key));b.title=key;if(current?.key===key)b.setAttribute('aria-current','page');$('articles').append(b);
   }
 }
 async function openArticle(key){
   if(busy||dirty&&!confirm('Отменить несохранённые изменения?'))return;
   lock(true);
-  try{const next=await api('/api/article?key='+encodeURIComponent(key));current=next;blocks=B.split(current.body);$('title').textContent=(current.header.match(/^title:\s*(.+)$/m)?.[1]||key).trim().replace(/^["']|["']$/g,'');$('metadata').textContent=current.header;render();list();}
+  try{const next=await api('/api/article?key='+encodeURIComponent(key));current=next;blocks=restoreBlocks(current);$('title').textContent=(current.header.match(/^title:\s*(.+)$/m)?.[1]||key).trim().replace(/^["']|["']$/g,'');$('metadata').textContent=current.header;render();list();}
   catch(e){$('status').textContent=e.message;}finally{lock(false);}
 }
 function insert(b){blocks.push(b);render();$('blocks').lastElementChild?.scrollIntoView({block:'nearest'});}
@@ -81,8 +81,20 @@ $('save').onclick=async()=>{
   if(blocks.some(b=>b.type==='image'&&!b.alt.trim())){$('status').textContent='Заполни альтернативный текст изображения';return;}
   if(!confirm('Сохранить Markdown локально? Публикации не будет.'))return;
   lock(true);
-  try{current=await post('/api/article',{key:current.key,revision:current.revision,body:B.join(blocks)});update();$('status').textContent='Сохранено локально. Проверь git diff.';}
+  try{current=await post('/api/article',{key:current.key,revision:current.revision,body:B.join(blocks)});const kept=cacheBlocks(current);update();$('status').textContent=kept?'Сохранено локально. Проверь git diff.':'Markdown сохранён; браузер не сохранил визуальные блоки.';}
   catch(e){$('status').textContent=e.message;}finally{lock(false);}
 };
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
-api('/api/catalog').then(data=>{articles=data.articles;token=data.token;list();$('status').textContent=articles.length+' файлов';}).catch(e=>$('status').textContent=e.message);
+function cacheKey(a){return 'gaming-studio:v1:'+a.key;}
+function restoreBlocks(a){
+  try{const entry=JSON.parse(localStorage.getItem(cacheKey(a)));if(entry?.revision===a.revision&&Array.isArray(entry.blocks)&&B.join(entry.blocks)===a.body)return entry.blocks;}catch{}
+  return B.split(a.body);
+}
+function cacheBlocks(a){
+  try{localStorage.setItem(cacheKey(a),JSON.stringify({revision:a.revision,blocks}));return true;}catch{return false;}
+}
+async function refreshCatalog(){
+  const data=await api('/api/catalog');articles=data.articles;articleMeta=data.metadata;token=data.token;list();return data;
+}
+refreshCatalog().then(()=>$('status').textContent=articles.length+' файлов').catch(e=>$('status').textContent=e.message);
+

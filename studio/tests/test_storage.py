@@ -2,7 +2,7 @@ import base64
 import tempfile
 import unittest
 from pathlib import Path
-from studio.server import catalog, load, save, upload_media, read_media
+from studio.server import catalog, load, save, upload_media, read_media, create_article, navigation, save_navigation
 
 class StudioTests(unittest.TestCase):
     def test_roundtrip_conflict_and_path(self):
@@ -46,3 +46,29 @@ class StudioTests(unittest.TestCase):
                 read_media(root,"../../README.md")
             with self.assertRaises(ValueError):
                 upload_media(root,"!!!")
+
+    def test_create_and_navigation(self):
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            a=create_article(root,"en","gaming-gear","Gaming Gear")
+            ru=create_article(root,"ru","gaming-gear","Игровые устройства")
+            self.assertIn("permalink: /docs/studio-gaming-gear.html",a["header"])
+            self.assertIn("permalink: /ru/docs/studio-gaming-gear.html",ru["header"])
+            with self.assertRaises((ValueError, FileExistsError)):
+                create_article(root,"en","gaming-gear","Duplicate")
+            with self.assertRaises(ValueError):
+                create_article(root,"en","../escape","Test")
+            p=root/"site/data/guide_nav.json"
+            p.parent.mkdir(parents=True)
+            p.write_text("[]",encoding="utf-8")
+            _, old=navigation(root)
+            groups=[{"id":"gear","en":"Gaming Gear","ru":"Устройства","icon":"·","items":[{"key":"studio-gaming-gear","en":"Gear","ru":"Устройства"}]}]
+            new=save_navigation(root,old["revision"],groups)
+            self.assertEqual(new["groups"],groups)
+            self.assertEqual(json.loads(p.read_text(encoding="utf-8")),groups)
+            with self.assertRaises(RuntimeError):
+                save_navigation(root,old["revision"],groups)
+            groups[0]["items"][0]["key"]="nonexistent"
+            with self.assertRaises(ValueError):
+                save_navigation(root,new["revision"],groups)

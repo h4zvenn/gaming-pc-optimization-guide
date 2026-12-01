@@ -3,7 +3,7 @@
   function split(body) {
     const out=[]; let part='', fence=null;
     for(const line of body.match(/[^\n]*\n|[^\n]+$/g)||[]) {
-      const m=line.match(/^ {0,3}(\x60{3,}|~{3,})(.*)$/);
+      const m=line.replace(/\r?\n$/,'').match(/^ {0,3}(\x60{3,}|~{3,})(.*)$/);
       if(m) {
         if(!fence) fence=m[1];
         else if(m[1][0]===fence[0]&&m[1].length>=fence.length&&!m[2].trim()) fence=null;
