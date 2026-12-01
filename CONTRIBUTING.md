@@ -6,7 +6,7 @@ Thanks for improving this guide. This repository prioritizes safe, testable, and
 
 Join our [Discord community](https://discord.com/invite/U7uGQzK48F) for general discussion, gaming PC questions, and troubleshooting help.
 
-Use [GitHub Issues](https://github.com/h4zvenn/gaming-pc-optimization-guide/issues) for documentation errors, project bugs, and actionable improvement requests. Please follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+Use [GitHub Issues](https://github.com/h4zvenn/trionix-gaming/issues) for documentation errors, project bugs, and actionable improvement requests. Please follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Contribution principles
 

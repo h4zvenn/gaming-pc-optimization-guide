@@ -5,7 +5,7 @@
 {% assign windows_url = '/docs/' %}
 {% assign games_url = '/docs/games/' %}
 
-{% assign site_name = site.title | default: 'Ultimate PC Gaming Optimization Guide 2026' %}
+{% assign site_name = site.title | default: 'Trionix Gaming — Windows 11 Optimization Guide' %}
 {% assign skip_label = 'Skip to content' %}
 {% assign home_label = 'Home' %}
 {% assign games_label = 'Games' %}
@@ -13,7 +13,6 @@
 {% assign copied_label = 'Copied' %}
 {% assign copy_failed_label = 'Copy failed' %}
 {% assign issues_label = 'Report an issue' %}
-{% assign discussions_label = 'Discussions' %}
 {% assign footer_text = 'Find the bottleneck. Change one setting. Measure the result.' %}
 {% assign breadcrumb_section = 'Guides' %}
 {% assign breadcrumb_section_url = '/docs/' %}
@@ -22,7 +21,7 @@
 {% assign home_url = '/ru/' %}
 {% assign home_label = 'Главная' %}
 {% assign skip_label = 'К содержимому' %}
-{% assign site_name = 'Универсальная оптимизация игрового ПК — 2026' %}
+{% assign site_name = 'Trionix Gaming — оптимизация игрового ПК' %}
 {% assign games_label = 'Игры' %}
 {% assign windows_url = '/ru/docs/' %}
 {% assign games_url = '/ru/docs/games/' %}
@@ -30,7 +29,6 @@
 {% assign copied_label = 'Скопировано' %}
 {% assign copy_failed_label = 'Не удалось скопировать' %}
 {% assign issues_label = 'Сообщить об ошибке' %}
-{% assign discussions_label = 'Обсуждения' %}
 {% assign footer_text = 'Найди узкое место. Измени одну настройку. Измерь результат.' %}
 {% assign breadcrumb_section = 'Руководства' %}
 {% assign breadcrumb_section_url = '/ru/docs/' %}
@@ -152,9 +150,8 @@
       <p>{{ footer_text }}</p>
       <p>{{ site_name | escape }} · MIT License</p>
       <div class="footer-links">
-        <a href="https://github.com/h4zvenn/gaming-pc-optimization-guide">GitHub</a>
-        <a href="https://github.com/h4zvenn/gaming-pc-optimization-guide/issues">{{ issues_label }}</a>
-        <a href="https://github.com/h4zvenn/gaming-pc-optimization-guide/discussions">{{ discussions_label }}</a>
+        <a href="{{ site.data.links.repository | escape }}">GitHub</a>
+        <a href="{{ site.data.links.issues | escape }}">{{ issues_label }}</a>
       </div>
     </div>
   </footer>

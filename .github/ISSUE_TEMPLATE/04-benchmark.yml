@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use the [Benchmark Templates](https://h4zvenn.github.io/gaming-pc-optimization-guide/docs/16-benchmark-templates.html).
+        Use the [Benchmark Templates](https://h4zvenn.github.io/trionix-gaming/docs/16-benchmark-templates.html).
         Test **one change at a time**, use the same scene, and average at least three runs.
 
   - type: input

@@ -4,6 +4,6 @@ contact_links:
     url: https://discord.gg/U7uGQzK48F
     about: Ask in Discord. Issues are for problems with the guide itself, not for individual PC support.
   - name: 🔒 Report a security vulnerability
-    url: https://github.com/h4zvenn/gaming-pc-optimization-guide/security/policy
+    url: https://github.com/h4zvenn/trionix-gaming/security/policy
     about: Please do not open a public issue for security problems.
  

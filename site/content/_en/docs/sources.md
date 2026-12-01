@@ -76,4 +76,4 @@ Vendor-, OS- and game-specific advice is labeled as such instead of being presen
 
 ## When you find a problem
 
-If a source is outdated, a link is broken, or a claim has no evidence, [report a mistake](https://github.com/h4zvenn/gaming-pc-optimization-guide/issues/new/choose) and include a link to the better source. Pull requests that add or replace sources are welcome. See the [Contributing](https://github.com/h4zvenn/gaming-pc-optimization-guide#-contributing) section.
+If a source is outdated, a link is broken, or a claim has no evidence, [report a mistake]({{ site.data.links.new_issue }}) and include a link to the better source. Pull requests that add or replace sources are welcome. See the [Contributing]({{ site.data.links.contributing }}) section.
