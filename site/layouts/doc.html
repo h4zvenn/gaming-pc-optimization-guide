@@ -6,7 +6,7 @@ layout: default
 {% assign prefix = '' %}
 {% if ru %}{% assign prefix = '/ru' %}{% endif %}
 <div class="doc">
-  <aside class="doc-nav">
+  <aside class="doc-nav" aria-label="{% if ru %}Навигация по базе знаний{% else %}Knowledge base navigation{% endif %}">
     <details class="guide-menu" open>
       <summary>{% if ru %}Навигатор{% else %}Guide navigator{% endif %}</summary>
       <nav aria-label="{% if ru %}Разделы руководства{% else %}Guide sections{% endif %}">
@@ -22,10 +22,12 @@ layout: default
     </details>
   </aside>
   <article class="doc-content">
-    <div class="article-meta"><a href="{{ prefix | append: '/docs/' | relative_url }}">{% if ru %}База знаний{% else %}Knowledge base{% endif %}</a><span>{% if ru %}Русский{% else %}English{% endif %}</span></div>
+    <div class="article-meta"><a href="{{ prefix | append: '/docs/' | relative_url }}">{% if ru %}База знаний{% else %}Knowledge base{% endif %}</a><span class="article-context">{{ page.lang | upcase }} / {{ page.url | escape }}</span></div>
     <h1>{{ page.title | escape }}</h1>
     {% if page.description %}<p class="article-lead">{{ page.description | escape }}</p>{% endif %}
+    <div class="article-body">
 {{ content }}
+    </div>
     <a class="back-to-top" href="#main-content">{% if ru %}К началу ↑{% else %}Back to top ↑{% endif %}</a>
   </article>
 </div>

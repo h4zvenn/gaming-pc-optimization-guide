@@ -10,7 +10,7 @@ Use [GitHub Issues](https://github.com/h4zvenn/trionix-gaming/issues) for docume
 
 ## Contribution principles
 
-- English is the source language; Russian translations live in `site/content/_ru/`.
+- English is the source language; use matching topic folders and file names in `site/content/_en/docs/` and `site/content/_ru/docs/`. Keep `translation_key` stable in both versions.
 - Tone: balanced technical precision with gamer-friendly language.
 - Keep it focused: one clear change or topic per pull request.
 - Format: prefer short actionable steps, checklists, tables, and code blocks.
@@ -79,16 +79,16 @@ Put blank lines before and after headings, lists, tables, and fenced code blocks
 
 ## Links
 
-Use relative `.html` links between documentation pages:
+Use the canonical directory URL and Jekyll's `relative_url` filter between documentation pages. This works under the GitHub Pages base path without depending on the Markdown file's folder:
 
 ```markdown
-See [Benchmark Templates](16-benchmark-templates.html).
+See [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 ```
 
 Use anchors only when the target heading exists:
 
 ```markdown
-See [Network](09-powershell-diagnostics.html#network).
+See [Network]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}#network).
 ```
 
 For external sources, link directly to the official page:
@@ -148,7 +148,7 @@ bundle exec jekyll build
 bundle exec jekyll serve --host 127.0.0.1
 ```
 
-Open `http://127.0.0.1:4000/trionix-gaming/`. The same commands are available as VS Code tasks. Keep existing published permalinks until redirects are explicitly tested.
+Open `http://127.0.0.1:4000/trionix-gaming/`. The same commands are available as VS Code tasks. Keep the published permalink aligned with its source folder and file name. Preserve each replaced URL in `redirect_from` and record it in `scripts/legacy-routes.json`. The site CI validates the canonical routes and redirects.
 
 Run Markdown lint:
 

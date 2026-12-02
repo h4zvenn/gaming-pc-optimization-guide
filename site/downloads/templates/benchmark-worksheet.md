@@ -7,7 +7,7 @@ translation_key: performance-comparison-template
 permalink: /downloads/templates/performance-comparison-template.html
 ---
 
-Copy this worksheet into your notes. Complete at least three baseline runs and three runs after one change, using the same scene and capture duration. Follow the [benchmark protocol]({{ '/docs/16-benchmark-templates.html' | relative_url }}).
+Copy this worksheet into your notes. Complete at least three baseline runs and three runs after one change, using the same scene and capture duration. Follow the [benchmark protocol]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ## Test conditions
 

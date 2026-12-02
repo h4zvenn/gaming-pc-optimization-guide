@@ -12,17 +12,17 @@
       [
         "Prepare",
         "Save your settings and record how the game runs.",
-        "/docs/01-before-you-start.html"
+        "/docs/start/prepare/"
       ],
       [
         "Diagnose",
         "Find what is limiting performance.",
-        "/docs/02-find-the-bottleneck.html"
+        "/docs/start/bottleneck/"
       ],
       [
         "Compare",
         "Repeat the same scene before and after a change.",
-        "/docs/16-benchmark-templates.html"
+        "/docs/benchmarks/benchmark-templates/"
       ]
     ],
     "problemsTitle": "What gets in the way?",
@@ -32,37 +32,37 @@
         "01",
         "Low FPS",
         "Find out what is holding your frame rate back.",
-        "/docs/02-find-the-bottleneck.html"
+        "/docs/start/bottleneck/"
       ],
       [
         "02",
         "Stutters & freezes",
         "Follow the checks for uneven frames and crashes.",
-        "/docs/15-troubleshooting-decision-trees.html"
+        "/docs/troubleshooting/diagnose/"
       ],
       [
         "03",
         "Input lag",
         "Check display, sync and graphics settings.",
-        "/docs/06-gpu-settings.html"
+        "/docs/graphics/gpu-settings/"
       ],
       [
         "04",
         "Heat & fan noise",
         "Check temperatures, cooling and throttling.",
-        "/docs/10-temperatures-stability.html"
+        "/docs/hardware/temperatures/"
       ],
       [
         "05",
         "Ping & disconnects",
         "Separate connection problems from rendering problems.",
-        "/docs/20-network-and-wifi.html"
+        "/docs/network/ping-wifi/"
       ],
       [
         "06",
         "A slow laptop",
         "Check power limits, cooling and graphics switching.",
-        "/docs/21-laptops-and-handhelds.html"
+        "/docs/hardware/laptops/"
       ]
     ],
     "gamesTitle": "Go straight to your game.",
@@ -119,17 +119,17 @@
       [
         "Подготовься",
         "Сохрани настройки и запиши, как работает игра.",
-        "/docs/01-before-you-start.html"
+        "/docs/start/prepare/"
       ],
       [
         "Найди причину",
         "Определи, что ограничивает производительность.",
-        "/docs/02-find-the-bottleneck.html"
+        "/docs/start/bottleneck/"
       ],
       [
         "Сравни результат",
         "Повтори одну и ту же сцену до и после изменения.",
-        "/docs/16-benchmark-templates.html"
+        "/docs/benchmarks/benchmark-templates/"
       ]
     ],
     "problemsTitle": "Что мешает играть?",
@@ -139,37 +139,37 @@
         "01",
         "Низкий FPS",
         "Выясни, что ограничивает частоту кадров.",
-        "/docs/02-find-the-bottleneck.html"
+        "/docs/start/bottleneck/"
       ],
       [
         "02",
         "Рывки и зависания",
         "Проверь причины неровного времени кадра и вылетов.",
-        "/docs/15-troubleshooting-decision-trees.html"
+        "/docs/troubleshooting/diagnose/"
       ],
       [
         "03",
         "Задержка управления",
         "Проверь экран, синхронизацию и настройки графики.",
-        "/docs/06-gpu-settings.html"
+        "/docs/graphics/gpu-settings/"
       ],
       [
         "04",
         "Нагрев и шум",
         "Проверь температуры, охлаждение и троттлинг.",
-        "/docs/10-temperatures-stability.html"
+        "/docs/hardware/temperatures/"
       ],
       [
         "05",
         "Пинг и обрывы связи",
         "Отдели проблемы соединения от проблем с отрисовкой.",
-        "/docs/20-network-and-wifi.html"
+        "/docs/network/ping-wifi/"
       ],
       [
         "06",
         "Тормозит ноутбук",
         "Проверь питание, охлаждение и выбор видеокарты.",
-        "/docs/21-laptops-and-handhelds.html"
+        "/docs/hardware/laptops/"
       ]
     ],
     "gamesTitle": "Сразу к твоей игре.",
