@@ -272,13 +272,13 @@
       },
       {
         "key": "system-tools",
-        "en": "Diagnostic tools",
-        "ru": "Утилиты диагностики"
+        "en": "Programs and diagnostics",
+        "ru": "Программы и диагностика"
       },
       {
         "key": "optimization-tools-evidence",
-        "en": "Tool claims",
-        "ru": "Обещания утилит"
+        "en": "GitHub projects and optimizers",
+        "ru": "GitHub-проекты и оптимизаторы"
       }
     ],
     "path": "/docs/utilities/"

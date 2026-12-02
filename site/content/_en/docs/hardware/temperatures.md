@@ -32,3 +32,7 @@ After memory tuning, run a memory test and several real games. After CPU/GPU tun
 Check fan operation, dust filters and intake/exhaust airflow. On laptops use a hard surface, clear vents and AC power. Shut down and disconnect power before cleaning. Do not open a power supply.
 
 Stop if the component reaches its documented limit, shows persistent thermal protection or shuts down. Restore stock settings and seek qualified service if the issue persists.
+
+## Useful tools
+
+Use HWiNFO for sensors and OCCT for component-specific stability checks. [Instructions and downloads]({{ '/docs/utilities/system-utilities/' | relative_url }}).

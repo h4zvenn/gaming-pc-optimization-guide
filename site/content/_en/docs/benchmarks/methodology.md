@@ -29,3 +29,7 @@ redirect_from:
 If the difference is within normal variation, report it as inconclusive. A repeatable gain with instability is not a successful result.
 
 [Benchmark worksheet]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
+
+## Useful tools
+
+CapFrameX and PresentMon can capture frame times for repeatable comparisons. [Instructions and downloads]({{ '/docs/utilities/system-utilities/' | relative_url }}).

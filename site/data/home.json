@@ -63,6 +63,12 @@
         "/docs/hardware/"
       ],
       [
+        "PC tools",
+        "Monitoring, FPS capture and Windows utilities.",
+        "Browse programs",
+        "/docs/utilities/"
+      ],
+      [
         "Files & tools",
         "Checklists, a results worksheet and the diagnostics script.",
         "Browse downloads",
@@ -158,6 +164,12 @@
         "Выбери руководство для своего процессора или видеокарты.",
         "Найти оборудование",
         "/docs/hardware/"
+      ],
+      [
+        "Программы для ПК",
+        "Мониторинг, замеры FPS и утилиты Windows.",
+        "Открыть каталог",
+        "/docs/utilities/"
       ],
       [
         "Файлы и инструменты",
