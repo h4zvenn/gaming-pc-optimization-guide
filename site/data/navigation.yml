@@ -10,7 +10,7 @@ main:
     url: "/docs/games/"
   - title: "Tools"
     title_ru: "Инструменты"
-    url: "/downloads/"
+    url: "/docs/utilities/"
 languages:
   - code: "en"
     name: "English"

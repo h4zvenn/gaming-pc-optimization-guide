@@ -43,3 +43,7 @@ Undo that change first. Check game updates, driver versions and event logs. Veri
 If the entire PC restarts or shows hardware errors, stop performance tuning and investigate cooling, power and stock stability. Do not disable security or run cleanup scripts to hide symptoms.
 
 Record a reproducible scenario and keep only changes that improve it.
+
+## Useful tools
+
+Use CapFrameX to capture stutter and HWiNFO to check temperatures. [Instructions and downloads]({{ '/docs/utilities/system-utilities/' | relative_url }}).

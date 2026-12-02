@@ -40,3 +40,7 @@ If a game starts crashing after an update, open **Device Manager → Display ada
 Check Device Manager for errors. Record the old and new driver versions. Use the supported rollback option or reinstall a known working driver. Use a vendor cleanup tool only if ordinary installation or rollback fails. Expect shader rebuilding after some driver updates.
 
 BIOS and SSD firmware are separate: read the exact model's release notes and backup instructions before updating. Avoid driver packs and automatic driver boosters.
+
+## Useful tools
+
+CPU-Z and GPU-Z help identify hardware; DDU is reserved for unresolved driver removal problems. [Instructions and downloads]({{ '/docs/utilities/system-utilities/' | relative_url }}).

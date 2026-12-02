@@ -7,3 +7,7 @@ translation_key: category-tools
 permalink: /docs/utilities/
 directory_group: tools
 ---
+
+## Trionix Gaming downloads
+
+[Diagnostic scripts, benchmark worksheets and configuration examples]({{ '/downloads/' | relative_url }}).

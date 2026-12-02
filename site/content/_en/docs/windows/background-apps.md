@@ -37,3 +37,7 @@ Open Task Manager → Processes. Sort by CPU, GPU, memory or disk during the pro
 Task Manager → Startup apps: disable entries you recognize and do not need at sign-in. Keep hardware, security and accessibility components unless the vendor documents an alternative.
 
 Do not terminate unknown system processes. If the problem persists with only the game running, check [the bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}).
+
+## Useful tools
+
+Process Explorer and Autoruns can help when Task Manager does not show enough detail. [Instructions and downloads]({{ '/docs/utilities/system-utilities/' | relative_url }}).
