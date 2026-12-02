@@ -1,9 +1,9 @@
 {
   "en": {
     "eyebrow": "TRIONIX GAMING",
-    "title": "Optimize your",
-    "accent": "gaming PC.",
-    "intro": "Windows, hardware and game settings. Find the cause of low FPS, stutter or input lag, then test what actually helps.",
+    "title": "PC",
+    "accent": "optimization.",
+    "intro": "Practical Windows settings, PowerShell commands and useful software. Diagnose problems, make targeted changes and verify the result.",
     "cta": "Start optimizing",
     "secondary": "Browse guides",
     "problemsTitle": "Find your problem",
@@ -105,8 +105,8 @@
   "ru": {
     "eyebrow": "TRIONIX GAMING",
     "title": "Оптимизация",
-    "accent": "игрового ПК.",
-    "intro": "Настройки Windows, оборудования и игр. Найди причину низкого FPS, фризов или задержки и проверь, что действительно помогает.",
+    "accent": "ПК.",
+    "intro": "Настройки Windows, команды PowerShell и полезные программы. Найди причину проблемы, измени нужные параметры и проверь результат.",
     "cta": "Начать настройку",
     "secondary": "Все руководства",
     "problemsTitle": "Выбери проблему",

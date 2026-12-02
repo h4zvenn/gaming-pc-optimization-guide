@@ -1,5 +1,5 @@
 ---
-import { groups, primary, areaFor, href, prefix, localized, gameArt, markdown } from '../lib/content.js';
+import { groups, primary, entryPoints, areaFor, href, prefix, localized, gameArt, categoryArt, markdown } from '../lib/content.js';
 import GameCover from './GameCover.astro';
 const { page } = Astro.props;
 const ru=page.lang==='ru';
@@ -7,7 +7,7 @@ const pre=prefix(page.lang);
 const library=pre+'/docs/';
 const section=groups.find(g=>page.permalink.startsWith(pre+g.path));
 const area=section&&areaFor(section.id);
-const parent=area??section;
+const parent=['ultimate-pc-gaming-guide-2026','powershell-diagnostics'].includes(page.translation_key)?null:area??section;
 const visibleGroups=section&&area?.id===section.id?area.groups.map(id=>groups.find(g=>g.id===id)):(section?[section]:[]);
 const directory=page.directory_group;
 const game=gameArt[page.translation_key];
@@ -26,10 +26,17 @@ const games=groups.find(g=>g.id==='games');
     {game&&<figure class="game-guide-cover"><GameCover gameKey={page.translation_key}/><figcaption>{ru?'Изображение':'Artwork'}: <a href={game.source}>{game.owner}</a></figcaption></figure>}
     <div class="article-body">
       {directory==='all' ? <div class="guide-library">
-        {primary.map(group=><a class="library-category" href={href(pre+group.path)}>
-          <div class="library-category-copy"><strong>{group[page.lang]}</strong><span>{group.description[page.lang]}</span></div>
-          <span class="library-arrow" aria-hidden="true">→</span>
-        </a>)}
+        {entryPoints.map(group=>{const art=categoryArt[group.id];return <div class="library-entry">
+          <a class="library-category" href={href(pre+group.path)}>
+            <img class="library-cover" src={href(art.image)} alt="" width={art.width??640} height={art.height??360} decoding="async" />
+            <div class="library-category-copy"><strong>{group[page.lang]}</strong><span>{group.description[page.lang]}</span></div>
+            <span class="library-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>})}
+        <details class="library-credits"><summary>{ru?'Источники изображений':'Image credits'}</summary>
+          <ul>{entryPoints.map(group=>{const art=categoryArt[group.id];return <li><a href={art.source}>{art.credit}</a></li>})}</ul>
+          <p>PowerShell preview contains actual command output formatted for readability. Microsoft product screenshot © Microsoft Corporation. Used for educational reference. CapFrameX screenshots illustrate its interface, not results measured by Trionix Gaming. Trionix Gaming was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. Third-party images are not covered by the repository MIT license.</p>
+        </details>
       </div>:directory==='games'?<div class="game-directory">
         {games.items.filter(g=>gameArt[g.key]).map(g=>{const target=localized(g.key,page.lang);const art=gameArt[g.key];return target&&<div class="game-directory-item">
           <a href={href(target.permalink)} hreflang={target.lang!==page.lang?'en':undefined}><GameCover gameKey={g.key}/><strong>{art.name}{target.lang!==page.lang?' · EN':''}</strong><p>{target.description}</p></a>
@@ -38,8 +45,9 @@ const games=groups.find(g=>g.id==='games');
       </div>:directory&&section?visibleGroups.map(group=><section class="guide-catalog-group">
       {visibleGroups.length>1&&<h2>{group[page.lang]}</h2>}
       <ul class="guide-list">
-        {group.items.map(entry=>{const target=localized(entry.key,page.lang);return target&&target.permalink!==page.permalink&&<li><a href={href(target.permalink)} hreflang={target.lang!==page.lang?'en':undefined}><span><strong>{entry[page.lang]}{target.lang!==page.lang&&<small> EN</small>}</strong><span class="guide-description">{target.description}</span></span><span class="guide-arrow" aria-hidden="true">→</span></a></li>})}
+        {group.items.map(entry=>{const target=localized(entry.key,page.lang);return target&&!target.directory_group&&target.permalink!==page.permalink&&<li><a href={href(target.permalink)} hreflang={target.lang!==page.lang?'en':undefined}><span><strong>{entry[page.lang]}{target.lang!==page.lang&&<small> EN</small>}</strong><span class="guide-description">{target.description}</span></span><span class="guide-arrow" aria-hidden="true">→</span></a></li>})}
       </ul></section>):null}
+      {directory==='tools'&&<section class="guide-catalog-group"><h2>{ru?'Файлы для скачивания':'Downloads'}</h2><ul class="guide-list"><li><a href={href('/downloads/')}><span><strong>{ru?'Скрипты, конфиги и чек-листы · EN':'Scripts, configs and checklists'}</strong></span><span class="guide-arrow" aria-hidden="true">→</span></a></li></ul></section>}
       <Fragment set:html={markdown(page.body)}/>
     </div>
     {parent&&!directory&&<nav class="related-guides" aria-label={ru?'Другие руководства':'More guides'}><a href={href(pre+parent.path)}>← {parent[page.lang]}</a></nav>}
