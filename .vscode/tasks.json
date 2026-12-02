@@ -1,16 +1,33 @@
 {
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"type": "npm",
-			"script": "lint",
-			"problemMatcher": [],
-			"label": "npm: lint",
-			"detail": "markdownlint-cli2 \"**/*.md\"",
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			}
-		}
-	]
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "npm",
+      "script": "lint",
+      "problemMatcher": [],
+      "label": "npm: lint",
+      "detail": "markdownlint-cli2 \"**/*.md\"",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Jekyll: build",
+      "type": "shell",
+      "command": "bundle exec jekyll build",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "Jekyll: local preview",
+      "type": "shell",
+      "command": "bundle exec jekyll serve --host 127.0.0.1",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
 }
