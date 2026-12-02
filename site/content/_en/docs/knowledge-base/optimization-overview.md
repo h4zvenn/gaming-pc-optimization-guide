@@ -19,7 +19,7 @@ Before starting, note your CPU, GPU, RAM, monitor and Windows version. Save impo
 ## 1. Connect the display and check Windows
 
 - Connect the monitor to the discrete GPU if your desktop has one. On laptops, use the display connection recommended by the manufacturer.
-- Press **Win + I → System → Display → Advanced display**. Select the correct monitor, its native resolution and highest stable refresh rate. Do not enable a monitor overclock just because it is available.
+- Press **Win + I → System → Display**. Select the correct monitor and its native resolution, then open **Advanced display** and choose its highest stable refresh rate. Do not enable a monitor overclock just because it is available.
 - Install pending Windows updates and restart when required. Install the supported graphics driver and chipset driver from the GPU, motherboard or laptop vendor. Avoid third-party driver packs.
 
 Launch a game now. If it runs smoothly, the remaining steps are optional checks, not mandatory tweaks.
