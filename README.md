@@ -44,6 +44,7 @@ The process is simple: **Measure → Diagnose → Change → Compare → Keep or
 trionix-gaming/
 ├── .github/           # CI, releases and issue templates
 ├── .vscode/           # Editor tasks and settings
+├── scripts/           # Content structure checks
 ├── site/
 │   ├── content/
 │   │   ├── _en/       # English home, docs, games and hardware
@@ -71,6 +72,7 @@ bundle install
 npm install
 npm run lint
 bundle exec jekyll build
+bundle exec ruby scripts/check-content.rb --built
 bundle exec jekyll serve --host 127.0.0.1
 ```
 
