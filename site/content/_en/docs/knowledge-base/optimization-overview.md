@@ -10,6 +10,16 @@ redirect_from:
   - /docs/ultimate-pc-gaming-guide-2026.html
 ---
 
+## New PC? Start with these five things
+
+1. Plug the monitor into the graphics card if you have a discrete GPU. Check the refresh rate in Windows.
+2. Install Windows updates and the correct chipset and graphics drivers.
+3. Enable Game Mode and review background recording and startup apps.
+4. Launch your game, set native resolution and adjust expensive graphics effects if FPS is low.
+5. Play a familiar scene and record FPS and any stutter.
+
+You do not need to enter BIOS or install a booster just to start playing. If these steps give you a stable experience, stop there. The links below explain more advanced options when you actually need them.
+
 Follow this order when setting up a new gaming PC. If your PC already works well, skip changes that do not solve a measured problem.
 
 | Step | What to do |

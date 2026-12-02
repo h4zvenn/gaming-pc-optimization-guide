@@ -9,6 +9,18 @@ redirect_from:
   - /docs/gaming-gear.html
 ---
 
+## Set up the mouse
+
+Install the official software for your mouse if it supports configurable DPI or polling rate. Choose one DPI value you are comfortable with, then adjust sensitivity inside the game. If you use two different games, their sensitivity numbers are not directly comparable.
+
+Start with 1000 Hz if supported. Higher polling can be useful on some systems, but if fast mouse movement makes a game stutter, try a lower rate before changing Windows.
+
+## Set up sound
+
+Open **Settings → System → Sound**. Choose your headset as output and the correct microphone as input. Use the microphone test and listen to a recording. If keyboard noise is too loud, move the microphone closer to your mouth and lower its input level until speech remains clear.
+
+In a game, check its audio device and spatial sound options. Compare one spatial effect at a time; stacking effects can make footsteps harder to locate.
+
 ## Mouse
 
 Set a comfortable DPI and in-game sensitivity. Start with 1000 Hz polling; compare higher supported rates only if frame times remain stable. Keep the receiver close and firmware supported. Windows pointer acceleration affects applications that use the Windows pointer; raw-input games may bypass it.

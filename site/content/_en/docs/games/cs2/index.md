@@ -10,6 +10,20 @@ redirect_from:
   - /docs/games/cs2.html
 ---
 
+## Set up the game
+
+Open CS2 → Settings → Video. Choose your monitor, resolution, aspect ratio and refresh rate. Under Advanced Video, adjust quality settings using the table below. Start with settings you can actually compare; 4:3 stretched is a personal preference, not a requirement for higher skill.
+
+Open the game's telemetry settings and enable frame-time and network indicators. A steady FPS number alone does not rule out stutter.
+
+## If CS2 crashes or freezes
+
+In Steam, right-click Counter-Strike 2 → Properties → Installed Files → Verify integrity of game files. Remove old launch options you added from CS:GO guides, then test with no extra options. After a driver update, allow shaders to rebuild before judging the first run.
+
+For a repeatable comparison, use the same local map or benchmark route. Keep resolution, bots and test duration consistent. Then confirm the result in a real match.
+
+[Steam file verification](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB)
+
 ## Video settings
 
 | Setting | Competitive starting point |
