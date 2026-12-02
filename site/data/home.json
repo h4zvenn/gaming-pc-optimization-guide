@@ -1,8 +1,8 @@
 {
   "en": {
-    "eyebrow": "TRIONIX GAMING — gaming setup guide",
-    "title": "Less guessing.",
-    "accent": "Better gaming.",
+    "eyebrow": "TRIONIX GAMING / KNOWLEDGE BASE",
+    "title": "Understand your PC.",
+    "accent": "Tune what matters.",
     "intro": "Low FPS, stutters or input lag? Find the cause, change the right setting, and check whether it helped.",
     "cta": "Find my starting point",
     "secondary": "Browse all guides",
@@ -87,6 +87,18 @@
         "Checklists, a results worksheet and the diagnostics script.",
         "Browse downloads",
         "/downloads/"
+      ],
+      [
+        "Display",
+        "Refresh rate, variable refresh rate and HDR.",
+        "Display guide",
+        "/docs/display/"
+      ],
+      [
+        "Gaming Gear",
+        "Mouse, keyboard, audio and controllers.",
+        "Gear guide",
+        "/docs/gear/"
       ]
     ],
     "noteTitle": "Measure first. Keep what helps.",
@@ -95,9 +107,9 @@
     "downloadNote": ""
   },
   "ru": {
-    "eyebrow": "TRIONIX GAMING — настройка игрового ПК",
-    "title": "Меньше догадок.",
-    "accent": "Больше игры.",
+    "eyebrow": "TRIONIX GAMING / БАЗА ЗНАНИЙ",
+    "title": "Разберись в своём ПК.",
+    "accent": "Настрой главное.",
     "intro": "Низкий FPS, рывки или задержка управления? Найди причину, измени нужную настройку и проверь результат.",
     "cta": "Найти, с чего начать",
     "secondary": "Все руководства",
@@ -182,6 +194,18 @@
         "Чек-листы, таблица результатов и скрипт диагностики.",
         "Открыть загрузки · EN",
         "/downloads/"
+      ],
+      [
+        "Мониторы",
+        "Частота обновления, VRR и HDR.",
+        "Настроить монитор",
+        "/docs/display/"
+      ],
+      [
+        "Игровые устройства",
+        "Мышь, клавиатура, звук и геймпады.",
+        "Настроить устройства",
+        "/docs/gear/"
       ]
     ],
     "noteTitle": "Проверяй. Оставляй то, что помогает.",

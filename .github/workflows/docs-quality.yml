@@ -62,3 +62,26 @@ jobs:
         run: bundle exec jekyll build --destination ./_site
         env:
           JEKYLL_ENV: production
+
+
+      - name: Validate content metadata and generated routes
+        run: bundle exec ruby scripts/check-content.rb --built
+
+      - name: Validate sitemap and crawler instructions
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          from urllib.parse import urlsplit
+          root = ET.parse("_site/sitemap.xml").getroot()
+          urls = [node.text for node in root.findall("{*}url/{*}loc")]
+          assert urls and len(urls) == len(set(urls)), "Missing or duplicate sitemap URLs"
+          for url in urls:
+              path = urlsplit(url).path
+              assert path.startswith("/trionix-gaming/"), url
+              path = path.removeprefix("/trionix-gaming/")
+              output = Path("_site") / (path + "index.html" if path == "" or path.endswith("/") else path)
+              assert output.is_file(), url
+          assert "Sitemap:" in Path("_site/robots.txt").read_text()
+          print(f"Verified {len(urls)} sitemap URLs")
+          PY

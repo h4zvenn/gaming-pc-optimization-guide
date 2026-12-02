@@ -1,17 +1,22 @@
 {% assign nav_lang = page.lang | default: 'en' %}
 {% assign localized_pages = site[nav_lang] %}
 {% for group in site.data.guide_nav %}
+  {% if include.group_id and include.group_id != group.id %}{% continue %}{% endif %}
+  {% assign category_url = group.path %}
+  {% if nav_lang == 'ru' %}{% assign category_url = category_url | prepend: '/ru' %}{% endif %}
   {% assign active_group = false %}
+  {% if page.url == category_url %}{% assign active_group = true %}{% endif %}
   {% for entry in group.items %}
     {% if entry.key == page.translation_key or entry.key == page.parent_guide %}{% assign active_group = true %}{% endif %}
   {% endfor %}
   {% if include.catalog %}
-  <section class="guide-catalog-group"><h2>{{ group[nav_lang] }}</h2>
+  <section class="guide-catalog-group">{% unless include.group_id %}<h2><a href="{{ category_url | relative_url }}">{{ group[nav_lang] | escape }}</a></h2>{% endunless %}
   {% else %}
   <details class="nav-group"{% if group.id == 'start' or active_group %} open{% endif %}>
-    <summary><span class="nav-icon" aria-hidden="true">{{ group.icon }}</span>{{ group[nav_lang] }}</summary>
+    <summary>{{ group[nav_lang] | escape }}</summary>
   {% endif %}
     <ul>
+    {% unless include.catalog %}<li><a href="{{ category_url | relative_url }}"{% if page.url == category_url %} aria-current="page"{% endif %}>{% if nav_lang == 'ru' %}Обзор раздела{% else %}Section overview{% endif %}</a></li>{% endunless %}
     {% for entry in group.items %}
       {% assign target = localized_pages | where: 'translation_key', entry.key | first %}
       {% assign fallback = false %}

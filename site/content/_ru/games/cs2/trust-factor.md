@@ -1,6 +1,7 @@
 ---
 layout: doc
 lang: ru
+description: "Правила поведения, Trust Factor и временные ограничения в CS2."
 title: "CS2: Trust Factor и временные ограничения"
 translation_key: game-cs2-trust-factor
 parent_guide: game-cs2

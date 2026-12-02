@@ -1,6 +1,7 @@
 ---
 layout: doc
 lang: en
+description: "What Valve discloses about Trust Factor, behavior and competitive cooldowns."
 title: "CS2: Trust Factor and competitive cooldowns"
 translation_key: game-cs2-trust-factor
 parent_guide: game-cs2
