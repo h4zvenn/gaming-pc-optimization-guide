@@ -9,7 +9,7 @@ layout: default
   {% unless page.translation_key == 'system-guides' %}
   <aside class="doc-nav" aria-label="{% if ru %}Навигация по базе знаний{% else %}Knowledge base navigation{% endif %}">
     <details class="guide-menu" open>
-      <summary>{% if ru %}Навигатор{% else %}Guide library{% endif %}</summary>
+      <summary>{% if ru %}Разделы{% else %}Guide library{% endif %}</summary>
       <nav aria-label="{% if ru %}Разделы руководства{% else %}Guide sections{% endif %}">
         <a class="nav-index" href="{{ prefix | append: '/docs/' | relative_url }}"{% if page.translation_key == 'system-guides' %} aria-current="page"{% endif %}>{% if ru %}Все разделы{% else %}All guides{% endif %}</a>
         {% include guide-nav.html %}
