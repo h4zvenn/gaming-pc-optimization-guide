@@ -1,0 +1,64 @@
+{
+  "start": {
+    "image": "/assets/img/categories/start.webp",
+    "source": "https://www.pexels.com/photo/low-light-photography-of-computer-gaming-rig-set-1038916/",
+    "license": "Pexels License"
+  },
+  "hardware": {
+    "image": "/assets/img/categories/hardware.webp",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-computer-processor-mounted-on-a-motherboard-18338405/",
+    "license": "Pexels License"
+  },
+  "windows": {
+    "image": "/assets/img/categories/windows.webp",
+    "source": "https://www.pexels.com/photo/modern-laptop-with-open-application-menu-display-33092502/",
+    "license": "Pexels License"
+  },
+  "graphics": {
+    "image": "/assets/img/categories/graphics.webp",
+    "source": "https://www.pexels.com/photo/close-up-of-a-graphics-card-6704937/",
+    "license": "Pexels License"
+  },
+  "display": {
+    "image": "/assets/img/categories/display.webp",
+    "source": "https://www.pexels.com/photo/a-computer-monitor-on-a-desk-with-a-keyboard-and-mouse-27559482/",
+    "license": "Pexels License"
+  },
+  "gaming-gear": {
+    "image": "/assets/img/categories/gaming-gear.webp",
+    "source": "https://www.pexels.com/photo/a-pair-of-headphones-sitting-on-top-of-a-keyboard-27679707/",
+    "license": "Pexels License"
+  },
+  "network": {
+    "image": "/assets/img/categories/network.webp",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-ethernet-cables-on-network-switch-6466143/",
+    "license": "Pexels License"
+  },
+  "games": {
+    "image": "/assets/img/categories/games.webp",
+    "source": "https://www.pexels.com/photo/a-computer-displaying-a-game-19012036/",
+    "license": "Pexels License"
+  },
+  "diagnosis": {
+    "image": "/assets/img/categories/diagnosis.webp",
+    "source": "https://www.pexels.com/photo/man-screwing-a-screw-into-a-computer-7859349/",
+    "license": "Pexels License"
+  },
+  "benchmarks": {
+    "image": "/assets/img/categories/benchmarks.webp",
+    "source": "Original Trionix Gaming illustration",
+    "license": "MIT",
+    "note": "Illustrative only; no measured data or actual software interface."
+  },
+  "tools": {
+    "image": "/assets/img/categories/tools.webp",
+    "source": "Original Trionix Gaming illustration",
+    "license": "MIT",
+    "note": "Illustrative only; no measured data or actual software interface."
+  },
+  "reference": {
+    "image": "/assets/img/categories/reference.webp",
+    "source": "https://www.pexels.com/photo/creative-workspace-with-notebooks-and-monitors-38888711/",
+    "license": "Pexels License"
+  }
+}
