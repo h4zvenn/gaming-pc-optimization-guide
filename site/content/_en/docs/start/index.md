@@ -1,7 +1,7 @@
 ---
 layout: doc
-title: "Start here"
-description: "Browse guides in Start here."
+title: "Getting started"
+description: "Prepare your PC, diagnose performance and select a safe change."
 lang: en
 translation_key: category-start
 permalink: /docs/start/

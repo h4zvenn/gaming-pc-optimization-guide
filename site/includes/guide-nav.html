@@ -10,22 +10,22 @@
     {% if entry.key == page.translation_key or entry.key == page.parent_guide %}{% assign active_group = true %}{% endif %}
   {% endfor %}
   {% if include.catalog %}
-  <section class="guide-catalog-group">{% unless include.group_id %}<h2><a href="{{ category_url | relative_url }}">{{ group[nav_lang] | escape }}</a></h2>{% endunless %}
+    <section class="guide-catalog-group">
+    {% unless include.group_id %}<h2><a href="{{ category_url | relative_url }}">{{ group[nav_lang] | escape }} <span aria-hidden="true">↗</span></a></h2>{% endunless %}
   {% else %}
-  <details class="nav-group"{% if group.id == 'start' or active_group %} open{% endif %}>
-    <summary>{{ group[nav_lang] | escape }}</summary>
+    <details class="nav-group"{% if active_group %} open{% endif %}>
+      <summary{% if active_group %} class="active-group"{% endif %}>{{ group[nav_lang] | escape }}</summary>
   {% endif %}
     <ul>
-    {% unless include.catalog %}<li><a href="{{ category_url | relative_url }}"{% if page.url == category_url %} aria-current="page"{% endif %}>{% if nav_lang == 'ru' %}Обзор раздела{% else %}Section overview{% endif %}</a></li>{% endunless %}
+    {% unless include.catalog %}
+      <li><a href="{{ category_url | relative_url }}"{% if page.url == category_url %} aria-current="page"{% endif %}>{% if nav_lang == 'ru' %}Обзор{% else %}Overview{% endif %}</a></li>
+    {% endunless %}
     {% for entry in group.items %}
       {% assign target = localized_pages | where: 'translation_key', entry.key | first %}
       {% assign fallback = false %}
-      {% unless target %}
-        {% assign target = site.en | where: 'translation_key', entry.key | first %}
-        {% assign fallback = true %}
-      {% endunless %}
-      {% if target %}
-      <li data-search="{{ target.title | escape }}"><a href="{{ target.url | relative_url }}"{% if target.url == page.url %} aria-current="page"{% endif %}{% if fallback %} hreflang="en"{% endif %}>{{ entry[nav_lang] | escape }}{% if fallback %} <span class="nav-language">EN</span>{% endif %}</a></li>
+      {% unless target %}{% assign target = site.en | where: 'translation_key', entry.key | first %}{% assign fallback = true %}{% endunless %}
+      {% if target and target.url != category_url %}
+      <li><a href="{{ target.url | relative_url }}"{% if target.url == page.url %} aria-current="page"{% endif %}{% if fallback %} hreflang="en"{% endif %}>{{ entry[nav_lang] | escape }}{% if fallback %} <span class="nav-language">EN</span>{% endif %}</a></li>
       {% endif %}
     {% endfor %}
     </ul>

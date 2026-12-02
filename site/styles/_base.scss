@@ -1,7 +1,7 @@
-:root { color-scheme: dark; --bg:#0D1015; --surface:#151A21; --surface-2:#1E2630; --text:#F1F3F7; --muted:#ABB5C5; --border:#303B49; --accent:#F2B69D; --accent-hover:#F8D1BF; --accent-soft:#332A28; --code-bg:#10131A; --radius:5px; --mono:ui-monospace,"Cascadia Code",Consolas,monospace; --success:#8DD8C5; --warning:#F3D28B; --danger:#FFB4B4; }
+:root { color-scheme: dark; --bg:#0B0E13; --surface:#141922; --surface-2:#202832; --text:#F0F2F6; --muted:#AAB5C6; --border:#303946; --accent:#F2B69D; --accent-hover:#F8D1BF; --accent-soft:#332A28; --code-bg:#10131A; --radius:5px; --mono:ui-monospace,"Cascadia Code",Consolas,monospace; --success:#8DD8C5; --warning:#F3D28B; --danger:#FFB4B4; }
 *,:before,:after { box-sizing:border-box; }
 html { scroll-padding-top:100px; }
-body { margin:0; min-width:320px; background:var(--bg); color:var(--text); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; overflow-wrap:break-word; }
+body { margin:0; min-width:320px; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; overflow-wrap:break-word; }
 a { color:var(--accent); text-underline-offset:4px; text-decoration-thickness:1px; }
 a:hover { color:var(--accent-hover); }
 a,button,summary { -webkit-tap-highlight-color:transparent; }

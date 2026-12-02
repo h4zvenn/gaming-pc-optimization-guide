@@ -1,24 +1,23 @@
 [
   {
     "id": "start",
-    "en": "Start here",
-    "ru": "Начало",
-    "icon": "·",
+    "en": "Getting started",
+    "ru": "Подготовка",
     "items": [
       {
         "key": "start-here",
-        "en": "1. Choose a problem",
-        "ru": "1. Выбери проблему"
+        "en": "Choose a problem",
+        "ru": "Выбери проблему"
       },
       {
         "key": "before-you-start",
-        "en": "2. Prepare your PC",
-        "ru": "2. Подготовь ПК"
+        "en": "Prepare your PC",
+        "ru": "Подготовь ПК"
       },
       {
         "key": "find-the-bottleneck",
-        "en": "3. Find the cause",
-        "ru": "3. Найди причину"
+        "en": "Find the cause",
+        "ru": "Найди причину"
       }
     ],
     "path": "/docs/start/"
@@ -27,7 +26,6 @@
     "id": "hardware",
     "en": "BIOS & Hardware",
     "ru": "BIOS и оборудование",
-    "icon": "·",
     "items": [
       {
         "key": "hardware-guides",
@@ -86,7 +84,6 @@
     "id": "windows",
     "en": "Windows",
     "ru": "Windows",
-    "icon": "·",
     "items": [
       {
         "key": "windows-11",
@@ -130,7 +127,6 @@
     "id": "graphics",
     "en": "Graphics",
     "ru": "Графика",
-    "icon": "·",
     "items": [
       {
         "key": "gpu-settings",
@@ -144,7 +140,6 @@
     "id": "display",
     "en": "Display",
     "ru": "Мониторы",
-    "icon": "·",
     "items": [
       {
         "key": "display-basics",
@@ -158,7 +153,6 @@
     "id": "gaming-gear",
     "en": "Gaming Gear",
     "ru": "Игровые устройства",
-    "icon": "·",
     "items": [
       {
         "key": "gaming-gear",
@@ -172,7 +166,6 @@
     "id": "network",
     "en": "Network",
     "ru": "Сеть",
-    "icon": "·",
     "items": [
       {
         "key": "network-and-wifi",
@@ -186,7 +179,6 @@
     "id": "games",
     "en": "Games",
     "ru": "Игры",
-    "icon": "·",
     "items": [
       {
         "key": "game-guides",
@@ -225,7 +217,6 @@
     "id": "diagnosis",
     "en": "Troubleshooting",
     "ru": "Решение проблем",
-    "icon": "·",
     "items": [
       {
         "key": "troubleshooting-decision-trees",
@@ -244,12 +235,11 @@
     "id": "benchmarks",
     "en": "Benchmarks",
     "ru": "Тестирование",
-    "icon": "·",
     "items": [
       {
         "key": "benchmark-templates",
-        "en": "4. Compare results",
-        "ru": "4. Сравни результат"
+        "en": "Compare results",
+        "ru": "Сравни результат"
       },
       {
         "key": "methodology",
@@ -263,7 +253,6 @@
     "id": "tools",
     "en": "Tools",
     "ru": "Инструменты",
-    "icon": "·",
     "items": [
       {
         "key": "powershell-diagnostics",
@@ -287,7 +276,6 @@
     "id": "reference",
     "en": "Knowledge Base",
     "ru": "База знаний",
-    "icon": "·",
     "items": [
       {
         "key": "ultimate-pc-gaming-guide-2026",

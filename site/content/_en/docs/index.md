@@ -1,15 +1,13 @@
 ---
 nav_order: 0
 layout: doc
-title: "Guide contents"
+title: "Guide library"
 description: "An index of the universal PC gaming optimization workflow, Windows settings, hardware guidance, stability, and testing."
 lang: en
 translation_key: system-guides
 permalink: /docs/
 ---
 
-New here? Follow the four steps under “Start here”. Then open the section relevant to your problem. You do not need to apply every setting.
-
-The sections below match the left menu.
+Choose a section below. Start with the problem you want to solve; you do not need to apply every setting.
 
 {% include guide-nav.html catalog=true %}
