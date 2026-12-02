@@ -20,7 +20,8 @@
         "en": "3. Find the cause",
         "ru": "3. Найди причину"
       }
-    ]
+    ],
+    "path": "/docs/start/"
   },
   {
     "id": "hardware",
@@ -78,7 +79,8 @@
         "en": "Example PC builds",
         "ru": "Примеры сборок"
       }
-    ]
+    ],
+    "path": "/docs/hardware/"
   },
   {
     "id": "windows",
@@ -121,7 +123,8 @@
         "en": "Windows 10",
         "ru": "Windows 10"
       }
-    ]
+    ],
+    "path": "/docs/windows/"
   },
   {
     "id": "graphics",
@@ -134,7 +137,8 @@
         "en": "Graphics & display",
         "ru": "Графика и экран"
       }
-    ]
+    ],
+    "path": "/docs/graphics/"
   },
   {
     "id": "display",
@@ -147,7 +151,8 @@
         "en": "Refresh rate, VRR & HDR",
         "ru": "Герцовка, VRR и HDR"
       }
-    ]
+    ],
+    "path": "/docs/display/"
   },
   {
     "id": "gaming-gear",
@@ -160,7 +165,8 @@
         "en": "Mouse, keyboard & audio",
         "ru": "Мышь, клавиатура и звук"
       }
-    ]
+    ],
+    "path": "/docs/gear/"
   },
   {
     "id": "network",
@@ -173,7 +179,8 @@
         "en": "Ping & Wi-Fi",
         "ru": "Пинг и Wi-Fi"
       }
-    ]
+    ],
+    "path": "/docs/network/"
   },
   {
     "id": "games",
@@ -211,7 +218,8 @@
         "en": "World of Tanks",
         "ru": "World of Tanks"
       }
-    ]
+    ],
+    "path": "/docs/games/"
   },
   {
     "id": "diagnosis",
@@ -229,7 +237,8 @@
         "en": "Mistakes to avoid",
         "ru": "Опасные советы"
       }
-    ]
+    ],
+    "path": "/docs/troubleshooting/"
   },
   {
     "id": "benchmarks",
@@ -247,7 +256,8 @@
         "en": "Testing method",
         "ru": "Методика тестов"
       }
-    ]
+    ],
+    "path": "/docs/benchmarks/"
   },
   {
     "id": "tools",
@@ -270,7 +280,8 @@
         "en": "Tool claims",
         "ru": "Обещания утилит"
       }
-    ]
+    ],
+    "path": "/docs/tools/"
   },
   {
     "id": "reference",
@@ -313,6 +324,7 @@
         "en": "Recording & streams",
         "ru": "Запись и стримы"
       }
-    ]
+    ],
+    "path": "/docs/knowledge-base/"
   }
 ]
