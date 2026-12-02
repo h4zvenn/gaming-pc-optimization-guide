@@ -28,4 +28,4 @@ redirect_from:
 
 Сравни один маршрут на тренировке или повторяемом реплее. Затем проверь в матчах. Различай скачки времени кадра, пинг и потери пакетов. При вылетах проверь файлы, верни штатные частоты и обратись к инструкции издателя.
 
-[Графические параметры PUBG](https://support.pubg.com/hc/en-us/articles/115004170033-What-do-all-the-graphic-settings-mean) · [Диагностика производительности](https://support.pubg.com/hc/en-us/articles/900002196723-GENERAL-CRASHING-AND-PERFORMANCE-GUIDE)
+[Поддержка PUBG (EN)](https://support.pubg.com/) — статьи о настройках графики и проблемах производительности.

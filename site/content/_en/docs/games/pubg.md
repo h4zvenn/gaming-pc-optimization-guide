@@ -28,4 +28,4 @@ Use a supported in-game latency feature if present. Avoid modified game files an
 
 Compare the same route in Training Mode or a repeatable replay. Then check real matches. Watch frame-time spikes separately from ping and packet loss. If the game crashes, verify files, restore stock clocks and use the publisher's troubleshooting guide.
 
-[PUBG graphics options](https://support.pubg.com/hc/en-us/articles/115004170033-What-do-all-the-graphic-settings-mean) · [Performance support](https://support.pubg.com/hc/en-us/articles/900002196723-GENERAL-CRASHING-AND-PERFORMANCE-GUIDE)
+[PUBG Support](https://support.pubg.com/) — see the graphics settings and crashing/performance articles.
