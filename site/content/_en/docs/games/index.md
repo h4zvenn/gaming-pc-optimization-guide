@@ -10,7 +10,7 @@ permalink: /docs/games/
 
 {% include game-directory.html %}
 
-### Counter-Strike 2 extras
+## Counter-Strike 2 extras
 
 [Trust Factor]({{ '/docs/games/cs2/trust-factor/' | relative_url }}) · [Config]({{ '/docs/games/cs2/config/' | relative_url }})
 
