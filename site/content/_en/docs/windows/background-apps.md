@@ -10,34 +10,38 @@ redirect_from:
   - /docs/07-background-apps.html
 ---
 
-## Find what is slowing down your PC
+## Identify the application causing load
 
-While the problem is happening, press **Ctrl + Shift + Esc**. In Processes, click CPU, GPU, Memory or Disk to sort by usage. Look for a familiar app doing work you do not need during a match, such as a browser streaming video or a launcher downloading an update.
+Open **Ctrl + Shift + Esc → Processes** during the problem. Sort by CPU, GPU and Disk in turn. Memory usage helps identify pressure, but a large working set alone does not prove that an app is hurting FPS. Inspect the Performance tab for total memory and disk activity.
 
-Open that app and pause its activity or close it normally. Do not end unfamiliar Windows processes. A high RAM percentage is not automatically a problem: check whether performance actually improves.
+Save work and close unnecessary apps through their own menus. Use End task only for a recognized unresponsive app if you can afford to lose its unsaved work.
 
-## Stop an app starting with Windows
-
-In Task Manager, open Startup apps. Right-click a recognizable nonessential app and choose Disable. Restart Windows to check. You can enable it again in the same place.
-
-## Find the source
-
-Open Task Manager → Processes. Sort by CPU, GPU, memory or disk during the problem. Close unnecessary applications normally before ending tasks.
-
-| Source | Action |
+| Workload | Action before gaming |
 | --- | --- |
-| Browser video or many tabs | Close unused tabs |
-| Game launcher downloads | Pause until the match ends |
-| Cloud sync | Pause large transfers temporarily |
-| Recording / overlays | Disable one at a time and compare |
-| RGB / peripheral tools | Close only if needed functions remain available |
+| Browser | Close unused tabs, streaming video and downloads |
+| Launcher | Pause updates; keep the launcher if the game requires it |
+| Cloud synchronization | Pause large transfers temporarily |
+| Recording / overlays | Disable unused features one at a time |
+| Local AI, builds and development servers | Save work and stop the specific workload |
+| Voice chat and peripheral software | Keep required voice, sound and device-profile functions |
 
-## Startup
+Do not terminate processes by a generic name such as python.exe or node.exe without identifying the owning application. The runtime may be running a remote-control tool or server you still need.
 
-Task Manager → Startup apps: disable entries you recognize and do not need at sign-in. Keep hardware, security and accessibility components unless the vendor documents an alternative.
+## Change startup behavior
 
-Do not terminate unknown system processes. If the problem persists with only the game running, check [the bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}).
+1. Open Task Manager → Startup apps.
+2. Select a recognizable application you do not need immediately after sign-in.
+3. Disable its startup entry and restart Windows when convenient.
+4. Verify that devices and applications work. Enable the entry again if needed.
 
-## Useful tools
+This does not uninstall the application or necessarily close an existing session. Some apps also have their own start-with-Windows option.
 
-Process Explorer and Autoruns can help when Task Manager does not show enough detail. [Instructions and downloads]({{ '/docs/utilities/system-utilities/' | relative_url }}).
+## Keep the PC functional
+
+Do not end the Windows desktop, unknown service hosts, networking, audio or graphics drivers, anti-cheat or security software. Do not mass-disable services. Check the executable location and publisher if you cannot identify a process. For more detail, Process Explorer and Autoruns are listed in the [tool catalog]({{ '/docs/utilities/system-utilities/' | relative_url }}).
+
+## Verify
+
+Repeat the same game scene with and without the selected workload. Compare frame times and CPU/GPU usage. If only free memory changes but gameplay does not, no performance improvement has been demonstrated.
+
+Source: [Microsoft — startup applications](https://support.microsoft.com/en-us/windows/experience/startup-boot/configure-startup-applications-in-windows).
