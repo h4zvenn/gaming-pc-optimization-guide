@@ -58,7 +58,8 @@ All notable changes to this project are documented in this file.
 - Retain the site-only navigation, Display and Gaming Gear guides, restrained palette and VALORANT corrections; remove the experimental local CMS from the delivery tree.
 - Document the repository layout and direct VS Code editing workflow.
 - Correct contributor instructions and add local build and preview tasks.
-- Preserve existing public routes pending a separately tested redirect migration.
+- Preserve existing article routes; add bilingual section landing pages with readable directory URLs.
+- Add actual hreflang links, sitemap and crawler instructions, and cross-links to the author and related website.
 
 ## v1.4.0 - 2026-11-01
 

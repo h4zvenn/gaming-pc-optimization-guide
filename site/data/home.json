@@ -92,13 +92,13 @@
         "Display",
         "Refresh rate, variable refresh rate and HDR.",
         "Display guide",
-        "/docs/display-basics.html"
+        "/docs/display/"
       ],
       [
         "Gaming Gear",
         "Mouse, keyboard, audio and controllers.",
         "Gear guide",
-        "/docs/gaming-gear.html"
+        "/docs/gear/"
       ]
     ],
     "noteTitle": "Measure first. Keep what helps.",
@@ -199,13 +199,13 @@
         "Мониторы",
         "Частота обновления, VRR и HDR.",
         "Настроить монитор",
-        "/docs/display-basics.html"
+        "/docs/display/"
       ],
       [
-        "Gaming Gear",
+        "Игровые устройства",
         "Мышь, клавиатура, звук и геймпады.",
         "Настроить устройства",
-        "/docs/gaming-gear.html"
+        "/docs/gear/"
       ]
     ],
     "noteTitle": "Проверяй. Оставляй то, что помогает.",
