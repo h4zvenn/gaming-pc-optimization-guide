@@ -8,6 +8,7 @@ require 'date'
 errors = []
 pages = {}
 routes = {}
+aliases = {}
 %w[en ru].each do |lang|
   Dir.glob("site/content/_#{lang}/**/*.md").sort.each do |path|
     source = File.read(path, encoding: 'bom|utf-8')
@@ -39,6 +40,17 @@ routes = {}
       errors << "#{path}: invalid or wrong-language permalink"
       next
     end
+    slug = path.delete_prefix("site/content/_#{lang}/").delete_suffix('.md').sub(%r{(^|/)index\z}, '')
+    expected_route = (lang == 'ru' ? '/ru' : '') + '/' + (slug.empty? ? '' : slug + '/')
+    errors << "#{path}: permalink must match source path (#{expected_route})" unless route == expected_route
+    Array(meta['redirect_from']).each do |old|
+      unless old.is_a?(String) && old.start_with?('/') && !old.include?('..')
+        errors << "#{path}: invalid redirect alias"
+        next
+      end
+      errors << "#{path}: duplicate redirect alias #{old}" if aliases.key?(old)
+      aliases[old] = route
+    end
     output = route.end_with?('/') ? route + 'index.html' : route
     errors << "#{path}: duplicate output #{output}" if routes.key?(output)
     routes[output] = path
@@ -67,6 +79,25 @@ nav.each do |group|
     puts "English fallback: #{key}" unless pages.key?(['ru', key])
   end
 end
+
+legacy = JSON.parse(File.read('scripts/legacy-routes.json'))
+legacy.each do |old, canonical|
+  errors << "legacy redirect missing or changed: #{old} -> #{canonical}" unless aliases[old] == canonical
+end
+aliases.each do |old, canonical|
+  output = old.end_with?('/') ? old + 'index.html' : old
+  errors << "redirect shadows canonical route: #{old}" if routes.key?(output)
+  next unless ARGV.include?('--built')
+  file = "_site#{output}"
+  expected = "https://h4zvenn.github.io/trionix-gaming#{canonical}"
+  if !File.file?(file)
+    errors << "missing generated redirect: #{old}"
+  else
+    html = File.read(file, encoding: 'utf-8')
+    errors << "wrong redirect target: #{old} -> #{canonical}" unless html.include?(expected)
+  end
+end
+puts "Registered migrated routes: #{legacy.size}; all redirect aliases: #{aliases.size}"
 
 en = pages.keys.select { |lang, _| lang == 'en' }.map(&:last)
 ru = pages.keys.select { |lang, _| lang == 'ru' }.map(&:last)
