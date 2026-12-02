@@ -35,22 +35,6 @@
     });
   }
 
-  const outline = document.querySelector('.page-outline');
-  const outlineList = document.querySelector('#page-outline-list');
-  const headings = [...document.querySelectorAll('.article-body h2[id], .article-body h3[id]')];
-  if (outline && outlineList && headings.length >= 2) {
-    headings.forEach(heading => {
-      const row = document.createElement('li');
-      row.dataset.level = heading.tagName.slice(1);
-      const link = document.createElement('a');
-      link.href = '#' + encodeURIComponent(heading.id);
-      link.textContent = heading.textContent;
-      row.appendChild(link);
-      outlineList.appendChild(row);
-    });
-    outline.hidden = false;
-  }
-
   const labels = {
     copy: document.currentScript.dataset.copy,
     copied: document.currentScript.dataset.copied,

@@ -1,12 +1,5 @@
 .doc { display:grid; grid-template-columns:minmax(0,1fr) minmax(232px,270px); grid-template-areas:"article navigation"; gap:clamp(28px,4vw,64px); align-items:start; }
 .doc-nav { grid-area:navigation; position:sticky; top:96px; max-height:calc(100vh - 116px); overflow:auto; scrollbar-width:thin; scrollbar-color:var(--border) transparent; border-left:1px solid var(--border); padding-left:20px; }
-.page-outline { margin-bottom:22px; padding-bottom:16px; border-bottom:1px solid var(--border); }
-.page-outline[hidden] { display:none; }
-.page-outline h2 { font:600 .75rem var(--mono); color:var(--accent); margin:0 0 12px; }
-.page-outline ol { list-style:none; margin:0; padding:0; }
-.page-outline a { display:block; font-size:.8rem; color:var(--muted); text-decoration:none; padding:5px 0; line-height:1.45; }
-.page-outline a:hover { color:var(--accent); }
-.page-outline li[data-level="3"] { padding-left:12px; }
 .guide-menu>summary { padding:0 0 14px; font:600 .8rem var(--mono); color:var(--muted); cursor:pointer; }
 .nav-group { margin:5px 0; padding-top:3px; }
 .guide-search label { display:block; font-size:.75rem; color:var(--muted); margin-bottom:6px; }

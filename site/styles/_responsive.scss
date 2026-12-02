@@ -15,7 +15,6 @@
   .doc { grid-template-columns:minmax(0,1fr); grid-template-areas:"navigation" "article"; gap:24px; }
   .doc-nav { position:static; max-height:none; padding:14px; border:1px solid var(--border); border-radius:6px; background:var(--surface); }
   .doc-nav nav { max-height:45vh; overflow:auto; }
-  .page-outline { display:none; }
   .guide-menu>summary { padding-bottom:0; }
   .guide-menu[open]>summary { padding-bottom:12px; }
   .home-hero { grid-template-columns:1fr; padding:24px 18px; }

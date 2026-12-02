@@ -7,7 +7,6 @@ layout: default
 {% if ru %}{% assign prefix = '/ru' %}{% endif %}
 <div class="doc">
   <aside class="doc-nav" aria-label="{% if ru %}Навигация по базе знаний{% else %}Knowledge base navigation{% endif %}">
-    <section class="page-outline" hidden aria-labelledby="outline-heading"><h2 id="outline-heading">{% if ru %}На этой странице{% else %}On this page{% endif %}</h2><nav aria-labelledby="outline-heading"><ol id="page-outline-list"></ol></nav></section>
     <details class="guide-menu" open>
       <summary>{% if ru %}Навигатор{% else %}Guide navigator{% endif %}</summary>
       <nav aria-label="{% if ru %}Разделы руководства{% else %}Guide sections{% endif %}">
@@ -23,7 +22,7 @@ layout: default
     </details>
   </aside>
   <article class="doc-content">
-    <div class="article-meta"><a href="{{ prefix | append: '/docs/' | relative_url }}">{% if ru %}База знаний{% else %}Knowledge base{% endif %}</a><span class="article-context">{{ page.lang | upcase }} / {{ page.url | split: '/' | last | escape }}</span></div>
+    <div class="article-meta"><a href="{{ prefix | append: '/docs/' | relative_url }}">{% if ru %}База знаний{% else %}Knowledge base{% endif %}</a><span class="article-context">{{ page.lang | upcase }} / {{ page.url | escape }}</span></div>
     <h1>{{ page.title | escape }}</h1>
     {% if page.description %}<p class="article-lead">{{ page.description | escape }}</p>{% endif %}
     <div class="article-body">
