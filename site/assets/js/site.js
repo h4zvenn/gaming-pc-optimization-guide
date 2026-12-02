@@ -1,13 +1,4 @@
 (() => {
-  const guideMenu = document.querySelector('.guide-menu');
-  if (guideMenu) {
-    const mobileLayout = window.matchMedia('(max-width: 800px)');
-    const syncMenu = () => { guideMenu.open = !mobileLayout.matches; };
-    syncMenu();
-    mobileLayout.addEventListener('change', syncMenu);
-
-  }
-
   const labels = {
     copy: document.currentScript.dataset.copy,
     copied: document.currentScript.dataset.copied,

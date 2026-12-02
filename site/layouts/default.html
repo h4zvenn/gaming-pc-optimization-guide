@@ -13,7 +13,6 @@
 {% assign copied_label = 'Copied' %}
 {% assign copy_failed_label = 'Copy failed' %}
 {% assign issues_label = 'Report an issue' %}
-{% assign footer_text = 'Find the bottleneck. Change one setting. Measure the result.' %}
 {% assign breadcrumb_section = 'Guides' %}
 {% assign breadcrumb_section_url = '/docs/' %}
 
@@ -29,7 +28,6 @@
 {% assign copied_label = 'Скопировано' %}
 {% assign copy_failed_label = 'Не удалось скопировать' %}
 {% assign issues_label = 'Сообщить об ошибке' %}
-{% assign footer_text = 'Найди узкое место. Измени одну настройку. Измерь результат.' %}
 {% assign breadcrumb_section = 'Руководства' %}
 {% assign breadcrumb_section_url = '/ru/docs/' %}
 {% endif %}
@@ -157,13 +155,12 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>{{ footer_text }}</p>
-      <p>{{ site_name | escape }} · MIT License</p>
-      <div class="footer-links">
+      <a class="footer-brand" href="{{ home_url | relative_url }}"><img src="{{ '/assets/img/favicon.svg' | relative_url }}" width="24" height="24" alt="">Trionix Gaming</a>
+      <nav class="footer-links" aria-label="{% if current_lang == 'ru' %}Дополнительные ссылки{% else %}Footer links{% endif %}">
         <a href="{{ site.data.links.repository | escape }}">GitHub</a>
-        <a href="{{ site.data.links.profile | escape }}">{% if current_lang == 'ru' %}Автор{% else %}Author{% endif %}</a>
         <a href="{{ site.data.links.issues | escape }}">{{ issues_label }}</a>
-      </div>
+        <a href="{{ site.data.links.license | escape }}">MIT</a>
+      </nav>
     </div>
   </footer>
   <script src="{{ '/assets/js/site.js' | relative_url }}" defer
