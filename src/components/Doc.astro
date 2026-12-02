@@ -1,5 +1,5 @@
 ---
-import { groups, primary, areaFor, href, prefix, localized, gameArt, markdown } from '../lib/content.js';
+import { groups, primary, areaFor, href, prefix, localized, gameArt, categoryArt, markdown } from '../lib/content.js';
 import GameCover from './GameCover.astro';
 const { page } = Astro.props;
 const ru=page.lang==='ru';
@@ -26,10 +26,17 @@ const games=groups.find(g=>g.id==='games');
     {game&&<figure class="game-guide-cover"><GameCover gameKey={page.translation_key}/><figcaption>{ru?'Изображение':'Artwork'}: <a href={game.source}>{game.owner}</a></figcaption></figure>}
     <div class="article-body">
       {directory==='all' ? <div class="guide-library">
-        {primary.map(group=><a class="library-category" href={href(pre+group.path)}>
-          <div class="library-category-copy"><strong>{group[page.lang]}</strong><span>{group.description[page.lang]}</span></div>
-          <span class="library-arrow" aria-hidden="true">→</span>
-        </a>)}
+        {primary.map(group=>{const art=categoryArt[group.id];return <div class="library-entry">
+          <a class="library-category" href={href(pre+group.path)}>
+            <img class="library-cover" src={href(art.image)} alt="" width={art.width??640} height={art.height??360} decoding="async" />
+            <div class="library-category-copy"><strong>{group[page.lang]}</strong><span>{group.description[page.lang]}</span></div>
+            <span class="library-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>})}
+        <details class="library-credits"><summary>{ru?'Источники изображений':'Image credits'}</summary>
+          <ul>{primary.map(group=>{const art=categoryArt[group.id];return <li><a href={art.source}>{art.credit}</a></li>})}</ul>
+          <p>Microsoft product screenshot © Microsoft Corporation. Used for educational reference. CapFrameX screenshots illustrate its interface, not results measured by Trionix Gaming. Trionix Gaming was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. Third-party images are not covered by the repository MIT license.</p>
+        </details>
       </div>:directory==='games'?<div class="game-directory">
         {games.items.filter(g=>gameArt[g.key]).map(g=>{const target=localized(g.key,page.lang);const art=gameArt[g.key];return target&&<div class="game-directory-item">
           <a href={href(target.permalink)} hreflang={target.lang!==page.lang?'en':undefined}><GameCover gameKey={g.key}/><strong>{art.name}{target.lang!==page.lang?' · EN':''}</strong><p>{target.description}</p></a>

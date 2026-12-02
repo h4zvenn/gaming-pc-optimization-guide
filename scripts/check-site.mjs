@@ -59,6 +59,8 @@ for(const [route,p] of routes){
   if(p.directory_group==='all'){
     const expected=catalog.primary.map(a=>base+(p.lang==='ru'?'/ru':'')+a.path);
     assert.deepEqual($('.library-category').toArray().map(e=>$(e).attr('href')),expected,route);
+    assert.equal($('.library-category img.library-cover').length,expected.length,route+' category images');
+    assert.equal($('.library-credits a').length,expected.length,route+' image credits');
   }
   else if(p.directory_group==='games')assert.equal($('.game-directory').length,1,route);
   else if(p.directory_group){
