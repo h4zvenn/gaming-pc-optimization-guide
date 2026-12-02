@@ -35,6 +35,10 @@ layout: default
           {% assign category_url = prefix | append: group.path %}
           {% assign category_page = site[page.lang] | where: 'url', category_url | first %}
           <a class="library-category" href="{{ category_url | relative_url }}">
+            {% assign artwork = site.data.category_art[group.id] %}
+            {% if artwork %}
+            <img class="library-cover" src="{{ artwork.image | relative_url }}" alt="" width="640" height="360" decoding="async" {% if forloop.index > 3 %}loading="lazy"{% endif %}>
+            {% endif %}
             <strong>{{ group[page.lang] | escape }} <span aria-hidden="true">→</span></strong>
             {% if category_page.description %}<span>{{ category_page.description | escape }}</span>{% endif %}
           </a>
