@@ -56,3 +56,12 @@ hr { border:0; border-top:1px solid var(--border); margin:28px 0; }
 .game-legal { color:var(--muted); font-size:.7rem; line-height:1.5; display:block !important; padding-top:12px; }
 .game-legal p { margin:5px 0; max-width:110ch; }
 @media (max-width:640px) { .game-directory { grid-template-columns:1fr; gap:20px; } .game-art { min-height:0; } }
+
+.guide-library { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 28px; border-top:1px solid var(--border); }
+.library-category { display:flex; flex-direction:column; gap:7px; padding:20px 0; border-bottom:1px solid var(--border); text-decoration:none; color:var(--text); min-width:0; }
+.library-category strong { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:1.04rem; }
+.library-category strong span { color:var(--accent); font-weight:400; }
+.library-category > span { color:var(--muted); font-size:.88rem; line-height:1.55; }
+.library-category:hover strong { color:var(--accent); }
+@media (max-width:900px) { .guide-library { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:540px) { .guide-library { grid-template-columns:1fr; } }

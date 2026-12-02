@@ -1,10 +1,9 @@
 ---
 layout: doc
 title: "Инструменты"
-description: "Руководства раздела «Инструменты»."
+description: "Выбери утилиты диагностики, команды PowerShell и файлы."
 lang: ru
 translation_key: category-tools
 permalink: /ru/docs/utilities/
+directory_group: tools
 ---
-
-{% include guide-nav.html catalog=true group_id="tools" %}

@@ -10,7 +10,7 @@ layout: default
   {% if page.url contains category %}{% assign section = group %}{% break %}{% endif %}
 {% endfor %}
 {% assign is_directory = false %}
-{% if page.translation_key == 'system-guides' or page.translation_key == 'game-guides' or page.translation_key contains 'category-' %}{% assign is_directory = true %}{% endif %}
+{% if page.directory_group or page.translation_key == 'system-guides' or page.translation_key == 'game-guides' or page.translation_key contains 'category-' %}{% assign is_directory = true %}{% endif %}
 <div class="doc{% if is_directory %} doc-directory{% endif %}">
   <article class="doc-content">
     <header class="article-header">
@@ -29,7 +29,26 @@ layout: default
     </figure>
     {% endif %}
     <div class="article-body">
+{% if page.directory_group == 'all' %}
+      <div class="guide-library">
+        {% for group in site.data.guide_nav %}
+          {% assign category_url = prefix | append: group.path %}
+          {% assign category_page = site[page.lang] | where: 'url', category_url | first %}
+          <a class="library-category" href="{{ category_url | relative_url }}">
+            <strong>{{ group[page.lang] | escape }} <span aria-hidden="true">→</span></strong>
+            {% if category_page.description %}<span>{{ category_page.description | escape }}</span>{% endif %}
+          </a>
+        {% endfor %}
+      </div>
+{% elsif page.directory_group == 'games' %}
+{% include game-directory.html %}
 {{ content }}
+{% elsif page.directory_group %}
+{% include guide-nav.html catalog=true group_id=page.directory_group %}
+{{ content }}
+{% else %}
+{{ content }}
+{% endif %}
     </div>
     {% if section and is_directory == false %}
       {% assign category = prefix | append: section.path %}

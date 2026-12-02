@@ -1,10 +1,9 @@
 ---
 layout: doc
-title: "Tools"
-description: "Browse guides in Tools."
+title: "Diagnostic tools"
+description: "Choose diagnostic utilities, PowerShell checks and downloads."
 lang: en
 translation_key: category-tools
 permalink: /docs/utilities/
+directory_group: tools
 ---
-
-{% include guide-nav.html catalog=true group_id="tools" %}
