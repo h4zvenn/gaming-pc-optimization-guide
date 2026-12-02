@@ -24,7 +24,7 @@ redirect_from:
 - [Riot support](https://support-valorant.riotgames.com/)
 - [Steam support](https://help.steampowered.com/)
 - [Minecraft help](https://help.minecraft.net/)
-- [PUBG support](https://support.pubg.com/)
+- [PUBG official patch notes](https://pubg.com/en/news?category=patch_notes) — check performance changes and known issues.
 - [Wargaming support](https://wargaming.net/support/en/)
 
 ## Measurements
