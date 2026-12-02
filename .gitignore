@@ -38,3 +38,6 @@ __pycache__/
 
 # AI assistant history
 .aider*
+# Generated CI inputs
+ci-external-urls.txt
+ci-generated-links.md
