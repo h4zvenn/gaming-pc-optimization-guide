@@ -48,7 +48,7 @@ CPU, плата и RAM. Проверь CPU, Mainboard, Memory и SPD. Для DDR
 
 FPS и температуры в игре. В Settings → Monitoring выбери FPS, время кадра, температуры и загрузку GPU. Включи Show in On-Screen Display для каждого показателя. Частоты и напряжение оставь штатными. Отключи оверлей при блокировке игрой или фризах.
 
-[Официальная загрузка](https://www.msi.com/Landing/Afterburner)
+[Инструкция MSI и информация о загрузке (EN)](https://us.msi.com/support/technical_details/VGA_MSI_Utility_AfterBurner)
 
 ### CapFrameX
 

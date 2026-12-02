@@ -48,7 +48,7 @@ GPU specifications and PCIe. Check Graphics Card and Sensors. PCIe can downshift
 
 In-game FPS and temperatures. In Settings → Monitoring, select framerate, frametime, temperatures and GPU usage. Enable Show in On-Screen Display for each item. Leave clocks and voltage at default. Disable the overlay if a game blocks it or stutters.
 
-[Official download / documentation](https://www.msi.com/Landing/Afterburner)
+[MSI instructions and download information](https://us.msi.com/support/technical_details/VGA_MSI_Utility_AfterBurner)
 
 ### CapFrameX
 
