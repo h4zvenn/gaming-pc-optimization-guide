@@ -5,7 +5,7 @@
 .article-meta { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; color:var(--muted); font-size:.85rem; }
 .article-meta a { color:var(--muted); text-decoration:none; }
 .article-meta a:hover { color:var(--accent); }
-.doc-content h1 { margin:20px 0 10px; font-size:clamp(2rem,4vw,3rem); font-weight:780; letter-spacing:-.04em; line-height:1.13; }
+.doc-content h1 { margin:20px 0 10px; font-size:clamp(2rem,4vw,3rem); font-weight:750; letter-spacing:-.025em; line-height:1.13; }
 .article-lead { max-width:76ch; font-size:1.05rem; line-height:1.6; color:var(--muted); margin:0; }
 .article-body { line-height:1.75; }
 .article-body h2 { margin:1.8em 0 .6em; font-size:1.55rem; }

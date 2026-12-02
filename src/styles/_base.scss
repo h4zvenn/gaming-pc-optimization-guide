@@ -1,12 +1,12 @@
-:root { color-scheme:dark; --bg:#101415; --surface:#171c1e; --surface-2:#202729; --text:#f2f4f3; --muted:#aeb8b8; --border:#343d3d; --accent:#c3ee57; --accent-hover:#d9fa86; --accent-soft:#293421; --code-bg:#0d1112; --radius:3px; --mono:ui-monospace,"Cascadia Code",Consolas,monospace; --success:#a8e0ad; --warning:#f3d28b; --danger:#ffb4b4; }
+:root { color-scheme:dark; --bg:#101415; --surface:#171c1e; --surface-2:#202729; --text:#f2f4f3; --muted:#aeb8b8; --border:#343d3d; --accent:#c3ee57; --accent-hover:#d9fa86; --accent-soft:#293421; --code-bg:#0d1112; --radius:3px; --sans:"Golos Text",Arial,sans-serif; --display:"Exo 2",var(--sans); --mono:ui-monospace,"Cascadia Code",Consolas,monospace; --success:#a8e0ad; --warning:#f3d28b; --danger:#ffb4b4; }
 *,:before,:after { box-sizing:border-box; }
 html { scroll-padding-top:100px; }
-body { margin:0; min-width:320px; background:var(--bg); color:var(--text); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; overflow-wrap:break-word; }
+body { margin:0; min-width:320px; background:var(--bg); color:var(--text); font:16px/1.7 var(--sans); overflow-wrap:break-word; }
 a { color:var(--accent); text-underline-offset:4px; text-decoration-thickness:1px; }
 a:hover { color:var(--accent-hover); }
 a,button,summary { -webkit-tap-highlight-color:transparent; }
 :focus-visible { outline:2px solid var(--accent); outline-offset:5px; }
-h1,h2,h3,h4 { line-height:1.2; letter-spacing:-.025em; text-wrap:balance; }
+h1,h2,h3,h4 { font-family:var(--display); font-weight:700; line-height:1.2; letter-spacing:-.02em; text-wrap:balance; }
 h1 { font-size:clamp(2.1rem,4vw,3.8rem); }
 h2 { font-size:1.65rem; }
 p { margin:1em 0; }

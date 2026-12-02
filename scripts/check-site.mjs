@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { load } from 'cheerio';
 import matter from 'gray-matter';
 
@@ -128,3 +129,17 @@ assert.deepEqual(locs.sort(),pages.filter(p=>p.sitemap!==false&&p.translation_ke
 assert((await fs.readFile(path.join(root,'robots.txt'),'utf8')).includes(origin+base+'/sitemap.xml'));
 for(const file of ['404.html','downloads/configs/cs2-autoexec.cfg','downloads/tools/GamingPCGuide-Diagnostics.ps1','downloads/tools/GamingPCGuide-Diagnostics.bat'])await fs.access(path.join(root,file));
 console.log(`PASS: ${routes.size} canonical routes; ${redirects.size} redirects; ${checked} internal links/assets; ${articles.length} Markdown articles; language switches, sitemap and downloads verified.`);
+
+// Verify that Vite ships the original fonts and their license notices locally.
+const fontFiles=(await walk(root)).filter(f=>f.endsWith('.woff2'));
+const fontHashes=await Promise.all(fontFiles.map(async f=>{
+  const data=await fs.readFile(f);
+  return createHash('sha1').update('blob '+data.length+'\0').update(data).digest('hex');
+}));
+for(const sha of ['95826deec2244e77145f6fb4d8943be674b35617','b5b4c6617b9c212da7ef6232196e1a7998b67b87','c6bd0bf55c1cd609e8b26fafa931514ff173a948']){
+  assert(fontHashes.includes(sha),'Missing bundled font '+sha);
+}
+for(const license of ['GolosText-OFL.txt','Exo2-OFL.txt']){
+  assert((await fs.readFile(path.join(root,'licenses',license),'utf8')).includes('SIL OPEN FONT LICENSE'));
+}
+console.log('PASS: three local variable fonts and both OFL licenses.');

@@ -1,10 +1,10 @@
 .site-header { position:sticky; top:0; z-index:20; background:var(--bg); border-bottom:1px solid var(--border); }
 .header-container { max-width:1480px; margin:auto; padding:0 clamp(20px,3.8vw,60px); display:grid; grid-template-columns:1fr auto 1fr; gap:24px; align-items:center; min-height:68px; }
-.site-title { display:inline-flex; align-items:center; justify-self:start; gap:10px; color:var(--text); font:800 italic 1.15rem/1.2 system-ui,sans-serif; text-transform:uppercase; letter-spacing:-.04em; white-space:nowrap; text-decoration:none; }
+.site-title { display:inline-flex; align-items:center; justify-self:start; gap:10px; color:var(--text); font:italic 800 1.15rem/1.2 var(--display); text-transform:uppercase; letter-spacing:-.04em; white-space:nowrap; text-decoration:none; }
 .site-title img { display:block; width:36px; height:36px; flex:none; }
 .site-title em { color:var(--accent); }
 .site-nav { display:flex; gap:clamp(8px,1.3vw,24px); justify-content:center; align-self:stretch; }
-.site-nav a { position:relative; display:flex; align-items:center; padding:18px 4px; font-size:.9rem; color:var(--muted); text-decoration:none; white-space:nowrap; }
+.site-nav a { position:relative; display:flex; align-items:center; padding:18px 4px; font-size:.9rem; font-weight:550; color:var(--muted); text-decoration:none; white-space:nowrap; }
 .site-nav a:hover,.site-nav .active { color:var(--text); }
 .site-nav .active::after { content:""; position:absolute; bottom:8px; height:2px; left:4px; right:4px; background:var(--accent); }
 .header-actions-group,.language-switcher { display:flex; align-items:center; gap:12px; font-size:.85rem; }
