@@ -1,7 +1,7 @@
 ---
 nav_order: 1
 layout: doc
-title: "Start Here"
+title: "Choose a problem"
 description: "Choose a safe, measurable troubleshooting route for common gaming PC problems across hardware and games."
 lang: en
 translation_key: start-here

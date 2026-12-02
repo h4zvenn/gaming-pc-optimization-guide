@@ -1,24 +1,24 @@
 [
   {
     "id": "start",
-    "en": "Start here",
-    "ru": "Начало",
+    "en": "Getting started",
+    "ru": "Первые шаги",
     "icon": "·",
     "items": [
       {
         "key": "start-here",
-        "en": "1. Choose a problem",
-        "ru": "1. Выбери проблему"
+        "en": "Choose a problem",
+        "ru": "Выбери проблему"
       },
       {
         "key": "before-you-start",
-        "en": "2. Prepare your PC",
-        "ru": "2. Подготовь ПК"
+        "en": "Prepare your PC",
+        "ru": "Подготовь ПК"
       },
       {
         "key": "find-the-bottleneck",
-        "en": "3. Find the cause",
-        "ru": "3. Найди причину"
+        "en": "Find the cause",
+        "ru": "Найди причину"
       }
     ],
     "path": "/docs/start/"
@@ -248,8 +248,8 @@
     "items": [
       {
         "key": "benchmark-templates",
-        "en": "4. Compare results",
-        "ru": "4. Сравни результат"
+        "en": "Compare results",
+        "ru": "Сравни результат"
       },
       {
         "key": "methodology",

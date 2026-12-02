@@ -97,6 +97,22 @@ aliases.each do |old, canonical|
     errors << "wrong redirect target: #{old} -> #{canonical}" unless html.include?(expected)
   end
 end
+if ARGV.include?('--built')
+  routes.each do |output, path|
+    next unless File.file?("_site#{output}")
+    html = File.read("_site#{output}", encoding: 'utf-8')
+    sidebar = html[/<aside class="doc-nav"[^>]*>(.*?)<\/aside>/m, 1]
+    next unless sidebar
+    errors << "#{path}: removed guide search is present" if sidebar.include?('guide-filter') || sidebar.include?('guide-search')
+    links = sidebar.scan(/<a\b[^>]*\bhref="([^"]+)"/).flatten
+    links.tally.each do |href, count|
+      errors << "#{path}: duplicate sidebar destination #{href}" if count > 1
+    end
+    errors << "#{path}: multiple current sidebar links" if sidebar.scan('aria-current="page"').size > 1
+    errors << "#{path}: removed article outline is present" if html.match?(/class="[^"]*\b(?:article-toc|on-this-page)\b/)
+  end
+end
+
 puts "Registered migrated routes: #{legacy.size}; all redirect aliases: #{aliases.size}"
 
 en = pages.keys.select { |lang, _| lang == 'en' }.map(&:last)
