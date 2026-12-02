@@ -49,7 +49,6 @@ A contribution should meet these requirements:
 - Use a decision table for comparisons; use a checklist for a sequence the reader can complete.
 - For a setting change, state when to use it, what to record, how to verify it, and how to restore the original value.
 - End with one useful next step when the page is part of a sequence.
-- Add a table of contents for long pages with several major sections.
 
 ### Writing
 
@@ -132,6 +131,31 @@ Usage example:
 ![Rear case fan airflow direction]({{ '/assets/img/case-airflow.webp' | relative_url }})
 ```
 
+## Repository structure
+
+```text
+trionix-gaming/
+├── .github/           # CI, releases and issue templates
+├── .vscode/           # Editor tasks and settings
+├── scripts/           # Content structure checks
+├── site/
+│   ├── content/
+│   │   ├── _en/       # English home and topic folders under docs/
+│   │   └── _ru/       # Matching Russian topic folders under docs/
+│   ├── assets/       # CSS entry point, JavaScript and images
+│   ├── data/         # Navigation, home copy and external links
+│   ├── downloads/    # Checklists, configs and diagnostic tools
+│   ├── includes/     # Shared page components
+│   ├── layouts/      # Jekyll page templates
+│   └── styles/       # SCSS modules
+├── _config.yml       # Jekyll configuration
+├── Gemfile           # Site dependencies
+├── Gemfile.lock      # Locked Ruby dependencies
+└── package.json      # Markdown validation
+```
+
+Both language collections use `docs/<topic>/index.md` for section indexes and named Markdown files for guides. Games and hardware are also inside `docs/`. Edit Markdown, JSON, Liquid and SCSS directly in VS Code. No separate CMS is required. A guide's public URL mirrors its Markdown path: `docs/windows/windows-11.md` becomes `/docs/windows/windows-11/`, or `/ru/docs/windows/windows-11/` in Russian. Keep `translation_key` stable. When changing a published route, retain the previous path in `redirect_from` and register it in `scripts/legacy-routes.json`. Use Jekyll's `relative_url` filter for internal links.
+
 ## Local checks
 
 Install dependencies once:
@@ -149,6 +173,12 @@ bundle exec jekyll serve --host 127.0.0.1
 ```
 
 Open `http://127.0.0.1:4000/trionix-gaming/`. The same commands are available as VS Code tasks. Keep the published permalink aligned with its source folder and file name. Preserve each replaced URL in `redirect_from` and record it in `scripts/legacy-routes.json`. The site CI validates the canonical routes and redirects.
+
+Validate the built site and its routes:
+
+```bash
+bundle exec ruby scripts/check-content.rb --built
+```
 
 Run Markdown lint:
 
