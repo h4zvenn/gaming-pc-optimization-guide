@@ -5,8 +5,9 @@ title: "AMD CPU and GPU Settings"
 description: "Configure AMD CPU memory profiles, boost limits, Adrenalin, Anti-Lag, FSR, FreeSync, and Smart Access Memory safely."
 lang: en
 translation_key: hardware-amd
-permalink: /docs/hardware/amd.html
+permalink: /docs/hardware/amd/
 redirect_from:
+  - /docs/hardware/amd.html
   - /docs/hardware/amd-cpu.html
 ---
 
@@ -55,11 +56,11 @@ Download drivers and Adrenalin only from [AMD Support](https://www.amd.com/en/su
 
 ## Related guides
 
-- [BIOS and Hardware](../03-bios-and-hardware.html)
-- [GPU Settings](../06-gpu-settings.html)
-- [Drivers and Updates](../04-drivers-and-updates.html)
-- [Temperatures and Stability](../10-temperatures-stability.html)
-- [Benchmark Templates](../16-benchmark-templates.html)
+- [BIOS and Hardware]({{ '/docs/hardware/bios-memory/' | relative_url }})
+- [GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }})
+- [Drivers and Updates]({{ '/docs/windows/drivers/' | relative_url }})
+- [Temperatures and Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
 
 ## Official references
 
@@ -76,4 +77,4 @@ Check limits and feature support for your exact processor, graphics card, mother
 
 ## Model-specific tuning
 
-- [Ryzen 9800X3D: PBO tuning](9800x3d.html)
+- [Ryzen 9800X3D: PBO tuning]({{ '/docs/hardware/9800x3d/' | relative_url }})

@@ -5,7 +5,9 @@ title: "Glossary"
 description: "Definitions of terms and abbreviations used in the optimization guides."
 lang: en
 translation_key: glossary
-permalink: /docs/glossary.html
+permalink: /docs/knowledge-base/glossary/
+redirect_from:
+  - /docs/glossary.html
 ---
 
 ## Frame Time Terms

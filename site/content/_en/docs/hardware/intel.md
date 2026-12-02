@@ -5,8 +5,9 @@ title: "Intel CPU and GPU Settings"
 description: "Review Intel CPU memory profiles, power limits, Arc drivers, XeSS, and Resizable BAR using model-specific guidance."
 lang: en
 translation_key: hardware-intel
-permalink: /docs/hardware/intel.html
+permalink: /docs/hardware/intel/
 redirect_from:
+  - /docs/hardware/intel.html
   - /docs/hardware/intel-cpu.html
   - /docs/hardware/intel-gpu.html
 ---
@@ -53,11 +54,11 @@ Use the motherboard manual and exact CPU and GPU specifications when changing In
 
 ## Related guides
 
-- [BIOS and Hardware](../03-bios-and-hardware.html)
-- [GPU Settings](../06-gpu-settings.html)
-- [Drivers and Updates](../04-drivers-and-updates.html)
-- [Temperatures and Stability](../10-temperatures-stability.html)
-- [Benchmark Templates](../16-benchmark-templates.html)
+- [BIOS and Hardware]({{ '/docs/hardware/bios-memory/' | relative_url }})
+- [GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }})
+- [Drivers and Updates]({{ '/docs/windows/drivers/' | relative_url }})
+- [Temperatures and Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
 
 ## Official references
 

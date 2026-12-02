@@ -5,7 +5,9 @@ title: "Common Builds"
 description: "Reference starting points for common NVIDIA, AMD, and Intel gaming PC configurations."
 lang: en
 translation_key: common-builds-quick-cards
-permalink: /docs/17-common-builds-quick-cards.html
+permalink: /docs/hardware/build-examples/
+redirect_from:
+  - /docs/17-common-builds-quick-cards.html
 ---
 
 
@@ -15,7 +17,7 @@ permalink: /docs/17-common-builds-quick-cards.html
 
 1. Pick your platform card.
 2. Apply baseline settings only.
-3. Run a benchmark using [Benchmark Templates](16-benchmark-templates.html).
+3. Run a benchmark using [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 4. Tune one setting at a time.
 
 ---
@@ -124,4 +126,4 @@ permalink: /docs/17-common-builds-quick-cards.html
 
 ## Next step
 
-[Optimization Tools Evidence](18-optimization-tools-evidence.html)
+[Optimization Tools Evidence]({{ '/docs/utilities/optimization-tools/' | relative_url }})

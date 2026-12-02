@@ -5,7 +5,9 @@ title: "FAQ"
 description: "Answers to common questions about Windows 11 gaming optimization, performance testing, and safe changes."
 lang: en
 translation_key: faq
-permalink: /docs/12-faq.html
+permalink: /docs/knowledge-base/faq/
+redirect_from:
+  - /docs/12-faq.html
 ---
 
 
@@ -15,9 +17,9 @@ permalink: /docs/12-faq.html
 
 | You want… | Go to |
 | --- | --- |
-| Fast, safe FPS gains | [Quick-Start Presets](14-quick-start-presets.html) |
-| Fix stutter or crashes quickly | [Troubleshooting Decision Trees](15-troubleshooting-decision-trees.html) |
-| Prove that tweaks work | [Benchmark Templates](16-benchmark-templates.html) |
+| Fast, safe FPS gains | [Quick-Start Presets]({{ '/docs/knowledge-base/settings-checklists/' | relative_url }}) |
+| Fix stutter or crashes quickly | [Troubleshooting Decision Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }}) |
+| Prove that tweaks work | [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}) |
 
 ---
 
@@ -36,7 +38,7 @@ Update BIOS if:
 
 If the PC is stable and the changelog has no useful fixes, an update is optional.
 
-See [BIOS & Hardware](03-bios-and-hardware.html).
+See [BIOS & Hardware]({{ '/docs/hardware/bios-memory/' | relative_url }}).
 
 ### Should I enable XMP or EXPO?
 
@@ -113,7 +115,7 @@ Not necessarily.
 
 For desktops, `Best performance` or a verified `High performance` plan is usually enough. `Ultimate Performance` may barely affect FPS while increasing idle power draw and heat.
 
-Use the [read-only diagnostics menu](09-powershell-diagnostics.html) to inspect the active power plan. The manual PowerShell command is kept in the diagnostics guide.
+Use the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to inspect the active power plan. The manual PowerShell command is kept in the diagnostics guide.
 
 ### Should I disable Windows visual effects?
 
@@ -135,7 +137,7 @@ Not from generic lists.
 
 Most services have near-zero idle FPS impact. If load exists, find the specific process and owning program, then fix the root cause: disable startup, configure the app, or uninstall it.
 
-See [Services & Security](08-services-and-security.html).
+See [Services & Security]({{ '/docs/windows/services/' | relative_url }}).
 
 ### Should I disable the page file if I have lots of RAM?
 
@@ -151,7 +153,7 @@ Some games and apps use the page file even with large RAM. Fully disabling it ca
 
 Treat tools such as BoosterX or Hone as proposed optimizations, not guaranteed fixes. Their effect depends on hardware, drivers, game settings, and the actual performance limit.
 
-See [Optimization Tools Evidence](18-optimization-tools-evidence.html).
+See [Optimization Tools Evidence]({{ '/docs/utilities/optimization-tools/' | relative_url }}).
 
 ### Why is GPU usage at 99%? Is that bad?
 
@@ -165,7 +167,7 @@ The game may be limited by one or a few CPU threads, while total all-core usage 
 
 Check per-thread usage, background apps, RAM frequency, CPU temperature, and CPU-heavy in-game settings.
 
-See [Find the Bottleneck](02-find-the-bottleneck.html).
+See [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}).
 
 ### What matters more: average FPS or 1% lows?
 
@@ -177,7 +179,7 @@ Both matter.
 
 High average FPS with poor 1% lows can feel worse than slightly lower FPS with smooth frame times.
 
-The exact value depends on how the tool defines 1% lows. Do not compare numbers from different tools. See [Benchmark Templates](16-benchmark-templates.html).
+The exact value depends on how the tool defines 1% lows. Do not compare numbers from different tools. See [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ### Should I cap FPS?
 
@@ -265,7 +267,7 @@ WHEA errors are Windows hardware error reports.
 
 Recurring WHEA errors after overclocking, Curve Optimizer, XMP/EXPO, or undervolting indicate instability. Relax the settings or return to stock.
 
-Use option 6 in the [read-only diagnostics menu](09-powershell-diagnostics.html) to inspect recent WHEA and critical system events.
+Use option 6 in the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to inspect recent WHEA and critical system events.
 
 ### Should I undervolt my GPU?
 
@@ -295,7 +297,7 @@ They can evict useful memory cache and worsen frame times. If RAM is insufficien
 
 A script can modify services, registry, security, network, BCD, permissions, and system components. If you do not understand the code and rollback path, you cannot safely verify or fix the consequences.
 
-Use PowerShell primarily for diagnostics. See [PowerShell Diagnostics](09-powershell-diagnostics.html).
+Use PowerShell primarily for diagnostics. See [PowerShell Diagnostics]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}).
 
 ---
 
@@ -317,4 +319,4 @@ Use PowerShell primarily for diagnostics. See [PowerShell Diagnostics](09-powers
 
 ## Next step
 
-[Security Hardening](13-security-hardening-baseline.html)
+[Security Hardening]({{ '/docs/windows/security/' | relative_url }})

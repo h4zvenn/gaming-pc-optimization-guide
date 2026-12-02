@@ -5,7 +5,9 @@ title: "NVIDIA GPU Settings"
 description: "Configure NVIDIA App and Control Panel settings, Reflex, DLSS, G-SYNC, and drivers one game at a time."
 lang: en
 translation_key: hardware-nvidia
-permalink: /docs/hardware/nvidia.html
+permalink: /docs/hardware/nvidia/
+redirect_from:
+  - /docs/hardware/nvidia.html
 ---
 
 Use the NVIDIA App or NVIDIA Control Panel to configure a per-game profile. Prefer supported in-game features and test changes with the same scene.
@@ -42,9 +44,9 @@ Use the NVIDIA App or NVIDIA Control Panel to configure a per-game profile. Pref
 
 ## Related guides
 
-- [GPU Settings](../06-gpu-settings.html)
-- [Drivers and Updates](../04-drivers-and-updates.html)
-- [Temperatures and Stability](../10-temperatures-stability.html)
+- [GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }})
+- [Drivers and Updates]({{ '/docs/windows/drivers/' | relative_url }})
+- [Temperatures and Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
 
 ## Official references
 

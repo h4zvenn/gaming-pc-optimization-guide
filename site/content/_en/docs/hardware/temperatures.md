@@ -5,9 +5,11 @@ title: "Temperatures & Stability"
 description: "Check temperatures, throttling, cooling, and system stability before changing performance settings."
 lang: en
 translation_key: temperatures-stability
-permalink: /docs/10-temperatures-stability.html
+permalink: /docs/hardware/temperatures/
 last_checked: 2026-11-03
 applicable_to: Windows 11, Windows 10 (legacy), NVIDIA, AMD, Intel GPU and CPU
+redirect_from:
+  - /docs/10-temperatures-stability.html
 ---
 
 
@@ -290,7 +292,7 @@ Check:
 
 WHEA errors are Windows hardware error reports. They may relate to the CPU, RAM, PBO, Curve Optimizer, undervolting, PCIe, GPU, or another component.
 
-Use option 6 in the [read-only diagnostics menu](09-powershell-diagnostics.html) to inspect recent WHEA and critical system events.
+Use option 6 in the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to inspect recent WHEA and critical system events.
 
 What to do:
 
@@ -368,8 +370,8 @@ Return the latest CPU, GPU, or memory tuning change to its saved value or stock 
 
 ## Related guides
 
-- [Find the Bottleneck](02-find-the-bottleneck.html)
-- [BIOS and Hardware](03-bios-and-hardware.html)
-- [AMD CPU settings](hardware/amd.html)
-- [Intel CPU settings](hardware/intel.html)
-- [What Not To Do](11-what-not-to-do.html)
+- [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
+- [BIOS and Hardware]({{ '/docs/hardware/bios-memory/' | relative_url }})
+- [AMD CPU settings]({{ '/docs/hardware/amd/' | relative_url }})
+- [Intel CPU settings]({{ '/docs/hardware/intel/' | relative_url }})
+- [What Not To Do]({{ '/docs/troubleshooting/mistakes/' | relative_url }})

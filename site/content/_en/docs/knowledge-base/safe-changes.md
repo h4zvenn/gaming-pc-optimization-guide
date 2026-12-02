@@ -5,7 +5,9 @@ title: "Safe Optimization Playbook"
 description: "A practical catalog of manual PC gaming changes with compatibility, risk, rollback, and repeatable validation steps."
 lang: en
 translation_key: safe-optimization-playbook
-permalink: /docs/24-safe-optimization-playbook.html
+permalink: /docs/knowledge-base/safe-changes/
+redirect_from:
+  - /docs/24-safe-optimization-playbook.html
 ---
 
 Use this playbook to make one deliberate change at a time. These are manual procedures, not scripts or presets. A change is useful only if it addresses an observed problem and improves a repeatable test without causing instability or unwanted side effects.
@@ -40,7 +42,7 @@ Compatibility labels describe where a procedure may be relevant; they are not a 
 
 **Validate:** Compare idle CPU, memory, and disk activity after sign-in, then repeat the same game test. Startup changes may improve responsiveness without changing in-game FPS.
 
-**Rollback:** Re-enable the entry in `Task Manager → Startup apps`. See [Background Apps](07-background-apps.html) for details.
+**Rollback:** Re-enable the entry in `Task Manager → Startup apps`. See [Background Apps]({{ '/docs/windows/background-apps/' | relative_url }}) for details.
 
 ## Card: isolate an overlay-related stutter
 
@@ -59,7 +61,7 @@ Compatibility labels describe where a procedure may be relevant; they are not a 
 
 **Validate:** Compare repeated runs of the same scene. Do not conclude that an overlay caused the problem from one run or a different workload.
 
-**Rollback:** Re-enable the overlay in the application that owns it. See [Background Apps](07-background-apps.html) and [Benchmark Templates](16-benchmark-templates.html).
+**Rollback:** Re-enable the overlay in the application that owns it. See [Background Apps]({{ '/docs/windows/background-apps/' | relative_url }}) and [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ## Card: prevent downloads from competing with a game
 
@@ -76,7 +78,7 @@ Compatibility labels describe where a procedure may be relevant; they are not a 
 3. Repeat the same game scenario and observe ping, packet loss, frame times, and disk activity.
 4. Resume the task after the test.
 
-**Validate:** Keep network and local performance separate: a lower ping does not prove higher FPS, and smoother frame times do not prove a network fix. See [Network and Wi-Fi](20-network-and-wifi.html).
+**Validate:** Keep network and local performance separate: a lower ping does not prove higher FPS, and smoother frame times do not prove a network fix. See [Network and Wi-Fi]({{ '/docs/network/ping-wifi/' | relative_url }}).
 
 **Rollback:** Resume the transfer in its application. No system configuration should need restoration.
 
@@ -93,7 +95,7 @@ Before keeping any adjustment, write down:
 | Result | Repeated FPS/frame-time, temperature, stability, or network observations |
 | Decision | Keep, revert, or gather more evidence |
 
-Use [Benchmark Templates](16-benchmark-templates.html) for repeatable measurements. If a change causes crashes, instability, unexpected device behavior, or a security warning, revert it and follow [Troubleshooting Decision Trees](15-troubleshooting-decision-trees.html).
+Use [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}) for repeatable measurements. If a change causes crashes, instability, unexpected device behavior, or a security warning, revert it and follow [Troubleshooting Decision Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }}).
 
 ## Safety boundaries
 
@@ -103,4 +105,4 @@ Use [Benchmark Templates](16-benchmark-templates.html) for repeatable measuremen
 - Do not batch changes. Isolate one variable so the result can be interpreted and reversed.
 - Treat checksums as a way to detect file changes, not proof that a file or procedure is safe.
 
-For hardware-specific tuning, use [Overclocking and Undervolting](23-overclocking-and-undervolting.html) and retain a tested rollback path.
+For hardware-specific tuning, use [Overclocking and Undervolting]({{ '/docs/hardware/overclock-undervolt/' | relative_url }}) and retain a tested rollback path.

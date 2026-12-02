@@ -5,12 +5,14 @@ title: "Ultimate PC Gaming Optimization Guide 2026"
 description: "A universal, evidence-based workflow for improving gaming PC performance across hardware, games, and supported Windows versions."
 lang: en
 translation_key: ultimate-pc-gaming-guide-2026
-permalink: /docs/ultimate-pc-gaming-guide-2026.html
+permalink: /docs/knowledge-base/optimization-overview/
+redirect_from:
+  - /docs/ultimate-pc-gaming-guide-2026.html
 ---
 
 This is a practical starting point for gaming desktops and laptops, AMD, Intel, and NVIDIA hardware, and different game types. “Universal” means a consistent way to diagnose and test—not one set of switches that improves every PC.
 
-Windows 11 is the primary operating system covered. Windows 10 is treated as a legacy platform because Microsoft ended standard support on October 14, 2025. See [Windows 10 legacy notes](windows-10-legacy.html) before applying OS-specific advice.
+Windows 11 is the primary operating system covered. Windows 10 is treated as a legacy platform because Microsoft ended standard support on October 14, 2025. See [Windows 10 legacy notes]({{ '/docs/windows/windows-10/' | relative_url }}) before applying OS-specific advice.
 
 ## The optimization workflow
 
@@ -45,13 +47,13 @@ Before changing anything:
 - Use official Windows, hardware-vendor, and game-publisher sources for updates.
 - Do not update BIOS, firmware, or every driver just because a newer version exists; check whether it addresses a relevant issue.
 
-For system checks, see [Before You Start](01-before-you-start.html), [Diagnostics](09-powershell-diagnostics.html), and [Temperatures and Stability](10-temperatures-stability.html).
+For system checks, see [Before You Start]({{ '/docs/start/prepare/' | relative_url }}), [Diagnostics]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}), and [Temperatures and Stability]({{ '/docs/hardware/temperatures/' | relative_url }}).
 
 ## 3. Measure before tuning
 
 Use the same game build, scene, resolution, settings, overlays, and test method for each comparison. Warm up the game, capture at least three runs, and compare the median and run-to-run range.
 
-Record average FPS, frame-time percentiles, 1% lows, temperatures, clocks, and the measurements relevant to the suspected limit. Do not compare results from different tools or definitions as if they were equivalent. Use the [benchmark templates](16-benchmark-templates.html) for a repeatable A/B test.
+Record average FPS, frame-time percentiles, 1% lows, temperatures, clocks, and the measurements relevant to the suspected limit. Do not compare results from different tools or definitions as if they were equivalent. Use the [benchmark templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}) for a repeatable A/B test.
 
 ## 4. Fix the observed limit first
 
@@ -63,7 +65,7 @@ Record average FPS, frame-time percentiles, 1% lows, temperatures, clocks, and t
 | Performance falls during a long session | CPU/GPU temperatures, power behavior, laptop cooling, and memory use over time |
 | FPS is high but motion feels uneven | Frame-time consistency, frame cap, VRR/sync configuration, and overlays |
 
-These are clues, not universal thresholds. A utilization percentage by itself does not prove a bottleneck. Use the [bottleneck guide](02-find-the-bottleneck.html) and [troubleshooting trees](15-troubleshooting-decision-trees.html).
+These are clues, not universal thresholds. A utilization percentage by itself does not prove a bottleneck. Use the [bottleneck guide]({{ '/docs/start/bottleneck/' | relative_url }}) and [troubleshooting trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }}).
 
 ## 5. Work from low risk to high risk
 
@@ -75,7 +77,7 @@ These are clues, not universal thresholds. A utilization percentage by itself do
 - Compare DLSS, FSR, XeSS, frame generation, and in-game latency options only where the game and hardware support them. Check image quality, latency, and stability as well as FPS.
 - Choose an FPS cap, V-Sync, and VRR combination for the goal and display; there is no single best combination for every game.
 
-See [GPU and display settings](06-gpu-settings.html) and the [game guides](games/).
+See [GPU and display settings]({{ '/docs/graphics/gpu-settings/' | relative_url }}) and the [game guides]({{ '/docs/games/' | relative_url }}).
 
 ### Windows and background activity
 
@@ -84,7 +86,7 @@ See [GPU and display settings](06-gpu-settings.html) and the [game guides](games
 - Test Windows Game Mode, HAGS, and windowed-game options when available; keep the setting that performs reliably on this system.
 - Do not mass-disable services, security features, updates, or anti-cheat components.
 
-See [Windows 11 settings](05-windows-11.html), [background apps](07-background-apps.html), and [services and security](08-services-and-security.html).
+See [Windows 11 settings]({{ '/docs/windows/windows-11/' | relative_url }}), [background apps]({{ '/docs/windows/background-apps/' | relative_url }}), and [services and security]({{ '/docs/windows/services/' | relative_url }}).
 
 ### Drivers, hardware, and firmware
 
@@ -94,7 +96,7 @@ See [Windows 11 settings](05-windows-11.html), [background apps](07-background-a
 - Change BIOS, power, fan, voltage, or clock settings only for a clear reason, one at a time, with a rollback plan and stability testing.
 - On laptops, use the manufacturer's supported power and cooling controls; do not assume desktop tuning steps apply.
 
-See [drivers and updates](04-drivers-and-updates.html), [BIOS and hardware](03-bios-and-hardware.html), and the [hardware-vendor guides](hardware/).
+See [drivers and updates]({{ '/docs/windows/drivers/' | relative_url }}), [BIOS and hardware]({{ '/docs/hardware/bios-memory/' | relative_url }}), and the [hardware-vendor guides]({{ '/docs/hardware/' | relative_url }}).
 
 ## 6. Treat advanced tweaks as experiments
 
@@ -108,11 +110,11 @@ Keep a change only when the improvement exceeds normal run-to-run variation, mat
 
 ## Platform and game coverage
 
-This guide is hardware-agnostic, but individual instructions are not always interchangeable. Check each page for its operating-system version, GPU vendor, laptop/desktop, game, and feature requirements. The Windows 11 guide is the primary OS reference; use [Windows 10 legacy notes](windows-10-legacy.html) for older systems.
+This guide is hardware-agnostic, but individual instructions are not always interchangeable. Check each page for its operating-system version, GPU vendor, laptop/desktop, game, and feature requirements. The Windows 11 guide is the primary OS reference; use [Windows 10 legacy notes]({{ '/docs/windows/windows-10/' | relative_url }}) for older systems.
 
 ## Next steps
 
-- [Choose a route by symptom](start-here.html)
-- [Find the bottleneck](02-find-the-bottleneck.html)
-- [Measure a change](16-benchmark-templates.html)
-- [Browse game guides](games/)
+- [Choose a route by symptom]({{ '/docs/start/start-here/' | relative_url }})
+- [Find the bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
+- [Measure a change]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Browse game guides]({{ '/docs/games/' | relative_url }})

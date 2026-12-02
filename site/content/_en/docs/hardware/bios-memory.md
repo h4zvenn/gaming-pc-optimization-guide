@@ -5,7 +5,9 @@ title: "BIOS & Hardware"
 description: "Review BIOS and hardware settings that affect gaming performance, stability, and memory configuration."
 lang: en
 translation_key: bios-and-hardware
-permalink: /docs/03-bios-and-hardware.html
+permalink: /docs/hardware/bios-memory/
+redirect_from:
+  - /docs/03-bios-and-hardware.html
 ---
 
 
@@ -89,7 +91,7 @@ If the system is stable and the new version has no relevant fixes, updating is n
 
 By default, RAM may run at JEDEC baseline speeds instead of the kit’s advertised speed.
 
-For platform-specific memory profiles and tuning risks, see [AMD CPU settings](hardware/amd.html) or [Intel CPU settings](hardware/intel.html).
+For platform-specific memory profiles and tuning risks, see [AMD CPU settings]({{ '/docs/hardware/amd/' | relative_url }}) or [Intel CPU settings]({{ '/docs/hardware/intel/' | relative_url }}).
 
 ### What to enable
 
@@ -101,7 +103,7 @@ Select the profile recommended for your RAM kit, usually `Profile 1`.
 
 ### Verify in Windows
 
-Use the [read-only diagnostics menu](09-powershell-diagnostics.html) to inspect the memory modules and their configured speeds. The manual command is also available in the diagnostics guide.
+Use the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to inspect the memory modules and their configured speeds. The manual command is also available in the diagnostics guide.
 
 > **Note:** In CPU-Z and similar tools, DRAM frequency can appear at roughly half of the advertised value because DDR means Double Data Rate. For example, about 3000 MHz DRAM corresponds to DDR5-6000.
 
@@ -191,7 +193,7 @@ Do not force Gen4 or Gen5 for “free FPS” if `Auto` already selects the maxim
 
 ## CPU: PBO, Curve Optimizer, and overclocking
 
-See the platform-specific guides for [AMD CPU settings](hardware/amd.html) and [Intel CPU settings](hardware/intel.html). The guidance below remains the shared safety baseline.
+See the platform-specific guides for [AMD CPU settings]({{ '/docs/hardware/amd/' | relative_url }}) and [Intel CPU settings]({{ '/docs/hardware/intel/' | relative_url }}). The guidance below remains the shared safety baseline.
 
 This is an optional advanced step, mostly relevant for some AMD Ryzen systems.
 
@@ -303,4 +305,4 @@ Proper BIOS setup is not maximum overclocking. For most gaming PCs, this is enou
 
 ## Next step
 
-[Drivers & Updates](04-drivers-and-updates.html)
+[Drivers & Updates]({{ '/docs/windows/drivers/' | relative_url }})
