@@ -10,6 +10,22 @@ redirect_from:
   - /docs/20-network-and-wifi.html
 ---
 
+## Is it lag or low FPS?
+
+If the picture freezes or looks choppy but the game server responds normally, check PC performance. If your character jumps backward, shots register late or you disconnect while FPS stays steady, check the network.
+
+## A quick home network test
+
+Pause downloads on your PC and other devices if possible. Test a match with an Ethernet cable instead of Wi-Fi. Open the game's network statistics and compare ping and packet loss.
+
+For a basic connection check, open Terminal and run:
+
+```powershell
+ping 1.1.1.1 -n 20
+```
+
+This tests a public host, not your game server. A failed ping can also mean the host blocks ICMP. If the game alone has high ping, check its selected region and server status.
+
 ## Identify the problem
 
 | Symptom | Likely direction |

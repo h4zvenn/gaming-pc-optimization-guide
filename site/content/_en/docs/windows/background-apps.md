@@ -10,6 +10,16 @@ redirect_from:
   - /docs/07-background-apps.html
 ---
 
+## Find what is slowing down your PC
+
+While the problem is happening, press **Ctrl + Shift + Esc**. In Processes, click CPU, GPU, Memory or Disk to sort by usage. Look for a familiar app doing work you do not need during a match, such as a browser streaming video or a launcher downloading an update.
+
+Open that app and pause its activity or close it normally. Do not end unfamiliar Windows processes. A high RAM percentage is not automatically a problem: check whether performance actually improves.
+
+## Stop an app starting with Windows
+
+In Task Manager, open Startup apps. Right-click a recognizable nonessential app and choose Disable. Restart Windows to check. You can enable it again in the same place.
+
 ## Find the source
 
 Open Task Manager → Processes. Sort by CPU, GPU, memory or disk during the problem. Close unnecessary applications normally before ending tasks.
