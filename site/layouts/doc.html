@@ -3,6 +3,11 @@ layout: default
 ---
 {% assign ru = false %}
 {% if page.lang == 'ru' %}{% assign ru = true %}{% endif %}
+{% assign category_id = nil %}
+{% for topic in site.data.guide_nav %}
+  {% assign category_key = 'category-' | append: topic.id %}
+  {% if page.translation_key == category_key %}{% assign category_id = topic.id %}{% endif %}
+{% endfor %}
 {% assign prefix = '' %}
 {% if ru %}{% assign prefix = '/ru' %}{% endif %}
 <div class="doc{% if page.translation_key == 'system-guides' %} doc-library{% endif %}">
@@ -24,6 +29,11 @@ layout: default
     {% if page.description %}<p class="article-lead">{{ page.description | escape }}</p>{% endif %}
     <div class="article-body">
 {{ content }}
+      {% if page.translation_key == 'system-guides' %}
+        {% include guide-nav.html catalog=true %}
+      {% elsif category_id %}
+        {% include guide-nav.html catalog=true group_id=category_id %}
+      {% endif %}
     </div>
     <a class="back-to-top" href="#main-content">{% if ru %}К началу ↑{% else %}Back to top ↑{% endif %}</a>
   </article>

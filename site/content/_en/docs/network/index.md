@@ -7,4 +7,3 @@ translation_key: category-network
 permalink: /docs/network/
 ---
 
-{% include guide-nav.html catalog=true group_id="network" %}

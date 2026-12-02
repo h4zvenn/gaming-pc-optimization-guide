@@ -24,8 +24,11 @@ with tempfile.TemporaryDirectory() as root:
                 page = browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=1)
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 for lang, prefix, opposite in (("en", "", "/ru"), ("ru", "/ru", "")):
-                    for name, route in (("home", "/"), ("library", "/docs/"), ("windows", "/docs/windows/windows-11/"), ("game", "/docs/games/cs2/")):
+                    for name, route in (("home", "/"), ("library", "/docs/"), ("windows", "/docs/windows/windows-11/"), ("game", "/docs/games/cs2/"), ("category", "/docs/start/")):
                         response = page.goto(base + prefix + route)
+                        if width == 1440:
+                            page.screenshot(path=str(output / f"{lang}-{name}-initial.png"), full_page=False)
+                            (output / f"{lang}-{name}.html").write_text(page.content(), encoding="utf-8")
                         assert response and response.ok, (lang, route)
                         expect(page.locator("html")).to_have_attribute("lang", lang)
                         expect(page.locator(".language-switcher .current-lang")).to_have_attribute("lang", lang)
@@ -39,7 +42,10 @@ with tempfile.TemporaryDirectory() as root:
                         if name == "library":
                             expect(page.locator(".guide-catalog-group")).to_have_count(12)
                             expect(page.locator(".doc-nav")).to_have_count(0)
-                        if name in ("windows", "game"):
+                        if name == "category":
+                            expect(page.locator(".article-body .guide-catalog-group")).to_have_count(1)
+                            expect(page.locator(".article-body .guide-catalog-group li")).to_have_count(3)
+                        if name in ("windows", "game", "category"):
                             menu = page.locator(".guide-menu")
                             expect(menu).to_have_count(1)
                             expect(menu.locator(".nav-group[open]")).to_have_count(1)
@@ -61,6 +67,6 @@ with tempfile.TemporaryDirectory() as root:
                 page.close()
             browser.close()
             assert not errors, errors
-            print("Browser checks passed: 32 page/viewport combinations and language navigation.")
+            print("Browser checks passed: 40 page/viewport combinations and language navigation.")
     finally:
         server.shutdown()

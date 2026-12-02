@@ -7,4 +7,3 @@ translation_key: category-start
 permalink: /ru/docs/start/
 ---
 
-{% include guide-nav.html catalog=true group_id="start" %}

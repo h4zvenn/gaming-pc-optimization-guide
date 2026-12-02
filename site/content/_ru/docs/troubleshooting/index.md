@@ -7,4 +7,3 @@ translation_key: category-diagnosis
 permalink: /ru/docs/troubleshooting/
 ---
 
-{% include guide-nav.html catalog=true group_id="diagnosis" %}

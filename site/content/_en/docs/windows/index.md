@@ -7,4 +7,3 @@ translation_key: category-windows
 permalink: /docs/windows/
 ---
 
-{% include guide-nav.html catalog=true group_id="windows" %}
