@@ -8,8 +8,4 @@ translation_key: system-guides
 permalink: /docs/
 ---
 
-New here? Begin with [Choose a problem]({{ '/docs/start/start-here/' | relative_url }}) and follow the four-step workflow. Then open the section relevant to your problem. You do not need to apply every setting.
-
-The sections below match the guide navigator.
-
 {% include guide-nav.html catalog=true %}

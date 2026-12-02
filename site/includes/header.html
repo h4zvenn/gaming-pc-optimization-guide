@@ -16,7 +16,7 @@
         {% endif %}
         {% assign nav_active = false %}
         {% if page.url == nav_url %}{% assign nav_active = true %}{% elsif item.url != '/' and page.url contains nav_url %}{% assign nav_active = true %}{% endif %}
-        {% if item.url == '/docs/' %}{% if page.url contains '/games/' or page.url contains '/hardware/' %}{% assign nav_active = false %}{% endif %}{% endif %}
+        {% if item.url == '/docs/' %}{% if page.url contains '/games/' or page.url contains '/start/' %}{% assign nav_active = false %}{% endif %}{% endif %}
         <a href="{{ nav_url | relative_url }}"{% if nav_active %} class="active"{% endif %}{% if page.url == nav_url %} aria-current="page"{% endif %}>
           {% if current_lang == 'ru' %}{{ item.title_ru }}{% else %}{{ item.title }}{% endif %}
         </a>
