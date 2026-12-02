@@ -1,6 +1,7 @@
 ---
 layout: doc
 lang: ru
+description: "Пример конфига CS2 с отключёнными по умолчанию настройками, тестированием и откатом."
 title: "CS2: пример конфига"
 translation_key: cs2-verified-configurations
 parent_guide: game-cs2
