@@ -1,6 +1,10 @@
-# Trionix Gaming
+<p align="center">
+  <img src="site/assets/img/favicon.svg" alt="Trionix Gaming logo" width="80" height="80">
+</p>
 
-A practical guide to Windows 11 and PC gaming optimization. Learn how to diagnose stuttering, improve frame-time consistency and evaluate settings without relying on miracle tweaks.
+<h1 align="center">Trionix Gaming</h1>
+
+<p align="center">A practical guide to Windows 11 and PC gaming optimization. Learn how to diagnose stuttering, improve frame-time consistency and evaluate settings without relying on miracle tweaks.</p>
 
 **[Open the guide](https://h4zvenn.github.io/trionix-gaming/)** · [Discord community](https://discord.com/invite/U7uGQzK48F)
 
