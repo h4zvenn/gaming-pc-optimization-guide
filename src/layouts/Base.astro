@@ -1,14 +1,15 @@
 ---
-import { absolute, href, prefix, pages, links, navigation, primary, groups, areaFor } from '../lib/content.js';
+import { absolute, href, prefix, pages, links, navigation, primary, groups, areaFor, entryPoints, mainMenu } from '../lib/content.js';
 import '../styles/style.scss';
 const { page } = Astro.props;
 const ru = page.lang === 'ru';
 const homeUrl = prefix(page.lang) + '/';
 const url = page.permalink;
-const name = ru ? 'Trionix Gaming — оптимизация игрового ПК' : 'Trionix Gaming — Windows 11 Optimization Guide';
+const name = ru ? 'Trionix Gaming — оптимизация ПК' : 'Trionix Gaming — PC Optimization';
 const translations = page.translation_key ? pages.filter(p => p.translation_key === page.translation_key) : [];
 const group = groups.find(g=>url.startsWith(prefix(page.lang)+g.path));
-const currentArea = page.translation_key==='ultimate-pc-gaming-guide-2026' ? null : group ? areaFor(group.id) : url.startsWith('/downloads/') ? primary.find(a=>a.id==='tools') : null;
+const areaId = page.translation_key==='ultimate-pc-gaming-guide-2026' ? 'optimization' : page.translation_key==='powershell-diagnostics' ? 'powershell' : group ? areaFor(group.id)?.id : url.startsWith('/downloads/') ? 'tools' : null;
+const currentArea = entryPoints.find(a=>a.id===areaId);
 const sectionUrl = currentArea ? prefix(page.lang)+currentArea.path : prefix(page.lang)+'/docs/';
 const section = currentArea ? currentArea[page.lang] : (ru?'Все руководства':'All guides');
 const crumbs = [{name:ru?'Главная':'Home',url:homeUrl}, ...(url===homeUrl?[]:[{name:section,url:sectionUrl}, ...(url===sectionUrl?[]:[{name:page.title,url}])])];
@@ -48,7 +49,7 @@ const schema = [
     <div class="header-container">
       <a href={href(homeUrl)} class="site-title"><img src={href('/assets/img/favicon.svg')} alt="" width="32" height="32" /><span>Trionix <em>Gaming</em></span></a>
       <nav class="site-nav" aria-label={ru?'Главное меню':'Main navigation'}>
-        {primary.map(item=>{const target=prefix(page.lang)+item.path;return <a href={href(target)} class:list={{active:currentArea?.id===item.id}} aria-current={url===target?'page':undefined}>{item.nav[page.lang]}</a>})}
+        {mainMenu.map(item=>{const target=prefix(page.lang)+item.path;return <a href={href(target)} class:list={{active:currentArea?.id===item.id}} aria-current={url===target?'page':undefined}>{item.nav[page.lang]}</a>})}
       </nav>
       <div class="header-actions-group">
         <nav class="language-switcher" aria-label={ru?'Язык сайта':'Website language'}>
@@ -61,7 +62,7 @@ const schema = [
   <footer class="site-footer">
     <div class="container">
       <a class="footer-brand" href={href(homeUrl)}><img src={href('/assets/img/favicon.svg')} width="24" height="24" alt="" />Trionix Gaming</a>
-      <nav class="footer-links" aria-label={ru?'Дополнительные ссылки':'Footer links'}><a href={href(prefix(page.lang)+'/docs/')}>{ru?'Все руководства':'All guides'}</a><a href={links.repository}>GitHub</a><a href={links.issues}>{ru?'Сообщить об ошибке':'Report an issue'}</a><a href={links.license}>MIT</a></nav>
+      <nav class="footer-links" aria-label={ru?'Дополнительные ссылки':'Footer links'}><a href={href(prefix(page.lang)+'/docs/')}>{ru?'Все руководства':'All guides'}</a><a href={href(prefix(page.lang)+'/docs/games/')}>{ru?'Игры':'Games'}</a><a href={links.repository}>GitHub</a><a href={links.issues}>{ru?'Сообщить об ошибке':'Report an issue'}</a><a href={links.license}>MIT</a></nav>
     </div>
     {(page.layout==='home'||url.includes('/docs/games/')) && <div class="container game-legal">
       <p>Trionix Gaming is an independent fan project, not affiliated with the game publishers. Game artwork and trademarks belong to their respective owners; the repository MIT license does not apply to third-party artwork.</p>

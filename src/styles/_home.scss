@@ -62,3 +62,14 @@
 
 .home-all-guides { display:flex; flex-wrap:wrap; align-items:center; gap:20px; }
 #problems-heading { scroll-margin-top:100px; }
+
+.home-hero { min-height:360px; }
+.toolkit-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.toolkit-grid .library-category { display:flex; flex-direction:column; align-items:stretch; justify-content:start; gap:12px; padding:0 0 16px; height:100%; }
+.toolkit-grid .library-cover { width:100%; }
+.toolkit-grid .library-arrow { align-self:flex-end; margin-top:auto; }
+.toolkit-links { display:flex; flex-wrap:wrap; gap:12px 24px; margin-top:20px; font-size:.9rem; }
+.secondary-games { display:flex; justify-content:space-between; align-items:center; gap:20px; border-top:1px solid var(--border); padding-top:24px; }
+.secondary-games h2 { font-size:1.15rem; margin:0; }
+.secondary-games p { color:var(--muted); font-size:.9rem; margin:6px 0 0; }
+@media (max-width:800px) { .home-hero { min-height:0; } .toolkit-grid { grid-template-columns:1fr; gap:0; } .toolkit-grid .library-category { flex-direction:row; align-items:center; padding:14px 0; } .toolkit-grid .library-cover { width:clamp(104px,25vw,160px); } .toolkit-grid .library-arrow { align-self:center; margin:0; } .secondary-games { align-items:flex-start; flex-direction:column; } }

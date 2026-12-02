@@ -1,6 +1,5 @@
 ---
-import { home, href, prefix, localized } from '../lib/content.js';
-import GameCover from './GameCover.astro';
+import { home, href, prefix, entryPoints, categoryArt } from '../lib/content.js';
 const {page}=Astro.props;
 const ru=page.lang==='ru';
 const pre=prefix(page.lang);
@@ -9,14 +8,35 @@ const h=(p)=>href(pre+p);
 ---
 <section class="home-hero">
   <div class="hero-visual" aria-hidden="true"><img src="https://images.pexels.com/photos/27559560/pexels-photo-27559560/free-photo-of-a-computer-desk-with-a-monitor-and-speakers.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="" width="1260" height="750" fetchpriority="high" referrerpolicy="no-referrer"/></div>
-  <div class="home-hero-text"><p class="hero-eyebrow">{t.eyebrow}</p><h1>{t.title} <span>{t.accent}</span></h1><p class="hero-subtitle">{t.intro}</p><div class="hero-actions"><a class="button button-primary" href={h('/docs/knowledge-base/optimization-overview/')}><span>{ru?'Настроить ПК от А до Я':'Complete PC setup'} &nbsp;→</span></a><a class="button button-secondary" href="#problems-heading"><span>{ru?'Решить проблему':'Fix a problem'}</span></a></div></div>
+  <div class="home-hero-text"><p class="hero-eyebrow">{t.eyebrow}</p><h1>{t.title} <span>{t.accent}</span></h1><p class="hero-subtitle">{t.intro}</p><div class="hero-actions"><a class="button button-primary" href={h('/docs/knowledge-base/optimization-overview/')}><span>{ru?'Полная настройка ПК':'Full optimization guide'} &nbsp;→</span></a><a class="button button-secondary" href="#problems-heading"><span>{ru?'Решить проблему':'Fix a problem'}</span></a></div></div>
   <a class="photo-credit" href="https://www.pexels.com/photo/a-computer-desk-with-a-monitor-and-speakers-27559560/">Photo: minhphuc .workspace / Pexels</a>
 </section>
-<section class="home-section" aria-labelledby="problems-heading"><div class="section-heading"><h2 id="problems-heading">{t.problemsTitle}</h2><p>{t.problemsIntro}</p></div><div class="tile-grid">{t.problems.map(p=><a class="tile" href={h(p[3])}><strong>{p[1]}</strong><span>{p[2]}</span></a>)}</div></section>
-<section class="home-section home-games" aria-label={t.gamesTitle}>
-<section class="games-section" aria-labelledby="games-heading">
-    <div class="section-heading section-heading-inline"><div><p class="section-kicker">{ru?'Руководства':'Guides'}</p><h2 id="games-heading">{t.gamesTitle}</h2></div><a class="section-link" href={h('/docs/games/')}>{t.gamesLink} →</a></div>
-    <div class="game-list">{t.featuredGames.map(key=>{const target=localized(key,page.lang);return target&&<a class="game-row" href={href(target.permalink)}><GameCover gameKey={key}/><span class="game-copy"><strong>{target.title}</strong><span>{target.description}</span></span><span class="game-arrow" aria-hidden="true">→</span></a>})}</div>
-  </section>
+<section class="home-section optimization-toolkit" aria-labelledby="toolkit-heading">
+  <div class="section-heading">
+    <h2 id="toolkit-heading">{ru?'Инструменты оптимизации':'Optimization toolkit'}</h2>
+    <p>{ru?'Команды, программы и параметры системы — сразу к нужному инструменту.':'Commands, software and system settings, without extra navigation.'}</p>
+  </div>
+  <div class="toolkit-grid">
+    {entryPoints.slice(1,4).map(group=>{const art=categoryArt[group.id];return <a class="library-category" href={h(group.path)}>
+      <img class="library-cover" src={href(art.image)} alt="" width={art.width??800} height={art.height??450} decoding="async" />
+      <div class="library-category-copy"><strong>{group[page.lang]}</strong><span>{group.description[page.lang]}</span></div>
+      <span class="library-arrow" aria-hidden="true">→</span>
+    </a>})}
+  </div>
+  <div class="toolkit-links">
+    <a href={h('/docs/utilities/system-utilities/')}>{ru?'Каталог программ':'Software catalog'} →</a>
+    <a href={h('/docs/utilities/optimization-tools/')}>{ru?'GitHub-проекты':'GitHub projects'} →</a>
+    <a href={href('/downloads/')}>{ru?'Скрипты и файлы · EN':'Scripts & downloads'} →</a>
+  </div>
 </section>
-<section class="home-section home-all-guides"><a class="button button-secondary" href={h('/docs/')}>{ru?'Все руководства':'All guides'} →</a><a class="section-link" href={href('/downloads/')}>{ru?'Файлы для скачивания · EN':'Download files'} →</a></section>
+<section class="home-section" aria-labelledby="problems-heading"><div class="section-heading"><h2 id="problems-heading">{t.problemsTitle}</h2><p>{t.problemsIntro}</p></div><div class="tile-grid">{t.problems.map(p=><a class="tile" href={h(p[3])}><strong>{p[1]}</strong><span>{p[2]}</span></a>)}</div></section>
+<section class="home-section home-all-guides">
+  <a class="button button-secondary" href={h('/docs/')}>{ru?'Все руководства':'All guides'} →</a>
+  <a class="section-link" href={h('/docs/hardware/')}>{ru?'BIOS и оборудование':'BIOS & hardware'} →</a>
+  <a class="section-link" href={h('/docs/troubleshooting/')}>{ru?'Диагностика ПК':'PC diagnostics'} →</a>
+</section>
+<section class="secondary-games">
+  <div><h2>{ru?'Дополнительно: настройки игр':'Optional: game settings'}</h2>
+  <p>{ru?'Когда ПК уже стабилен, настрой графику и задержку конкретной игры.':'Once your PC is stable, fine-tune graphics and latency for individual games.'}</p></div>
+  <a class="section-link" href={h('/docs/games/')}>{ru?'Все игры':'Browse games'} →</a>
+</section>

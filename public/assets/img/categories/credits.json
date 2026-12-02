@@ -81,5 +81,23 @@
     "image": "/assets/img/categories/reference.webp",
     "source": "https://www.pexels.com/photo/creative-workspace-with-notebooks-and-monitors-38888711/",
     "license": "Pexels License"
+  },
+  "optimization": {
+    "image": "/assets/img/categories/optimization.webp",
+    "source": "https://www.pexels.com/photo/computer-setup-in-dark-room-7720712/",
+    "original_url": "https://images.pexels.com/photos/7720712/pexels-photo-7720712.jpeg?auto=compress&cs=tinysrgb&w=1100",
+    "credit": "Pexels — PC setup photograph",
+    "license": "Pexels License",
+    "width": 800,
+    "height": 450
+  },
+  "powershell": {
+    "image": "/assets/img/categories/powershell.webp",
+    "source": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command",
+    "credit": "Original Trionix Gaming — actual PowerShell command output",
+    "license": "Original project illustration, no third-party artwork",
+    "width": 800,
+    "height": 450,
+    "note": "Real output from Get-Command, typeset for the website. Not an application screenshot."
   }
 }

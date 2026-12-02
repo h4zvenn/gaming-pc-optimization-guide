@@ -1,5 +1,5 @@
 ---
-import { groups, primary, areaFor, href, prefix, localized, gameArt, categoryArt, markdown } from '../lib/content.js';
+import { groups, primary, entryPoints, areaFor, href, prefix, localized, gameArt, categoryArt, markdown } from '../lib/content.js';
 import GameCover from './GameCover.astro';
 const { page } = Astro.props;
 const ru=page.lang==='ru';
@@ -7,7 +7,7 @@ const pre=prefix(page.lang);
 const library=pre+'/docs/';
 const section=groups.find(g=>page.permalink.startsWith(pre+g.path));
 const area=section&&areaFor(section.id);
-const parent=page.translation_key==='ultimate-pc-gaming-guide-2026'?null:area??section;
+const parent=['ultimate-pc-gaming-guide-2026','powershell-diagnostics'].includes(page.translation_key)?null:area??section;
 const visibleGroups=section&&area?.id===section.id?area.groups.map(id=>groups.find(g=>g.id===id)):(section?[section]:[]);
 const directory=page.directory_group;
 const game=gameArt[page.translation_key];
@@ -26,7 +26,7 @@ const games=groups.find(g=>g.id==='games');
     {game&&<figure class="game-guide-cover"><GameCover gameKey={page.translation_key}/><figcaption>{ru?'Изображение':'Artwork'}: <a href={game.source}>{game.owner}</a></figcaption></figure>}
     <div class="article-body">
       {directory==='all' ? <div class="guide-library">
-        {primary.map(group=>{const art=categoryArt[group.id];return <div class="library-entry">
+        {entryPoints.map(group=>{const art=categoryArt[group.id];return <div class="library-entry">
           <a class="library-category" href={href(pre+group.path)}>
             <img class="library-cover" src={href(art.image)} alt="" width={art.width??640} height={art.height??360} decoding="async" />
             <div class="library-category-copy"><strong>{group[page.lang]}</strong><span>{group.description[page.lang]}</span></div>
@@ -34,8 +34,8 @@ const games=groups.find(g=>g.id==='games');
           </a>
         </div>})}
         <details class="library-credits"><summary>{ru?'Источники изображений':'Image credits'}</summary>
-          <ul>{primary.map(group=>{const art=categoryArt[group.id];return <li><a href={art.source}>{art.credit}</a></li>})}</ul>
-          <p>Microsoft product screenshot © Microsoft Corporation. Used for educational reference. CapFrameX screenshots illustrate its interface, not results measured by Trionix Gaming. Trionix Gaming was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. Third-party images are not covered by the repository MIT license.</p>
+          <ul>{entryPoints.map(group=>{const art=categoryArt[group.id];return <li><a href={art.source}>{art.credit}</a></li>})}</ul>
+          <p>PowerShell preview contains actual command output formatted for readability. Microsoft product screenshot © Microsoft Corporation. Used for educational reference. CapFrameX screenshots illustrate its interface, not results measured by Trionix Gaming. Trionix Gaming was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. Third-party images are not covered by the repository MIT license.</p>
         </details>
       </div>:directory==='games'?<div class="game-directory">
         {games.items.filter(g=>gameArt[g.key]).map(g=>{const target=localized(g.key,page.lang);const art=gameArt[g.key];return target&&<div class="game-directory-item">

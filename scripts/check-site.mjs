@@ -51,14 +51,18 @@ for(const [route,p] of routes){
   assert.equal($('.doc-nav,.guide-search,.article-toc,.on-this-page').length,0,route);
   const pre=p.lang==='ru'?'/ru':'';
   const group=catalog.groups.find(g=>route.startsWith(pre+g.path));
-  const area=p.translation_key==='ultimate-pc-gaming-guide-2026'?null:group?catalog.primary.find(a=>a.groups.includes(group.id)):route.startsWith('/downloads/')?catalog.primary.find(a=>a.id==='tools'):null;
-  assert.deepEqual($('.site-nav a').toArray().map(e=>$(e).attr('href')),catalog.primary.map(a=>base+pre+a.path),route+' menu order');
+  const areaId=p.translation_key==='ultimate-pc-gaming-guide-2026'?'optimization':p.translation_key==='powershell-diagnostics'?'powershell':group?catalog.primary.find(a=>a.groups.includes(group.id))?.id:route.startsWith('/downloads/')?'tools':null;
+  const menu=catalog.entryPoints.filter(a=>a.id!=='games');
+  const area=menu.find(a=>a.id===areaId);
+  assert.deepEqual($('.site-nav a').toArray().map(e=>$(e).attr('href')),menu.map(a=>base+pre+a.path),route+' menu order');
   assert.equal($('.site-nav a.active').length,area?1:0,route+' active navigation');
   if(area)assert.equal($('.site-nav a.active').attr('href'),base+pre+area.path,route+' active section');
   if(p.layout==='home'){
     assert.equal($('.home-hero .button-primary').attr('href'),base+pre+'/docs/knowledge-base/optimization-overview/');
     assert.equal($('.home-hero .button-secondary').attr('href'),'#problems-heading');
-    assert.equal($('.full-guide,.topic-directory,.resource-grid').length,0,'Duplicate home navigation');
+    assert.deepEqual($('.optimization-toolkit .library-category').toArray().map(e=>$(e).attr('href')),catalog.entryPoints.slice(1,4).map(a=>base+pre+a.path),route+' priority tools');
+    assert.equal($('.game-list,.full-guide,.topic-directory,.resource-grid').length,0,'Duplicate home navigation');
+    assert.equal($('.secondary-games a').attr('href'),base+pre+'/docs/games/');
   }
   const other=p.lang==='ru'?'en':'ru';
   const translation=keys.get(other+':'+p.translation_key);
@@ -67,7 +71,7 @@ for(const [route,p] of routes){
     assert.equal($('link[rel=alternate][hreflang='+other+']').attr('href'),origin+base+translation.permalink);
   }
   if(p.directory_group==='all'){
-    const expected=catalog.primary.map(a=>base+(p.lang==='ru'?'/ru':'')+a.path);
+    const expected=catalog.entryPoints.map(a=>base+(p.lang==='ru'?'/ru':'')+a.path);
     assert.deepEqual($('.library-category').toArray().map(e=>$(e).attr('href')),expected,route);
     assert.equal($('.library-category img.library-cover').length,expected.length,route+' category images');
     assert.equal($('.library-credits a').length,expected.length,route+' image credits');
