@@ -14,7 +14,7 @@ layout: default
     </div>
   </div>
   <div class="session-panel">
-    <div class="session-heading"><span aria-hidden="true">[01—03]</span><h2>{{ t.panel | escape }}</h2></div>
+    <div class="session-heading"><h2>{{ t.panel | escape }}</h2></div>
     <ol class="home-method">
       {% for step in t.steps %}<li><a href="{{ prefix | append: step[2] | relative_url }}"><strong>{{ step[0] | escape }} <span aria-hidden="true">↗</span></strong><span>{{ step[1] | escape }}</span></a></li>{% endfor %}
     </ol>
@@ -22,24 +22,32 @@ layout: default
   </div>
 </section>
 <section class="home-section" aria-labelledby="problems-heading">
-  <div class="section-heading"><span class="section-number" aria-hidden="true">01 /</span><div><h2 id="problems-heading">{{ t.problemsTitle | escape }}</h2><p>{{ t.problemsIntro | escape }}</p></div></div>
+  <div class="section-heading"><div><h2 id="problems-heading">{{ t.problemsTitle | escape }}</h2><p>{{ t.problemsIntro | escape }}</p></div></div>
   <div class="tile-grid">
-    {% for problem in t.problems %}<a class="tile" href="{{ prefix | append: problem[3] | relative_url }}"><span class="tile-number" aria-hidden="true">{{ problem[0] | escape }}</span><strong>{{ problem[1] | escape }}</strong><span>{{ problem[2] | escape }}</span></a>{% endfor %}
+    {% for problem in t.problems %}<a class="tile" href="{{ prefix | append: problem[3] | relative_url }}"><strong>{{ problem[1] | escape }}</strong><span>{{ problem[2] | escape }}</span></a>{% endfor %}
   </div>
 </section>
+<section class="home-section" aria-labelledby="topics-heading">
+  <div class="section-heading"><div><h2 id="topics-heading">{% if page.lang == 'ru' %}Разделы руководства{% else %}Browse by topic{% endif %}</h2><p>{% if page.lang == 'ru' %}Выбери раздел, который нужен именно сейчас.{% else %}Find the relevant guide without changing settings you do not need to touch.{% endif %}</p></div></div>
+  <ul class="topic-directory">
+    {% for group in site.data.guide_nav %}
+    <li><a href="{{ prefix | append: group.path | relative_url }}"><strong>{{ group[page.lang] | escape }}</strong><span aria-hidden="true">→</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
 <section class="home-section games-section" aria-labelledby="games-heading">
-  <div class="section-heading"><span class="section-number" aria-hidden="true">02 /</span><div><h2 id="games-heading">{{ t.gamesTitle | escape }}</h2><p>{{ t.gamesIntro | escape }}</p></div></div>
+  <div class="section-heading"><div><h2 id="games-heading">{{ t.gamesTitle | escape }}</h2><p>{{ t.gamesIntro | escape }}</p></div></div>
   <div class="game-grid">
     {% assign games = site.data.guide_nav | where: 'id', 'games' | first %}
     {% for game in games.items %}{% if game.key == 'game-guides' %}{% continue %}{% endif %}
       {% assign target = site[page.lang] | where: 'translation_key', game.key | first %}{% unless target %}{% assign target = site.en | where: 'translation_key', game.key | first %}{% endunless %}{% unless target %}{% continue %}{% endunless %}
-      <a class="game-link" href="{{ target.url | relative_url }}"><span class="game-number" aria-hidden="true">0{{ forloop.index }}</span><strong>{{ game[page.lang] | escape }}</strong><span aria-hidden="true">↗</span></a>
+      <a class="game-link" href="{{ target.url | relative_url }}"><strong>{{ game[page.lang] | escape }}</strong><span aria-hidden="true">↗</span></a>
     {% endfor %}
   </div>
   <a class="section-link" href="{{ prefix | append: '/docs/games/' | relative_url }}">{{ t.gamesLink | escape }} →</a>
 </section>
 <section class="home-section" aria-labelledby="tools-heading">
-  <div class="section-heading"><span class="section-number" aria-hidden="true">03 /</span><div><h2 id="tools-heading">{{ t.toolTitle | escape }}</h2></div></div>
+  <div class="section-heading"><div><h2 id="tools-heading">{{ t.toolTitle | escape }}</h2></div></div>
   <div class="resource-grid">
     {% for tool in t.tools %}
       {% assign tool_url = tool[3] %}{% unless tool_url contains '/downloads/' %}{% assign tool_url = prefix | append: tool_url %}{% endunless %}

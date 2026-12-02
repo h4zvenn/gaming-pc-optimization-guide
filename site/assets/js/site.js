@@ -17,7 +17,7 @@
         let groupMatches = 0;
         const groupName = group.querySelector('summary').textContent.toLocaleLowerCase();
         group.querySelectorAll('li').forEach(item => {
-          const match = !query || (groupName + ' ' + item.textContent + ' ' + item.dataset.search).toLocaleLowerCase().includes(query);
+          const match = !query || (groupName + ' ' + item.textContent + ' ' + (item.dataset.search || '')).toLocaleLowerCase().includes(query);
           item.hidden = !match;
           if (match) groupMatches++;
         });
