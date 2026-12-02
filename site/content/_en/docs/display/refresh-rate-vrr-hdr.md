@@ -4,7 +4,9 @@ title: "Display"
 description: "Refresh rate, VRR, HDR and stable display settings."
 lang: en
 translation_key: display-basics
-permalink: /docs/display-basics.html
+permalink: /docs/display/refresh-rate-vrr-hdr/
+redirect_from:
+  - /docs/display-basics.html
 ---
 
 This guide is a starting checklist, not a measured ranking of monitors. Record the original settings and change one variable at a time.

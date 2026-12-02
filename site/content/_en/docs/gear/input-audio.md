@@ -4,7 +4,9 @@ title: "Gaming Gear"
 description: "Mouse, keyboard, audio and controller setup."
 lang: en
 translation_key: gaming-gear
-permalink: /docs/gaming-gear.html
+permalink: /docs/gear/input-audio/
+redirect_from:
+  - /docs/gaming-gear.html
 ---
 
 Keep a profile for each game and record original device settings. There is no universal competitive preset.

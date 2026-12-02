@@ -5,9 +5,11 @@ title: "Benchmark Templates"
 description: "Measure performance changes with repeatable tests and record results before and after optimization."
 lang: en
 translation_key: benchmark-templates
-permalink: /docs/16-benchmark-templates.html
+permalink: /docs/benchmarks/benchmark-templates/
 last_checked: 2026-11-03
 applicable_to: Windows 11, Windows 10 (legacy), NVIDIA, AMD, Intel GPU and CPU
+redirect_from:
+  - /docs/16-benchmark-templates.html
 ---
 
 
@@ -187,7 +189,7 @@ For every recommendation, record:
 
 Do not publish “up to +X% FPS” claims without your own reproducible measurement. Do not present patch-specific behavior as a permanent rule.
 
-Third-party tools are covered in [Optimization Tools Evidence](18-optimization-tools-evidence.html).
+Third-party tools are covered in [Optimization Tools Evidence]({{ '/docs/utilities/optimization-tools/' | relative_url }}).
 
 ---
 
@@ -211,6 +213,6 @@ Restore the baseline setting when performance regresses, the comparison is incon
 
 ## Related guides
 
-- [Find the Bottleneck](02-find-the-bottleneck.html)
-- [Temperatures and Stability](10-temperatures-stability.html)
-- [Common Builds](17-common-builds-quick-cards.html)
+- [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
+- [Temperatures and Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
+- [Common Builds]({{ '/docs/hardware/build-examples/' | relative_url }})

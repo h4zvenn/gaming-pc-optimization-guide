@@ -5,7 +5,9 @@ title: "Game Template"
 description: "Template for creating consistent game-specific optimization guides."
 lang: en
 translation_key: game-template
-permalink: /docs/games/template.html
+permalink: /docs/games/template/
+redirect_from:
+  - /docs/games/template.html
 ---
 
 
@@ -27,18 +29,18 @@ permalink: /docs/games/template.html
 
 Complete the general preparation flow first:
 
-1. [Before You Start](../01-before-you-start.html)
-2. [Find the Bottleneck](../02-find-the-bottleneck.html)
-3. [BIOS & Hardware](../03-bios-and-hardware.html)
-4. [Drivers & Updates](../04-drivers-and-updates.html)
-5. [Windows 11 Gaming Settings](../05-windows-11.html)
-6. [GPU Settings](../06-gpu-settings.html)
-7. [Background Apps](../07-background-apps.html)
-8. [Services & Security](../08-services-and-security.html)
-9. [PowerShell Diagnostics](../09-powershell-diagnostics.html)
-10. [Temperatures & Stability](../10-temperatures-stability.html)
+1. [Before You Start]({{ '/docs/start/prepare/' | relative_url }})
+2. [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
+3. [BIOS & Hardware]({{ '/docs/hardware/bios-memory/' | relative_url }})
+4. [Drivers & Updates]({{ '/docs/windows/drivers/' | relative_url }})
+5. [Windows 11 Gaming Settings]({{ '/docs/windows/windows-11/' | relative_url }})
+6. [GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }})
+7. [Background Apps]({{ '/docs/windows/background-apps/' | relative_url }})
+8. [Services & Security]({{ '/docs/windows/services/' | relative_url }})
+9. [PowerShell Diagnostics]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }})
+10. [Temperatures & Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
 
-Apply only the game-specific items below that match your symptom. Validate every change with the [Benchmark Templates](../16-benchmark-templates.html).
+Apply only the game-specific items below that match your symptom. Validate every change with the [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ---
 
@@ -93,11 +95,11 @@ Only list settings that exist in the game. Remove rows that do not apply.
 
 | Symptom | First check | Link |
 | --- | --- | --- |
-| Low FPS | Identify GPU or CPU bottleneck | [Find the Bottleneck](../02-find-the-bottleneck.html) |
-| Stutter or bad frame times | Check shaders, storage, VRAM, and background load | [Find the Bottleneck](../02-find-the-bottleneck.html) |
-| Input latency | Check FPS cap, V-Sync, Reflex, Anti-Lag, and overlays | [GPU Settings](../06-gpu-settings.html) |
-| Network latency or packet loss | Check downloads, Ethernet, router, ISP, and server region | [PowerShell Diagnostics](../09-powershell-diagnostics.html#network) |
-| Crashes or launch failure | Check anti-cheat, game files, drivers, and recent changes | [Troubleshooting Trees](../15-troubleshooting-decision-trees.html) |
+| Low FPS | Identify GPU or CPU bottleneck | [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}) |
+| Stutter or bad frame times | Check shaders, storage, VRAM, and background load | [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}) |
+| Input latency | Check FPS cap, V-Sync, Reflex, Anti-Lag, and overlays | [GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }}) |
+| Network latency or packet loss | Check downloads, Ethernet, router, ISP, and server region | [PowerShell Diagnostics]({{ '/docs/utilities/powershell-diagnostics/#network' | relative_url }}) |
+| Crashes or launch failure | Check anti-cheat, game files, drivers, and recent changes | [Troubleshooting Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }}) |
 
 Add game-specific failure modes, such as shader-compilation stutter, asset-streaming issues, or anti-cheat launch failures.
 
@@ -135,6 +137,6 @@ Mark each recommendation as `verified`, `needs-verification`, or `deprecated`, a
 
 ## Related guides
 
-- [Game Guides](./)
-- [Benchmark Templates](../16-benchmark-templates.html)
-- [Troubleshooting Trees](../15-troubleshooting-decision-trees.html)
+- [Game Guides]({{ '/docs/games/' | relative_url }})
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Troubleshooting Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }})

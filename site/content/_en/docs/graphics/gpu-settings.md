@@ -5,9 +5,11 @@ title: "GPU Settings"
 description: "Configure NVIDIA, AMD, and Intel graphics settings for performance, latency, and visual quality."
 lang: en
 translation_key: gpu-settings
-permalink: /docs/06-gpu-settings.html
+permalink: /docs/graphics/gpu-settings/
 last_checked: 2026-11-03
 applicable_to: Windows 11, Windows 10 (legacy), NVIDIA, AMD, Intel GPU and CPU
+redirect_from:
+  - /docs/06-gpu-settings.html
 ---
 
 Configure graphics driver settings per game, not globally. One game may benefit from a setting while another gets bugs, image degradation, or instability.
@@ -139,9 +141,9 @@ Use the guide for your GPU vendor for control-panel features, driver tools, and 
 
 | GPU vendor | Guide |
 | --- | --- |
-| NVIDIA | [NVIDIA GPU settings](hardware/nvidia.html) |
-| AMD | [AMD GPU settings](hardware/amd.html) |
-| Intel | [Intel GPU settings](hardware/intel.html) |
+| NVIDIA | [NVIDIA GPU settings]({{ '/docs/hardware/nvidia/' | relative_url }}) |
+| AMD | [AMD GPU settings]({{ '/docs/hardware/amd/' | relative_url }}) |
+| Intel | [Intel GPU settings]({{ '/docs/hardware/intel/' | relative_url }}) |
 
 Keep driver changes per game and start with defaults. Do not force global latency, synchronization, power, or image-quality overrides without a specific test.
 
@@ -221,8 +223,8 @@ Restore the last known-good per-game profile or the specific setting changed. If
 
 ## Related guides
 
-- [NVIDIA GPU settings](hardware/nvidia.html)
-- [AMD GPU settings](hardware/amd.html)
-- [Intel GPU settings](hardware/intel.html)
-- [Background Apps](07-background-apps.html)
-- [Benchmark Templates](16-benchmark-templates.html)
+- [NVIDIA GPU settings]({{ '/docs/hardware/nvidia/' | relative_url }})
+- [AMD GPU settings]({{ '/docs/hardware/amd/' | relative_url }})
+- [Intel GPU settings]({{ '/docs/hardware/intel/' | relative_url }})
+- [Background Apps]({{ '/docs/windows/background-apps/' | relative_url }})
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})

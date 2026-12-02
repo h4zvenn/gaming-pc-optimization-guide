@@ -5,7 +5,9 @@ title: "Minecraft Java"
 description: "Minecraft Java performance settings, JVM options, mods, and testing guidance."
 lang: en
 translation_key: game-minecraft-java
-permalink: /docs/games/minecraft-java.html
+permalink: /docs/games/minecraft-java/
+redirect_from:
+  - /docs/games/minecraft-java.html
 ---
 > Improve Minecraft Java performance by reducing chunk-loading stutter, managing RAM allocation, and testing mods one at a time. Java and Bedrock are separate editions and require different guidance.
 
@@ -23,12 +25,12 @@ permalink: /docs/games/minecraft-java.html
 
 Complete the general preparation flow first:
 
-1. [Before You Start](../01-before-you-start.html)
-2. [Find the Bottleneck](../02-find-the-bottleneck.html)
-3. [Drivers & Updates](../04-drivers-and-updates.html)
-4. [Windows 11 Gaming Settings](../05-windows-11.html)
-5. [Background Apps](../07-background-apps.html)
-6. [Temperatures & Stability](../10-temperatures-stability.html)
+1. [Before You Start]({{ '/docs/start/prepare/' | relative_url }})
+2. [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
+3. [Drivers & Updates]({{ '/docs/windows/drivers/' | relative_url }})
+4. [Windows 11 Gaming Settings]({{ '/docs/windows/windows-11/' | relative_url }})
+5. [Background Apps]({{ '/docs/windows/background-apps/' | relative_url }})
+6. [Temperatures & Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
 
 Do not install performance mods or change JVM arguments until the vanilla game is stable.
 
@@ -152,7 +154,7 @@ Use the same world, seed, coordinates, time, weather, and settings for every run
 | Metrics | Average FPS, 1% lows, 0.1% lows, frame times, RAM usage |
 | Mod testing | Vanilla baseline first, then one mod at a time |
 
-See [Benchmark Templates](../16-benchmark-templates.html) for the full protocol.
+See [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}) for the full protocol.
 
 ---
 
@@ -173,6 +175,6 @@ Use the vanilla baseline first and confirm server rules before testing client mo
 
 ## Related guides
 
-- [Game Guides](./)
-- [Benchmark Templates](../16-benchmark-templates.html)
-- [Troubleshooting Trees](../15-troubleshooting-decision-trees.html)
+- [Game Guides]({{ '/docs/games/' | relative_url }})
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Troubleshooting Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }})

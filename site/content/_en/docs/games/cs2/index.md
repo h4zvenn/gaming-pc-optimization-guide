@@ -5,7 +5,9 @@ title: "Counter-Strike 2"
 description: "Counter-Strike 2 settings, latency, FPS caps, configuration, and testing guidance."
 lang: en
 translation_key: game-cs2
-permalink: /docs/games/cs2.html
+permalink: /docs/games/cs2/
+redirect_from:
+  - /docs/games/cs2.html
 ---
 > Complete guide for improving Counter-Strike 2 performance on Source 2: reduce stutter, improve frame-time consistency, and establish a stable FPS floor. Test every change on your own system.
 
@@ -28,14 +30,14 @@ permalink: /docs/games/cs2.html
 
 Complete the general preparation flow first:
 
-1. [Before You Start](../01-before-you-start.html)
-2. [Find the Bottleneck](../02-find-the-bottleneck.html)
-3. [BIOS & Hardware](../03-bios-and-hardware.html)
-4. [Drivers & Updates](../04-drivers-and-updates.html)
-5. [Windows 11 Gaming Settings](../05-windows-11.html)
-6. [GPU Settings](../06-gpu-settings.html)
-7. [Background Apps](../07-background-apps.html)
-8. [Temperatures & Stability](../10-temperatures-stability.html)
+1. [Before You Start]({{ '/docs/start/prepare/' | relative_url }})
+2. [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
+3. [BIOS & Hardware]({{ '/docs/hardware/bios-memory/' | relative_url }})
+4. [Drivers & Updates]({{ '/docs/windows/drivers/' | relative_url }})
+5. [Windows 11 Gaming Settings]({{ '/docs/windows/windows-11/' | relative_url }})
+6. [GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }})
+7. [Background Apps]({{ '/docs/windows/background-apps/' | relative_url }})
+8. [Temperatures & Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
 
 Do not change CS2 settings until the system is stable and the monitor refresh rate, drivers, temperatures, and background load are checked.
 
@@ -142,7 +144,7 @@ If you experience packet loss or high ping:
 4. Test another server region.
 5. Measure latency to the server region you actually play on.
 
-See [PowerShell Diagnostics](../09-powershell-diagnostics.html#network) for basic connectivity checks.
+See [PowerShell Diagnostics]({{ '/docs/utilities/powershell-diagnostics/#network' | relative_url }}) for basic connectivity checks.
 
 ---
 
@@ -174,7 +176,7 @@ Use one repeatable scenario for every test.
 | Tools | CapFrameX, PresentMon, or HWiNFO |
 | Controls | Same resolution, settings, driver, overlays, and background load |
 
-See [Benchmark Templates](../16-benchmark-templates.html) for the full protocol.
+See [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}) for the full protocol.
 
 ---
 
@@ -198,6 +200,6 @@ The settings above are cautious starting points, not patch-certified results. Co
 
 ## Related guides
 
-- [Game Guides](./)
-- [Benchmark Templates](../16-benchmark-templates.html)
-- [Troubleshooting Trees](../15-troubleshooting-decision-trees.html)
+- [Game Guides]({{ '/docs/games/' | relative_url }})
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Troubleshooting Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }})

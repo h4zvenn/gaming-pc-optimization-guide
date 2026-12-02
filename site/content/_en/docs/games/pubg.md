@@ -5,7 +5,9 @@ title: "PUBG: BATTLEGROUNDS"
 description: "PUBG settings, anti-cheat considerations, graphics options, and performance testing."
 lang: en
 translation_key: game-pubg
-permalink: /docs/games/pubg.html
+permalink: /docs/games/pubg/
+redirect_from:
+  - /docs/games/pubg.html
 ---
 > Improve PUBG performance by finding the CPU or GPU bottleneck, reducing stutter, and testing graphics settings one at a time. Do not modify game files or use unapproved third-party software.
 
@@ -23,13 +25,13 @@ permalink: /docs/games/pubg.html
 
 Complete the general preparation flow first:
 
-1. [Before You Start](../01-before-you-start.html)
-2. [Find the Bottleneck](../02-find-the-bottleneck.html)
-3. [Drivers & Updates](../04-drivers-and-updates.html)
-4. [Windows 11 Gaming Settings](../05-windows-11.html)
-5. [GPU Settings](../06-gpu-settings.html)
-6. [Background Apps](../07-background-apps.html)
-7. [Temperatures & Stability](../10-temperatures-stability.html)
+1. [Before You Start]({{ '/docs/start/prepare/' | relative_url }})
+2. [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
+3. [Drivers & Updates]({{ '/docs/windows/drivers/' | relative_url }})
+4. [Windows 11 Gaming Settings]({{ '/docs/windows/windows-11/' | relative_url }})
+5. [GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }})
+6. [Background Apps]({{ '/docs/windows/background-apps/' | relative_url }})
+7. [Temperatures & Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
 
 Do not change PUBG settings until drivers, temperatures, background load, and monitor refresh rate are checked.
 
@@ -148,7 +150,7 @@ Use one repeatable scenario for every test.
 | Metrics | Average FPS, 1% lows, 0.1% lows, frame times, GPU busy time, temperatures |
 | Controls | Same map, settings, driver, overlays, and background load |
 
-See [Benchmark Templates](../16-benchmark-templates.html) for the full protocol.
+See [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}) for the full protocol.
 
 ---
 
@@ -170,6 +172,6 @@ Renderer and graphics recommendations can change with game patches; verify curre
 
 ## Related guides
 
-- [Game Guides](./)
-- [Benchmark Templates](../16-benchmark-templates.html)
-- [Troubleshooting Trees](../15-troubleshooting-decision-trees.html)
+- [Game Guides]({{ '/docs/games/' | relative_url }})
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Troubleshooting Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }})

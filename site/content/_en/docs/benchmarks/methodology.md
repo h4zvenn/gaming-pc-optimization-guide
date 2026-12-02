@@ -5,7 +5,9 @@ title: "Testing Methodology"
 description: "How recommendations are tested, what to measure, and how to compare before and after."
 lang: en
 translation_key: methodology
-permalink: /docs/methodology.html
+permalink: /docs/benchmarks/methodology/
+redirect_from:
+  - /docs/methodology.html
 ---
 
 ## Testing Conditions
