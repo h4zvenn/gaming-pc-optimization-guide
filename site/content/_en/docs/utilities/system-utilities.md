@@ -48,7 +48,7 @@ GPU specifications and PCIe. Check Graphics Card and Sensors. PCIe can downshift
 
 In-game FPS and temperatures. In Settings → Monitoring, select framerate, frametime, temperatures and GPU usage. Enable Show in On-Screen Display for each item. Leave clocks and voltage at default. Disable the overlay if a game blocks it or stutters.
 
-[Authorized download source — Guru3D](https://www.guru3d.com/download/msi-afterburner-beta-download/) — prefer the final stable build unless you need a beta feature. MSI also distributes the software on its own website.
+[Official MSI download](https://www.msi.com/Landing/Afterburner) — prefer the final stable release. MSI also identifies Guru3D as an authorized source.
 
 ### CapFrameX
 
