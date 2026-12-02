@@ -20,7 +20,7 @@ Free tools for measuring what your PC is doing. They show data. They do not make
 | :--- | :--- | :--- |
 | RAMMap | See how RAM is split between active, standby, modified and free | [Microsoft Sysinternals](https://learn.microsoft.com/en-us/sysinternals/downloads/rammap) |
 | Process Explorer | Find which process uses CPU, RAM or handles | [Microsoft Sysinternals](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer) |
-| Mem Reduct | Monitor memory; manual cleaning only if tested | [memreduct.com](https://www.memreduct.com/) |
+| Mem Reduct | Monitor memory; manual cleaning only if tested | memreduct.com |
 | Resource Monitor | Disk, network, CPU and memory per process (built into Windows, run `resmon`) | Windows |
 | HWiNFO | Temperatures, clocks, power and throttling | [hwinfo.com](https://www.hwinfo.com/) |
 | LatencyMon | Driver latency (DPC/ISR) behind stutter and audio crackle | [resplendence.com](https://www.resplendence.com/latencymon) |

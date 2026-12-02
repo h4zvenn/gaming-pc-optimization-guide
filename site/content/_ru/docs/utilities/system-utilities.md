@@ -20,7 +20,7 @@ redirect_from:
 | --- | --- | --- |
 | RAMMap | Распределение физической памяти | [Microsoft Sysinternals](https://learn.microsoft.com/en-us/sysinternals/downloads/rammap) |
 | Process Explorer | Потребление ресурсов процессами | [Microsoft Sysinternals](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer) |
-| Mem Reduct | Мониторинг памяти; очистка только как эксперимент | [Mem Reduct](https://www.memreduct.com/) |
+| Mem Reduct | Мониторинг памяти; очистка только как эксперимент | Mem Reduct |
 | Resource Monitor | Диск, сеть, процессор, память | Встроенная команда `resmon` |
 | HWiNFO | Температуры, частоты и мощность | [HWiNFO](https://www.hwinfo.com/) |
 | LatencyMon | Диагностика задержек DPC/ISR | [LatencyMon](https://www.resplendence.com/latencymon) |
