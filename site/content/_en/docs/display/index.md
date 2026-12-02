@@ -1,10 +1,9 @@
 ---
 layout: doc
 title: "Display"
-description: "Browse guides in Display."
+description: "Configure refresh rate, VRR, overdrive and HDR."
 lang: en
 translation_key: category-display
 permalink: /docs/display/
+directory_group: display
 ---
-
-{% include guide-nav.html catalog=true group_id="display" %}

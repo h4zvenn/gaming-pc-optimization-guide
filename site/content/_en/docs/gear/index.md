@@ -1,10 +1,9 @@
 ---
 layout: doc
-title: "Gaming Gear"
-description: "Browse guides in Gaming Gear."
+title: "Gaming gear"
+description: "Configure your mouse, keyboard, headset and microphone."
 lang: en
 translation_key: category-gaming-gear
 permalink: /docs/gear/
+directory_group: gaming-gear
 ---
-
-{% include guide-nav.html catalog=true group_id="gaming-gear" %}
