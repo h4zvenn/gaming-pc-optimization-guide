@@ -10,6 +10,22 @@ redirect_from:
   - /docs/05-windows-11.html
 ---
 
+## Quick setup checklist
+
+Before tuning, run `winver` and note your Windows version. Install supported Windows updates, reboot if needed, and confirm the graphics and chipset drivers work. Do not start with registry packs or a clean Windows installation.
+
+| Item | Where to check | Starting point |
+| --- | --- | --- |
+| Display resolution | System → Display | Native resolution |
+| Refresh rate | System → Display → Advanced display | Highest stable rate, not necessarily an overclock |
+| Game Mode | Gaming → Game Mode | On |
+| Background capture | Gaming → Captures | Off if unused |
+| Graphics preference | System → Display → Graphics | Intended GPU on multi-GPU systems |
+| Power mode | System → Power & battery | Balanced as a desktop baseline |
+| Page file | Advanced system settings → Performance → Advanced | System managed |
+
+On a laptop, use AC power and compare the manufacturer's supported performance mode. If an optional monitor overclock causes freezes, return to its rated refresh rate before changing Windows.
+
 ## 1. Turn on Game Mode
 
 Press **Win + I → Gaming → Game Mode** and turn it on. This helps Windows prioritize gaming. It is not a guaranteed FPS boost, but it is a sensible default.
@@ -36,10 +52,20 @@ Open **Settings → Gaming → Captures**. Turn off background recording if you 
 
 Open **Settings → System → Power & battery**. Start with Balanced; on a laptop connected to its charger, compare the manufacturer's performance mode. Press **Ctrl + Shift + Esc**, open Startup apps and disable only recognizable applications you do not need when Windows starts.
 
-## Check the result
+## Troubleshoot one setting at a time
 
-Launch a game you know well and compare the same scene. If FPS is fine but the picture jerks, look at [frame times and stutter]({{ '/docs/troubleshooting/diagnose/' | relative_url }}). Do not disable Defender, Windows Update or the page file for gaming.
+If a game uses the wrong GPU, add its actual executable to Graphics settings, select Options, verify the GPU name and relaunch the game. Compare exclusive fullscreen and borderless only when both are supported. Windowed game optimizations and HAGS are different features; do not toggle them together.
 
-Menu names may differ with your Windows version and language.
+If a game stutters after an update, allow shader compilation to finish, check background downloads and compare the previous graphics settings. Do not routinely delete shader caches. In Settings → System → Storage, review temporary files before deletion, particularly the Downloads category.
+
+Use Task Manager to investigate sustained CPU, GPU and disk activity. Close unnecessary applications normally after saving work. Low free RAM alone does not demonstrate a performance problem. Keep Defender, Windows Update, the firewall and system-managed virtual memory enabled. Menu names may vary with your Windows version.
+
+## Verify and undo
+
+Capture three comparable runs in the same scene. Record average FPS, 1% lows, frame times and temperatures. Change one option and repeat. Restore the original setting if the improvement is not reproducible. If crashes appear, run `perfmon /rel` and inspect the first failure.
+
+Further reading: [frame times and stutter]({{ '/docs/troubleshooting/diagnose/' | relative_url }}).
 
 Sources: [Microsoft — windowed games](https://support.microsoft.com/en-au/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11), [Microsoft — display refresh rate](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows).
+
+Official reference: [Microsoft — startup apps](https://support.microsoft.com/en-us/windows/experience/startup-boot/configure-startup-applications-in-windows).

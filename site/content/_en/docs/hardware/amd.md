@@ -15,9 +15,7 @@ redirect_from:
 
 Search Start for **AMD Software: Adrenalin Edition**. Open Gaming, select your installed game and look at the graphics options. If the game is missing, add it using the application's game management options. Availability depends on your Radeon model and driver.
 
-Start from the default profile rather than enabling every feature. If you want less input delay, test Anti-Lag in a supported game. If you want a smoother picture without tearing, check that FreeSync is enabled on your compatible monitor and in AMD Software. For more FPS, use FSR inside the game if it supports it.
-
-You can return to the default game profile if you notice stutter or other problems.
+Start from the default profile, record existing values and change one feature at a time.
 
 ## Ryzen processors
 
@@ -35,7 +33,24 @@ Open AMD Software: Adrenalin Edition and select a game profile.
 | FSR | Prefer Quality first if GPU-limited |
 | Frame generation | Optional for visual smoothness; not a substitute for responsive base FPS |
 | GPU tuning | Default until a stable baseline exists |
+| Radeon Boost | Off initially; test only if dynamic resolution changes are acceptable |
+| Enhanced Sync | Off initially; test separately if sync behavior is unsatisfactory |
+| Texture filtering | Default/application controlled |
 
-Use Smart Access Memory when supported. Do not stack latency or frame-rate features without testing compatibility. Restore the game profile if problems appear.
+Do not assume Chill and Anti-Lag can always operate together. Check the installed driver's compatibility information. Anti-Lag 2 requires game integration and compatible hardware; it is not the same as the standard driver feature.
+
+## Competitive or tear-free gaming
+
+For competitive play, start at native resolution with a suitable graphics preset, compare V-Sync off and a sustainable in-game cap, and test the supported latency feature separately.
+
+For tear-free play, enable adaptive sync on the compatible monitor, confirm FreeSync in AMD Software display settings, then choose the correct refresh rate in Windows. Test a cap inside the VRR range and the game's V-Sync behavior. Enhanced Sync is separate and not required for FreeSync. If flicker or black screens appear, return to the last stable refresh rate and sync configuration.
+
+## Verify SAM and performance
+
+Smart Access Memory uses compatible Resizable BAR hardware and firmware. Check its reported status in AMD Software. Do not change boot settings blindly.
+
+Record three comparable runs in the same scene, including FPS, frame times, temperatures and GPU load. If a change causes artifacts, stutter, driver timeouts or crashes, restore the game profile defaults and retest before modifying clocks or voltage.
 
 [AMD drivers](https://www.amd.com/en/support/download/drivers.html) · [Adrenalin graphics options](https://www.amd.com/en/resources/support-articles/faqs/dh3-012.html) · [Ryzen Master documentation](https://docs.amd.com/r/en-US/68886-ryzen-master-user-guide/System?tocId=BVoaYyqzV4ETxI1wzCawqw)
+
+Official reference: [AMD Anti-Lag technology](https://www.amd.com/en/products/software/adrenalin/radeon-software-anti-lag.html).

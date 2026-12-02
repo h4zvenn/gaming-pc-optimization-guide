@@ -14,14 +14,6 @@ redirect_from:
 
 If your PC is stable and you are happy with FPS, you can leave BIOS alone. Start by checking your RAM speed in **Task Manager → Performance → Memory**. Compare it with the specifications of your installed memory kit and motherboard; DDR memory transfer rates may be displayed in MT/s or labelled MHz.
 
-To enter BIOS, save your work and restart the computer. Press the key documented for your motherboard (often Delete or F2). Menu layouts differ by model. If you cannot find an option, do not change unrelated settings.
-
-## Memory profiles: XMP and EXPO
-
-Look for XMP or EXPO in the memory or overclocking menu. If your hardware supports the profile, enable one profile, save and restart according to the motherboard manual. The first boot may take longer while the system trains memory. If the computer becomes unstable, restore the previous memory settings. These profiles run memory beyond standard settings and are not guaranteed on every system.
-
-Avoid changing voltage, power limits or Curve Optimizer just because another player uses those settings.
-
 ## Before entering UEFI
 
 Save important files and the BitLocker recovery key, if applicable. Record existing firmware settings. Use the manual for the exact motherboard model and revision.
@@ -35,14 +27,28 @@ Save important files and the BitLocker recovery key, if applicable. Record exist
 | Secure Boot / TPM | Keep supported security defaults |
 | C-states, SMT and virtualization | Leave at default unless diagnosing a documented issue |
 
+## Practical firmware setup and recovery
+
+Press **Win + R → msinfo32** to identify the motherboard model, BIOS version and boot mode. Check the exact motherboard revision against its manual. To enter UEFI, save your work, restart and press the manufacturer's setup key (often Delete or F2). On supported PCs, Windows advanced startup also offers UEFI Firmware Settings.
+
+Before enabling a memory profile, verify module placement and kit compatibility. Record the original memory settings, select one supported profile and reboot. Check its reported transfer rate in Windows. DDR rates are measured in MT/s; older utilities may label them MHz. XMP and EXPO run memory outside standard settings and may affect warranty coverage.
+
+Memory training can make the first boot longer than normal. Follow the board manual rather than repeatedly interrupting startup. If errors or boot failures appear, revert the profile; if necessary, use the board-specific CMOS recovery procedure. Never copy another user's memory or SoC voltage.
+
+## Resizable BAR and boot compatibility
+
+Resizable BAR may require UEFI boot, Above 4G Decoding and compatible firmware. Do not disable CSM on a legacy Windows installation without verifying boot compatibility. After configuring a supported system, check BAR status in your graphics software or GPU-Z. Not every game benefits.
+
 ## Check hardware
 
 Install memory in the slots specified by the motherboard manual. Connect the display to the intended GPU, check cooling and GPU power connections.
 
-Update BIOS only using the vendor's exact-model instructions and reliable power. Do not interrupt the update. If memory tuning fails, restore the previous settings or follow the manual's CMOS recovery procedure.
+## Stability test
 
-## Verify
+After a firmware change, check memory speed, temperatures and clocks. Run an appropriate memory test and inspect Event Viewer → Windows Logs → System for WHEA errors. A successful boot or one benchmark does not prove stability. Restore known stable settings if new errors appear.
 
-Check memory speed, GPU link and Resizable BAR status. Test memory and real games; check WHEA events. XMP and EXPO are overclocking profiles, not guaranteed stable settings. Revert unstable changes before experimenting with PBO or undervolting.
+When updating firmware, use the vendor's exact-model instructions and reliable power. Review release notes and record settings first; updates can reset them. Do not interrupt the update. Check default stability before restoring an old profile.
 
 [Temperature and stability checks]({{ '/docs/hardware/temperatures/' | relative_url }})
+
+Official reference: [AMD — EXPO technology and limitations](https://www.amd.com/en/products/processors/technologies/expo.html).
