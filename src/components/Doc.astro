@@ -1,0 +1,47 @@
+---
+import { groups, primary, areaFor, href, prefix, localized, gameArt, markdown } from '../lib/content.js';
+import GameCover from './GameCover.astro';
+const { page } = Astro.props;
+const ru=page.lang==='ru';
+const pre=prefix(page.lang);
+const library=pre+'/docs/';
+const section=groups.find(g=>page.permalink.startsWith(pre+g.path));
+const area=section&&areaFor(section.id);
+const parent=area??section;
+const visibleGroups=section&&area?.id===section.id?area.groups.map(id=>groups.find(g=>g.id===id)):(section?[section]:[]);
+const directory=page.directory_group;
+const game=gameArt[page.translation_key];
+const games=groups.find(g=>g.id==='games');
+---
+<div class:list={['doc',{'doc-directory':!!directory}]}>
+  <article class="doc-content">
+    <header class="article-header">
+      <nav class="article-meta" aria-label={ru?'Путь к странице':'Breadcrumb'}>
+        <a href={href(page.permalink===library?pre+'/':library)}>{page.permalink===library?(ru?'Главная':'Home'):(ru?'Все руководства':'All guides')}</a>
+        {parent&&page.permalink!==pre+parent.path&&<><span aria-hidden="true">/</span><a href={href(pre+parent.path)}>{parent[page.lang]}</a></>}
+      </nav>
+      <h1>{page.title}</h1>
+      {page.description&&<p class="article-lead">{page.description}</p>}
+    </header>
+    {game&&<figure class="game-guide-cover"><GameCover gameKey={page.translation_key}/><figcaption>{ru?'Изображение':'Artwork'}: <a href={game.source}>{game.owner}</a></figcaption></figure>}
+    <div class="article-body">
+      {directory==='all' ? <div class="guide-library">
+        {primary.map(group=><a class="library-category" href={href(pre+group.path)}>
+          <div class="library-category-copy"><strong>{group[page.lang]}</strong><span>{group.description[page.lang]}</span></div>
+          <span class="library-arrow" aria-hidden="true">→</span>
+        </a>)}
+      </div>:directory==='games'?<div class="game-directory">
+        {games.items.filter(g=>gameArt[g.key]).map(g=>{const target=localized(g.key,page.lang);const art=gameArt[g.key];return target&&<div class="game-directory-item">
+          <a href={href(target.permalink)} hreflang={target.lang!==page.lang?'en':undefined}><GameCover gameKey={g.key}/><strong>{art.name}{target.lang!==page.lang?' · EN':''}</strong><p>{target.description}</p></a>
+          <small><a href={art.source}>{art.owner}</a></small>
+        </div>})}
+      </div>:directory&&section?visibleGroups.map(group=><section class="guide-catalog-group">
+      {visibleGroups.length>1&&<h2>{group[page.lang]}</h2>}
+      <ul class="guide-list">
+        {group.items.map(entry=>{const target=localized(entry.key,page.lang);return target&&target.permalink!==page.permalink&&<li><a href={href(target.permalink)} hreflang={target.lang!==page.lang?'en':undefined}><span><strong>{entry[page.lang]}{target.lang!==page.lang&&<small> EN</small>}</strong><span class="guide-description">{target.description}</span></span><span class="guide-arrow" aria-hidden="true">→</span></a></li>})}
+      </ul></section>):null}
+      <Fragment set:html={markdown(page.body)}/>
+    </div>
+    {parent&&!directory&&<nav class="related-guides" aria-label={ru?'Другие руководства':'More guides'}><a href={href(pre+parent.path)}>← {parent[page.lang]}</a></nav>}
+  </article>
+</div>

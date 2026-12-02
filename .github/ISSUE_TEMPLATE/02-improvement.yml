@@ -8,7 +8,7 @@ body:
     attributes:
       label: Page or file
       description: Where the improvement belongs. Leave empty for a new page.
-      placeholder: site/content/_en/docs/bios-hardware.md
+      placeholder: src/content/hardware/bios-memory.en.md
 
   - type: textarea
     id: what

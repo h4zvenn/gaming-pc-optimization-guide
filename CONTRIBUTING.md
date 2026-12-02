@@ -10,7 +10,7 @@ Use [GitHub Issues](https://github.com/h4zvenn/trionix-gaming/issues) for docume
 
 ## Contribution principles
 
-- English is the source language; use matching topic folders and file names in `site/content/_en/docs/` and `site/content/_ru/docs/`. Keep `translation_key` stable in both versions.
+- English is the source language. Keep translations side by side in `src/content/<topic>/` as `article.en.md` and `article.ru.md`. Keep `translation_key` and each existing `permalink` stable.
 - Tone: balanced technical precision with gamer-friendly language.
 - Keep it focused: one clear change or topic per pull request.
 - Format: prefer short actionable steps, checklists, tables, and code blocks.
@@ -79,16 +79,16 @@ Put blank lines before and after headings, lists, tables, and fenced code blocks
 
 ## Links
 
-Use the canonical directory URL and Jekyll's `relative_url` filter between documentation pages. This works under the GitHub Pages base path without depending on the Markdown file's folder:
+Use the canonical site-root URL between documentation pages. The Markdown renderer adds the GitHub Pages base path automatically:
 
 ```markdown
-See [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
+See [Benchmark Templates](/docs/benchmarks/benchmark-templates/).
 ```
 
 Use anchors only when the target heading exists:
 
 ```markdown
-See [Network]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}#network).
+See [Network](/docs/utilities/powershell-diagnostics/#network).
 ```
 
 For external sources, link directly to the official page:
@@ -106,7 +106,7 @@ Images are optional. Add one only when it explains something that text cannot sh
 Place files in:
 
 ```text
-site/assets/img/
+public/assets/img/
 ```
 
 Use lowercase kebab-case names:
@@ -129,7 +129,7 @@ Requirements:
 Usage example:
 
 ```markdown
-![Rear case fan airflow direction]({{ '/assets/img/case-airflow.webp' | relative_url }})
+![Rear case fan airflow direction](/assets/img/case-airflow.webp)
 ```
 
 ## Local checks
@@ -137,18 +137,17 @@ Usage example:
 Install dependencies once:
 
 ```bash
-bundle install
-npm install
+npm ci
 ```
 
 Build and preview the site:
 
 ```bash
-bundle exec jekyll build
-bundle exec jekyll serve --host 127.0.0.1
+npm run build
+npm run preview
 ```
 
-Open `http://127.0.0.1:4000/trionix-gaming/`. The same commands are available as VS Code tasks. Keep the published permalink aligned with its source folder and file name. Preserve each replaced URL in `redirect_from` and record it in `scripts/legacy-routes.json`. The site CI validates the canonical routes and redirects.
+Open `http://localhost:4321/trionix-gaming/`. The same commands are available as VS Code tasks. Use `npm run dev` for article editing. Use the built preview for legacy redirects and exact historical .html routes. Published URLs are independent of source file paths. Preserve existing addresses in `redirect_from` and `scripts/route-contract.json`. Directory and navigation data lives in `src/data/catalog.json`. The site CI validates the canonical routes and redirects.
 
 Run Markdown lint:
 
@@ -156,7 +155,7 @@ Run Markdown lint:
 npm run lint
 ```
 
-The GitHub Actions quality workflow checks local links, and the link-check workflow checks the built site.
+Run `npm run check` for lint, build and route regression tests. GitHub Actions also checks the built site and external links.
 
 ## Releases
 
@@ -171,9 +170,9 @@ Releases are published automatically when a valid version tag is pushed. This im
    git push origin v1.3.0
    ```
 
-The release workflow validates the version-tag format, requires one matching changelog heading, and uses only that section as the GitHub Release notes. It attaches only the contents of `site/downloads/tools/` as `GamingPCGuide-Diagnostics-<tag>.zip` with a `.sha256` checksum. The release job uses the `release` GitHub Environment. To require human approval, add required reviewers to that environment in repository Settings before pushing version tags.
+The release workflow validates the version-tag format, requires one matching changelog heading, and uses only that section as the GitHub Release notes. It attaches the diagnostic scripts from `public/downloads/tools/` and the usage guide from `src/content/tools/` as `GamingPCGuide-Diagnostics-<tag>.zip` with a `.sha256` checksum. The release job uses the `release` GitHub Environment. To require human approval, add required reviewers to that environment in repository Settings before pushing version tags.
 
-Generated output (`_site/`, `.jekyll-cache/`) and local dependencies are ignored by Git. Do not commit them.
+Generated output (`dist/`, `.astro/`) and local dependencies are ignored by Git. Do not commit them.
 
 ## Reporting issues
 

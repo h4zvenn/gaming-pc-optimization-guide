@@ -1,0 +1,25 @@
+---
+import { home, href, prefix, primary, localized } from '../lib/content.js';
+import GameCover from './GameCover.astro';
+const {page}=Astro.props;
+const ru=page.lang==='ru';
+const pre=prefix(page.lang);
+const t=home[page.lang];
+const h=(p)=>href(pre+p);
+---
+<section class="home-hero">
+  <div class="hero-visual" aria-hidden="true"><img src="https://images.pexels.com/photos/27559560/pexels-photo-27559560/free-photo-of-a-computer-desk-with-a-monitor-and-speakers.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="" width="1260" height="750" fetchpriority="high" referrerpolicy="no-referrer"/></div>
+  <div class="home-hero-text"><p class="hero-eyebrow">{t.eyebrow}</p><h1>{t.title} <span>{t.accent}</span></h1><p class="hero-subtitle">{t.intro}</p><div class="hero-actions"><a class="button button-primary" href={h('/docs/start/start-here/')}><span>{t.cta} &nbsp;→</span></a><a class="button button-secondary" href={h('/docs/')}><span>{t.secondary}</span></a></div></div>
+  <a class="photo-credit" href="https://www.pexels.com/photo/a-computer-desk-with-a-monitor-and-speakers-27559560/">Photo: minhphuc .workspace / Pexels</a>
+</section>
+<div class="home-feature-grid">
+  <section class="games-section" aria-labelledby="games-heading">
+    <div class="section-heading section-heading-inline"><div><p class="section-kicker">{ru?'Руководства':'Guides'}</p><h2 id="games-heading">{t.gamesTitle}</h2></div><a class="section-link" href={h('/docs/games/')}>{t.gamesLink} →</a></div>
+    <div class="game-list">{t.featuredGames.map(key=>{const target=localized(key,page.lang);return target&&<a class="game-row" href={href(target.permalink)}><GameCover gameKey={key}/><span class="game-copy"><strong>{target.title}</strong><span>{target.description}</span></span><span class="game-arrow" aria-hidden="true">→</span></a>})}</div>
+  </section>
+  <section class="full-guide"><p class="section-kicker">{t.fullLabel}</p><h2>{t.fullTitle} <em>{t.fullAccent}</em></h2><p>{t.fullDescription}</p><a class="button button-secondary" href={h('/docs/knowledge-base/optimization-overview/')}><span>{t.fullCta} →</span></a></section>
+</div>
+<section class="home-section" aria-labelledby="topics-heading"><div class="section-heading"><h2 id="topics-heading">{ru?'Разделы руководства':'Explore the knowledge base'}</h2><p>{ru?'Выбери раздел, который нужен именно сейчас.':'Find the relevant guide without changing settings you do not need to touch.'}</p></div><ul class="topic-directory">{primary.map(g=><li><a href={h(g.path)}><strong>{g[page.lang]}</strong><span aria-hidden="true">→</span></a></li>)}</ul></section>
+<section class="home-section" aria-labelledby="problems-heading"><div class="section-heading"><h2 id="problems-heading">{t.problemsTitle}</h2><p>{t.problemsIntro}</p></div><div class="tile-grid">{t.problems.map(p=><a class="tile" href={h(p[3])}><strong>{p[1]}</strong><span>{p[2]}</span></a>)}</div></section>
+<section class="home-section" aria-labelledby="tools-heading"><div class="section-heading"><h2 id="tools-heading">{t.toolTitle}</h2></div><div class="resource-grid">{t.tools.map(tool=><a class="resource-card" href={tool[3].startsWith('/downloads/')?href(tool[3]):h(tool[3])}><h3>{tool[0]}</h3><p>{tool[1]}</p><span>{tool[2]} →</span></a>)}</div>{t.downloadNote&&<p class="home-note">{t.downloadNote}</p>}</section>
+<section class="home-principle"><h2>{t.noteTitle}</h2><div><p>{t.note}</p><a href={h('/docs/windows/windows-10/')}>{t.legacy} →</a></div></section>

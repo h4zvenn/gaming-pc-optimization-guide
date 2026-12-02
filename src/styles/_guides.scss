@@ -1,0 +1,69 @@
+.doc { width:min(100%, 920px); margin-inline:auto; }
+.doc-directory { width:min(100%,1120px); }
+.doc-content { min-width:0; }
+.article-header { padding:0 0 24px; margin-bottom:28px; border-bottom:1px solid var(--border); }
+.article-meta { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; color:var(--muted); font-size:.85rem; }
+.article-meta a { color:var(--muted); text-decoration:none; }
+.article-meta a:hover { color:var(--accent); }
+.doc-content h1 { margin:20px 0 10px; font-size:clamp(2rem,4vw,3rem); font-weight:780; letter-spacing:-.04em; line-height:1.13; }
+.article-lead { max-width:76ch; font-size:1.05rem; line-height:1.6; color:var(--muted); margin:0; }
+.article-body { line-height:1.75; }
+.article-body h2 { margin:1.8em 0 .6em; font-size:1.55rem; }
+.article-body h3 { margin:1.6em 0 .55em; font-size:1.18rem; }
+.article-body li { margin:.4em 0; }
+.article-body :is(ul,ol) { padding-left:1.4em; }
+.article-body > :is(p,ul,ol,blockquote) { max-width:84ch; }
+.article-body blockquote,.callout { margin:24px 0; padding:14px 18px; border-left:3px solid var(--accent); background:var(--surface); }
+.article-body blockquote p { margin:.35em 0; }
+.article-body .highlight { max-width:100%; min-width:0; }
+.guide-catalog-group { margin:0 0 26px; }
+.guide-catalog-group h2 { margin:0 0 12px; font-size:1.35rem; }
+.guide-catalog-group h2 a { color:var(--text); text-decoration:none; }
+.guide-catalog-group h2 a:hover { color:var(--accent); }
+.guide-catalog-group .guide-list { margin:0; padding:0; list-style:none; border-top:1px solid var(--border); }
+.guide-list li { margin:0; border-bottom:1px solid var(--border); }
+.guide-list a { display:flex; justify-content:space-between; align-items:center; gap:18px; padding:15px 2px; color:var(--text); text-decoration:none; }
+.guide-list a:hover strong,.guide-list a:hover .guide-arrow { color:var(--accent); }
+.guide-description { display:block; font-size:.9rem; color:var(--muted); line-height:1.5; margin-top:4px; }
+.guide-arrow { color:var(--muted); flex:none; }
+.guide-list small { font-size:.7rem; color:var(--muted); font-weight:400; }
+.related-guides { margin-top:52px; border-top:1px solid var(--border); padding-top:20px; }
+.related-guides > h2 { font-size:1.15rem; margin:0 0 16px; }
+.related-guides .guide-list a { padding-block:10px; font-size:.92rem; }
+.related-guides .guide-catalog-group { margin:0; }
+table { display:block; max-width:100%; overflow-x:auto; border-collapse:collapse; margin:24px 0; font-size:.9rem; }
+th,td { padding:10px 12px; border:1px solid var(--border); text-align:left; vertical-align:top; }
+th { background:var(--surface-2); }
+tbody tr:nth-child(even) { background:var(--surface); }
+code { font:.85em var(--mono); background:var(--surface-2); border-radius:3px; padding:2px 5px; }
+pre { position:relative; padding:48px 20px 20px; max-width:100%; overflow:auto; background:var(--code-bg); border:1px solid var(--border); border-radius:4px; line-height:1.65; }
+pre code { padding:0; border:0; background:none; overflow-wrap:normal; }
+.copy-button { position:absolute; right:12px; top:12px; padding:7px 12px; color:var(--muted); background:var(--surface); border:1px solid var(--border); border-radius:3px; cursor:pointer; font:11px var(--mono); }
+.copy-button:hover { color:var(--accent); border-color:var(--accent); }
+hr { border:0; border-top:1px solid var(--border); margin:28px 0; }
+
+.game-directory { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 24px; }
+.game-directory-item { min-width:0; border-bottom:1px solid var(--border); padding-bottom:16px; }
+.game-directory-item > a { display:block; text-decoration:none; color:var(--text); }
+.game-directory-item > a:hover strong { color:var(--accent); }
+.game-directory-item strong { display:block; margin-top:12px; font-size:1.15rem; }
+.game-directory-item p { color:var(--muted); font-size:.9rem; line-height:1.55; margin:5px 0 8px; }
+.game-directory-item small,.game-guide-cover figcaption { color:var(--muted); font-size:.75rem; }
+.game-directory-item small a,.game-guide-cover figcaption a { color:inherit; }
+.game-guide-cover { margin:0 0 28px; }
+.game-guide-cover .game-art { max-width:620px; aspect-ratio:460/215; }
+.game-guide-cover figcaption { margin-top:6px; }
+.game-legal { color:var(--muted); font-size:.7rem; line-height:1.5; display:block !important; padding-top:12px; }
+.game-legal p { margin:5px 0; max-width:110ch; }
+@media (max-width:640px) { .game-directory { grid-template-columns:1fr; gap:20px; } .game-art { min-height:0; } }
+
+/* Primary guide directory: a single, compact list without intermediary photo cards. */
+.guide-library { display:grid; grid-template-columns:1fr; gap:0; }
+.library-category { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:24px 2px; border-bottom:1px solid var(--border); text-decoration:none; color:var(--text); min-width:0; }
+.library-category-copy { min-width:0; }
+.library-category strong { display:block; font-size:clamp(1.05rem,2vw,1.3rem); line-height:1.35; }
+.library-category-copy > span { display:block; margin-top:5px; color:var(--muted); font-size:.94rem; line-height:1.55; }
+.library-arrow { color:var(--accent); flex:none; }
+.library-category:hover strong { color:var(--accent); }
+.library-category:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+@media (max-width:540px) { .library-category { padding:18px 0; gap:12px; } }

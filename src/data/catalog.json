@@ -1,0 +1,692 @@
+{
+  "groups": [
+    {
+      "id": "start",
+      "en": "Getting started",
+      "ru": "Первые шаги",
+      "icon": "·",
+      "items": [
+        {
+          "key": "start-here",
+          "en": "Choose a problem",
+          "ru": "Выбери проблему"
+        },
+        {
+          "key": "before-you-start",
+          "en": "Prepare your PC",
+          "ru": "Подготовь ПК"
+        },
+        {
+          "key": "find-the-bottleneck",
+          "en": "Find the cause",
+          "ru": "Найди причину"
+        }
+      ],
+      "path": "/docs/start/"
+    },
+    {
+      "id": "hardware",
+      "en": "BIOS & Hardware",
+      "ru": "BIOS и оборудование",
+      "icon": "·",
+      "items": [
+        {
+          "key": "hardware-guides",
+          "en": "Choose CPU / GPU",
+          "ru": "Выбрать CPU / GPU"
+        },
+        {
+          "key": "bios-and-hardware",
+          "en": "BIOS & memory",
+          "ru": "BIOS и память"
+        },
+        {
+          "key": "hardware-amd",
+          "en": "AMD CPU & GPU",
+          "ru": "CPU и GPU AMD"
+        },
+        {
+          "key": "hardware-9800x3d",
+          "en": "Ryzen 9800X3D tuning",
+          "ru": "Настройка Ryzen 9800X3D"
+        },
+        {
+          "key": "hardware-intel",
+          "en": "Intel CPU & GPU",
+          "ru": "CPU и GPU Intel"
+        },
+        {
+          "key": "hardware-nvidia",
+          "en": "NVIDIA GPU",
+          "ru": "Видеокарта NVIDIA"
+        },
+        {
+          "key": "temperatures-stability",
+          "en": "Heat & stability",
+          "ru": "Нагрев и стабильность"
+        },
+        {
+          "key": "overclocking-and-undervolting",
+          "en": "Clocks & voltage",
+          "ru": "Частоты и напряжение"
+        },
+        {
+          "key": "laptops-and-handhelds",
+          "en": "Laptops",
+          "ru": "Ноутбуки"
+        },
+        {
+          "key": "common-builds-quick-cards",
+          "en": "Example PC builds",
+          "ru": "Примеры сборок"
+        }
+      ],
+      "path": "/docs/hardware/"
+    },
+    {
+      "id": "windows",
+      "en": "Windows",
+      "ru": "Windows",
+      "icon": "·",
+      "items": [
+        {
+          "key": "windows-11",
+          "en": "Windows 11",
+          "ru": "Windows 11"
+        },
+        {
+          "key": "drivers-and-updates",
+          "en": "Drivers",
+          "ru": "Драйверы"
+        },
+        {
+          "key": "background-apps",
+          "en": "Background apps",
+          "ru": "Фоновые приложения"
+        },
+        {
+          "key": "ai-software-and-disk-cleanup",
+          "en": "Disk cleanup",
+          "ru": "Очистка диска"
+        },
+        {
+          "key": "services-and-security",
+          "en": "Windows services",
+          "ru": "Службы Windows"
+        },
+        {
+          "key": "security-hardening-baseline",
+          "en": "Windows security",
+          "ru": "Защита Windows"
+        },
+        {
+          "key": "windows-10-legacy",
+          "en": "Windows 10",
+          "ru": "Windows 10"
+        }
+      ],
+      "path": "/docs/windows/"
+    },
+    {
+      "id": "graphics",
+      "en": "Graphics",
+      "ru": "Графика",
+      "icon": "·",
+      "items": [
+        {
+          "key": "gpu-settings",
+          "en": "Graphics & display",
+          "ru": "Графика и экран"
+        }
+      ],
+      "path": "/docs/graphics/"
+    },
+    {
+      "id": "display",
+      "en": "Display",
+      "ru": "Мониторы",
+      "icon": "·",
+      "items": [
+        {
+          "key": "display-basics",
+          "en": "Refresh rate, VRR & HDR",
+          "ru": "Герцовка, VRR и HDR"
+        }
+      ],
+      "path": "/docs/display/"
+    },
+    {
+      "id": "gaming-gear",
+      "en": "Gaming Gear",
+      "ru": "Игровые устройства",
+      "icon": "·",
+      "items": [
+        {
+          "key": "gaming-gear",
+          "en": "Mouse, keyboard & audio",
+          "ru": "Мышь, клавиатура и звук"
+        }
+      ],
+      "path": "/docs/gear/"
+    },
+    {
+      "id": "network",
+      "en": "Network",
+      "ru": "Сеть",
+      "icon": "·",
+      "items": [
+        {
+          "key": "network-and-wifi",
+          "en": "Ping & Wi-Fi",
+          "ru": "Пинг и Wi-Fi"
+        }
+      ],
+      "path": "/docs/network/"
+    },
+    {
+      "id": "games",
+      "en": "Games",
+      "ru": "Игры",
+      "icon": "·",
+      "items": [
+        {
+          "key": "game-guides",
+          "en": "Choose a game",
+          "ru": "Выбрать игру"
+        },
+        {
+          "key": "game-cs2",
+          "en": "CS2",
+          "ru": "CS2"
+        },
+        {
+          "key": "game-minecraft-java",
+          "en": "Minecraft Java",
+          "ru": "Minecraft Java"
+        },
+        {
+          "key": "game-pubg",
+          "en": "PUBG",
+          "ru": "PUBG"
+        },
+        {
+          "key": "game-valorant",
+          "en": "Valorant",
+          "ru": "Valorant"
+        },
+        {
+          "key": "game-world-of-tanks",
+          "en": "World of Tanks",
+          "ru": "World of Tanks"
+        }
+      ],
+      "path": "/docs/games/"
+    },
+    {
+      "id": "diagnosis",
+      "en": "Troubleshooting",
+      "ru": "Решение проблем",
+      "icon": "·",
+      "items": [
+        {
+          "key": "troubleshooting-decision-trees",
+          "en": "Crashes & freezes",
+          "ru": "Вылеты и зависания"
+        },
+        {
+          "key": "what-not-to-do",
+          "en": "Mistakes to avoid",
+          "ru": "Опасные советы"
+        }
+      ],
+      "path": "/docs/troubleshooting/"
+    },
+    {
+      "id": "benchmarks",
+      "en": "Benchmarks",
+      "ru": "Тестирование",
+      "icon": "·",
+      "items": [
+        {
+          "key": "benchmark-templates",
+          "en": "Compare results",
+          "ru": "Сравни результат"
+        },
+        {
+          "key": "methodology",
+          "en": "Testing method",
+          "ru": "Методика тестов"
+        }
+      ],
+      "path": "/docs/benchmarks/"
+    },
+    {
+      "id": "tools",
+      "en": "Tools",
+      "ru": "Инструменты",
+      "icon": "·",
+      "items": [
+        {
+          "key": "powershell-diagnostics",
+          "en": "PC diagnostics",
+          "ru": "Диагностика ПК"
+        },
+        {
+          "key": "system-tools",
+          "en": "Programs and diagnostics",
+          "ru": "Программы и диагностика"
+        },
+        {
+          "key": "optimization-tools-evidence",
+          "en": "GitHub projects and optimizers",
+          "ru": "GitHub-проекты и оптимизаторы"
+        }
+      ],
+      "path": "/docs/utilities/"
+    },
+    {
+      "id": "reference",
+      "en": "Knowledge Base",
+      "ru": "База знаний",
+      "icon": "·",
+      "items": [
+        {
+          "key": "ultimate-pc-gaming-guide-2026",
+          "en": "How optimization works",
+          "ru": "Как работает оптимизация"
+        },
+        {
+          "key": "faq",
+          "en": "Questions & answers",
+          "ru": "Вопросы и ответы"
+        },
+        {
+          "key": "glossary",
+          "en": "Terms",
+          "ru": "Термины"
+        },
+        {
+          "key": "sources",
+          "en": "Sources",
+          "ru": "Источники"
+        },
+        {
+          "key": "quick-start-presets",
+          "en": "Settings checklists",
+          "ru": "Чек-листы настроек"
+        },
+        {
+          "key": "safe-optimization-playbook",
+          "en": "Step-by-step tweaks",
+          "ru": "Изменения по шагам"
+        },
+        {
+          "key": "streaming-and-capture",
+          "en": "Recording & streams",
+          "ru": "Запись и стримы"
+        }
+      ],
+      "path": "/docs/knowledge-base/"
+    }
+  ],
+  "directories": [
+    {
+      "layout": "doc",
+      "title": "Benchmarks",
+      "description": "Compare FPS, frame times and stability before and after a change.",
+      "lang": "en",
+      "translation_key": "category-benchmarks",
+      "permalink": "/docs/benchmarks/",
+      "directory_group": "benchmarks",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Display",
+      "description": "Configure refresh rate, VRR, overdrive and HDR.",
+      "lang": "en",
+      "translation_key": "category-display",
+      "permalink": "/docs/display/",
+      "directory_group": "display",
+      "body": "\n"
+    },
+    {
+      "nav_order": 100,
+      "layout": "doc",
+      "title": "Games",
+      "description": "Settings and performance guides for individual games.",
+      "lang": "en",
+      "translation_key": "game-guides",
+      "permalink": "/docs/games/",
+      "directory_group": "games",
+      "body": "\n\n## Counter-Strike 2 extras\n\n[Trust Factor](/docs/games/cs2/trust-factor/) · [Config example](/docs/games/cs2/config/)\n\n[Other games: how to choose settings](/docs/games/template/)\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Gaming gear",
+      "description": "Configure your mouse, keyboard, headset and microphone.",
+      "lang": "en",
+      "translation_key": "category-gaming-gear",
+      "permalink": "/docs/gear/",
+      "directory_group": "gaming-gear",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Graphics",
+      "description": "Choose graphics settings, FPS caps and synchronization.",
+      "lang": "en",
+      "translation_key": "category-graphics",
+      "permalink": "/docs/graphics/",
+      "directory_group": "graphics",
+      "body": "\n"
+    },
+    {
+      "nav_order": 200,
+      "layout": "doc",
+      "title": "Hardware & gear",
+      "description": "BIOS, CPU, GPU, memory, monitors and gaming devices.",
+      "lang": "en",
+      "translation_key": "hardware-guides",
+      "permalink": "/docs/hardware/",
+      "directory_group": "hardware",
+      "body": "\n"
+    },
+    {
+      "nav_order": 0,
+      "layout": "doc",
+      "title": "Guides",
+      "description": "Choose a section to configure your PC or solve a performance problem.",
+      "lang": "en",
+      "translation_key": "system-guides",
+      "permalink": "/docs/",
+      "directory_group": "all",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Knowledge base",
+      "description": "Answers, terminology, checklists and the complete optimization workflow.",
+      "lang": "en",
+      "translation_key": "category-reference",
+      "permalink": "/docs/knowledge-base/",
+      "directory_group": "reference",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Network",
+      "description": "Diagnose ping, jitter, packet loss and Wi-Fi issues.",
+      "lang": "en",
+      "translation_key": "category-network",
+      "permalink": "/docs/network/",
+      "directory_group": "network",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Start here",
+      "description": "Prepare your PC, choose a problem and find its cause.",
+      "lang": "en",
+      "translation_key": "category-start",
+      "permalink": "/docs/start/",
+      "directory_group": "start",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Diagnostics",
+      "description": "Find the cause of low FPS, stutter, crashes and network problems.",
+      "lang": "en",
+      "translation_key": "category-diagnosis",
+      "permalink": "/docs/troubleshooting/",
+      "directory_group": "diagnosis",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Tools & reference",
+      "description": "Utilities, safe diagnostics, checklists and reference material.",
+      "lang": "en",
+      "translation_key": "category-tools",
+      "permalink": "/docs/utilities/",
+      "directory_group": "tools",
+      "body": "\n\n## Trionix Gaming downloads\n\n[Diagnostic scripts, benchmark worksheets and configuration examples](/downloads/).\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Windows",
+      "description": "System settings, drivers, startup and storage.",
+      "lang": "en",
+      "translation_key": "category-windows",
+      "permalink": "/docs/windows/",
+      "directory_group": "windows",
+      "body": "\n"
+    },
+    {
+      "layout": "home",
+      "title": "Trionix Gaming — PC optimization",
+      "description": "Practical Windows, hardware and game settings. Diagnose low FPS, stutter and input lag.",
+      "lang": "en",
+      "translation_key": "home",
+      "permalink": "/",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Тестирование",
+      "description": "Сравни FPS, время кадра и стабильность до и после изменения.",
+      "lang": "ru",
+      "translation_key": "category-benchmarks",
+      "permalink": "/ru/docs/benchmarks/",
+      "directory_group": "benchmarks",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Монитор",
+      "description": "Настрой герцовку, VRR, Overdrive и HDR.",
+      "lang": "ru",
+      "translation_key": "category-display",
+      "permalink": "/ru/docs/display/",
+      "directory_group": "display",
+      "body": "\n"
+    },
+    {
+      "nav_order": 100,
+      "layout": "doc",
+      "title": "Игры",
+      "description": "Настройки и производительность конкретных игр.",
+      "lang": "ru",
+      "translation_key": "game-guides",
+      "permalink": "/ru/docs/games/",
+      "directory_group": "games",
+      "body": "\n\n## Дополнительно для CS2\n\n[Trust Factor](/ru/docs/games/cs2/trust-factor/) · [Пример конфига](/ru/docs/games/cs2/config/)\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Периферия",
+      "description": "Настрой мышь, клавиатуру, наушники и микрофон.",
+      "lang": "ru",
+      "translation_key": "category-gaming-gear",
+      "permalink": "/ru/docs/gear/",
+      "directory_group": "gaming-gear",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Графика",
+      "description": "Настрой графику, лимит FPS и синхронизацию.",
+      "lang": "ru",
+      "translation_key": "category-graphics",
+      "permalink": "/ru/docs/graphics/",
+      "directory_group": "graphics",
+      "body": "\n"
+    },
+    {
+      "nav_order": 200,
+      "layout": "doc",
+      "title": "Оборудование и периферия",
+      "description": "BIOS, CPU, GPU, память, мониторы и игровые устройства.",
+      "lang": "ru",
+      "translation_key": "hardware-guides",
+      "permalink": "/ru/docs/hardware/",
+      "directory_group": "hardware",
+      "body": "\n"
+    },
+    {
+      "nav_order": 0,
+      "layout": "doc",
+      "title": "Руководства",
+      "description": "Выбери раздел для настройки ПК или решения проблемы с производительностью.",
+      "lang": "ru",
+      "translation_key": "system-guides",
+      "permalink": "/ru/docs/",
+      "directory_group": "all",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "База знаний",
+      "description": "Ответы, термины, чек-листы и полный порядок оптимизации.",
+      "lang": "ru",
+      "translation_key": "category-reference",
+      "permalink": "/ru/docs/knowledge-base/",
+      "directory_group": "reference",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Сеть",
+      "description": "Найди причину высокого пинга, джиттера, потерь пакетов и проблем Wi-Fi.",
+      "lang": "ru",
+      "translation_key": "category-network",
+      "permalink": "/ru/docs/network/",
+      "directory_group": "network",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "С чего начать",
+      "description": "Подготовь ПК, выбери проблему и найди её причину.",
+      "lang": "ru",
+      "translation_key": "category-start",
+      "permalink": "/ru/docs/start/",
+      "directory_group": "start",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Диагностика",
+      "description": "Поиск причин низкого FPS, фризов, вылетов и проблем с сетью.",
+      "lang": "ru",
+      "translation_key": "category-diagnosis",
+      "permalink": "/ru/docs/troubleshooting/",
+      "directory_group": "diagnosis",
+      "body": "\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Инструменты и справка",
+      "description": "Утилиты, безопасная диагностика, чек-листы и справочные материалы.",
+      "lang": "ru",
+      "translation_key": "category-tools",
+      "permalink": "/ru/docs/utilities/",
+      "directory_group": "tools",
+      "body": "\n\n## Файлы Trionix Gaming\n\n[Скрипт диагностики, таблицы замеров и конфиги (EN)](/downloads/).\n"
+    },
+    {
+      "layout": "doc",
+      "title": "Windows",
+      "description": "Настройки системы, драйверы, автозагрузка и накопители.",
+      "lang": "ru",
+      "translation_key": "category-windows",
+      "permalink": "/ru/docs/windows/",
+      "directory_group": "windows",
+      "body": "\n"
+    },
+    {
+      "layout": "home",
+      "title": "Trionix Gaming — оптимизация ПК",
+      "description": "Практические настройки Windows, оборудования и игр. Диагностика низкого FPS, фризов и задержки.",
+      "lang": "ru",
+      "translation_key": "home",
+      "permalink": "/ru/",
+      "body": "\n"
+    }
+  ],
+  "primary": [
+    {
+      "id": "windows",
+      "en": "Windows",
+      "ru": "Windows",
+      "groups": [
+        "windows"
+      ],
+      "description": {
+        "en": "System settings, drivers, startup and storage.",
+        "ru": "Настройки системы, драйверы, автозагрузка и накопители."
+      },
+      "path": "/docs/windows/"
+    },
+    {
+      "id": "hardware",
+      "en": "Hardware & gear",
+      "ru": "Оборудование и периферия",
+      "groups": [
+        "hardware",
+        "graphics",
+        "display",
+        "gaming-gear"
+      ],
+      "description": {
+        "en": "BIOS, CPU, GPU, memory, monitors and gaming devices.",
+        "ru": "BIOS, CPU, GPU, память, мониторы и игровые устройства."
+      },
+      "path": "/docs/hardware/"
+    },
+    {
+      "id": "games",
+      "en": "Games",
+      "ru": "Игры",
+      "groups": [
+        "games"
+      ],
+      "description": {
+        "en": "Settings and performance guides for individual games.",
+        "ru": "Настройки и производительность конкретных игр."
+      },
+      "path": "/docs/games/"
+    },
+    {
+      "id": "diagnosis",
+      "en": "Diagnostics",
+      "ru": "Диагностика",
+      "groups": [
+        "start",
+        "diagnosis",
+        "network",
+        "benchmarks"
+      ],
+      "description": {
+        "en": "Find the cause of low FPS, stutter, crashes and network problems.",
+        "ru": "Поиск причин низкого FPS, фризов, вылетов и проблем с сетью."
+      },
+      "path": "/docs/troubleshooting/"
+    },
+    {
+      "id": "tools",
+      "en": "Tools & reference",
+      "ru": "Инструменты и справка",
+      "groups": [
+        "tools",
+        "reference"
+      ],
+      "description": {
+        "en": "Utilities, safe diagnostics, checklists and reference material.",
+        "ru": "Утилиты, безопасная диагностика, чек-листы и справочные материалы."
+      },
+      "path": "/docs/utilities/"
+    }
+  ]
+}

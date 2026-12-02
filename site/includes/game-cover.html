@@ -1,7 +1,0 @@
-{% assign artwork = site.data.game_art[include.key] %}
-{% if artwork %}
-<span class="game-art {{ include.key | escape }}" aria-hidden="true">
-  <span>{{ artwork.name | escape }}</span>
-  <img src="{{ artwork.image | escape }}" alt="" width="460" height="215" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-</span>
-{% endif %}
