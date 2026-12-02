@@ -1,10 +1,9 @@
 ---
 layout: doc
 title: "Решение проблем"
-description: "Руководства раздела «Решение проблем»."
+description: "Разберись с фризами, вылетами, низким FPS и нестабильностью."
 lang: ru
 translation_key: category-diagnosis
 permalink: /ru/docs/troubleshooting/
+directory_group: diagnosis
 ---
-
-{% include guide-nav.html catalog=true group_id="diagnosis" %}

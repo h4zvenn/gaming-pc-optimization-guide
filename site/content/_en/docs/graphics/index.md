@@ -1,10 +1,9 @@
 ---
 layout: doc
 title: "Graphics"
-description: "Browse guides in Graphics."
+description: "Choose graphics settings, FPS caps and synchronization."
 lang: en
 translation_key: category-graphics
 permalink: /docs/graphics/
+directory_group: graphics
 ---
-
-{% include guide-nav.html catalog=true group_id="graphics" %}

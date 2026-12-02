@@ -1,13 +1,13 @@
 {
   "en": {
-    "eyebrow": "PC OPTIMIZATION / PERFORMANCE / STABILITY",
-    "title": "Get more from",
-    "accent": "your gaming PC.",
-    "intro": "Practical guides to Windows, hardware, drivers and games. Diagnose performance issues, reduce avoidable latency and test every change.",
-    "cta": "Start with the basics",
-    "secondary": "All guides",
-    "problemsTitle": "What gets in the way?",
-    "problemsIntro": "Choose the symptom you actually see. Start with a check, then decide what to change.",
+    "eyebrow": "TRIONIX GAMING",
+    "title": "Optimize your",
+    "accent": "gaming PC.",
+    "intro": "Windows, hardware and game settings. Find the cause of low FPS, stutter or input lag, then test what actually helps.",
+    "cta": "Start optimizing",
+    "secondary": "Browse guides",
+    "problemsTitle": "Find your problem",
+    "problemsIntro": "Choose a symptom to open the relevant guide.",
     "problems": [
       [
         "01",
@@ -46,9 +46,9 @@
         "/docs/hardware/laptops/"
       ]
     ],
-    "gamesTitle": "Game optimization",
+    "gamesTitle": "Game guides",
     "gamesLink": "All games",
-    "toolTitle": "Keep the useful tools close.",
+    "toolTitle": "Tools and downloads",
     "tools": [
       [
         "PC settings",
@@ -81,14 +81,14 @@
         "/docs/gear/"
       ]
     ],
-    "noteTitle": "Measure first. Keep what helps.",
-    "note": "You do not need to apply every tweak. Change one thing, repeat the test, and undo it if the result gets worse. This guide focuses on Windows 11; Windows 10 has a separate reference.",
+    "noteTitle": "Keep what works.",
+    "note": "Change one setting at a time and compare the same game scene. Restore changes that make performance or stability worse.",
     "legacy": "Windows 10 notes",
     "downloadNote": "",
     "fullLabel": "STEP-BY-STEP",
     "fullTitle": "PC optimization",
     "fullAccent": "from A to Z",
-    "fullDescription": "A practical workflow for preparing, tuning and testing your system safely.",
+    "fullDescription": "From BIOS and drivers to game settings and performance testing.",
     "fullCta": "Open the guide",
     "featuredGames": [
       "game-valorant",
@@ -97,14 +97,14 @@
     ]
   },
   "ru": {
-    "eyebrow": "ОПТИМИЗАЦИЯ ПК / НАСТРОЙКИ / СТАБИЛЬНАЯ ИГРА",
-    "title": "Производительность",
-    "accent": "твоего игрового ПК.",
-    "intro": "Практические руководства по настройке Windows, оборудования, драйверов и игр. Найди причину проблем, настрой систему и проверь результат.",
-    "cta": "Начать с основ",
+    "eyebrow": "TRIONIX GAMING",
+    "title": "Оптимизация",
+    "accent": "игрового ПК.",
+    "intro": "Настройки Windows, оборудования и игр. Найди причину низкого FPS, фризов или задержки и проверь, что действительно помогает.",
+    "cta": "Начать настройку",
     "secondary": "Все руководства",
-    "problemsTitle": "Что мешает играть?",
-    "problemsIntro": "Выбери свой симптом. Сначала проверка, затем решение, что менять.",
+    "problemsTitle": "Выбери проблему",
+    "problemsIntro": "Открой руководство по своему симптому.",
     "problems": [
       [
         "01",
@@ -143,9 +143,9 @@
         "/docs/hardware/laptops/"
       ]
     ],
-    "gamesTitle": "Оптимизация по играм",
+    "gamesTitle": "Игровые гайды",
     "gamesLink": "Все игры",
-    "toolTitle": "Всё нужное под рукой.",
+    "toolTitle": "Инструменты и загрузки",
     "tools": [
       [
         "Настройки ПК",
@@ -178,14 +178,14 @@
         "/docs/gear/"
       ]
     ],
-    "noteTitle": "Проверяй. Оставляй то, что помогает.",
-    "note": "Не нужно применять все советы подряд. Измени одно, повтори тест и верни настройку назад, если стало хуже. Основная система в гайде — Windows 11; для Windows 10 есть отдельная справка.",
+    "noteTitle": "Оставляй рабочие настройки.",
+    "note": "Меняй один параметр за раз и сравнивай одну игровую сцену. Отменяй изменения, ухудшающие производительность или стабильность.",
     "legacy": "Справка по Windows 10",
     "downloadNote": "Материалы в загрузках — на английском. Непереведённые руководства отмечены EN.",
     "fullLabel": "ПОШАГОВОЕ РУКОВОДСТВО",
     "fullTitle": "Оптимизация ПК",
     "fullAccent": "от А до Я",
-    "fullDescription": "Практический порядок подготовки, настройки и проверки системы без необоснованных обещаний FPS.",
+    "fullDescription": "От BIOS и драйверов до настроек игры и проверки производительности.",
     "fullCta": "Открыть руководство",
     "featuredGames": [
       "game-valorant",

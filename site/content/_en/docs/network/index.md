@@ -1,10 +1,9 @@
 ---
 layout: doc
 title: "Network"
-description: "Browse guides in Network."
+description: "Diagnose ping, jitter, packet loss and Wi-Fi issues."
 lang: en
 translation_key: category-network
 permalink: /docs/network/
+directory_group: network
 ---
-
-{% include guide-nav.html catalog=true group_id="network" %}
