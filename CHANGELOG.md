@@ -59,7 +59,7 @@ All notable changes to this project are documented in this file.
 - Document the repository layout and direct VS Code editing workflow.
 - Correct contributor instructions and add local build and preview tasks.
 - Preserve existing article routes; add bilingual section landing pages with readable directory URLs.
-- Add actual hreflang links, sitemap and crawler instructions, and cross-links to the author and related website.
+- Add actual hreflang links, sitemap and crawler instructions, and a link to the author's GitHub profile.
 - Refine the home page as a topic directory, replace decorative gradients and counters with flat content rows, and improve header, article and mobile navigation.
 - Validate bilingual metadata, section routes and generated sitemap in CI.
 
