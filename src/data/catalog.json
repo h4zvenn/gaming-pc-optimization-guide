@@ -435,7 +435,7 @@
     },
     {
       "layout": "doc",
-      "title": "Diagnostics",
+      "title": "Fix performance problems",
       "description": "Find the cause of low FPS, stutter, crashes and network problems.",
       "lang": "en",
       "translation_key": "category-diagnosis",
@@ -445,7 +445,7 @@
     },
     {
       "layout": "doc",
-      "title": "Tools & reference",
+      "title": "Tools & downloads",
       "description": "Utilities, safe diagnostics, checklists and reference material.",
       "lang": "en",
       "translation_key": "category-tools",
@@ -577,7 +577,7 @@
     },
     {
       "layout": "doc",
-      "title": "Диагностика",
+      "title": "Решение проблем",
       "description": "Поиск причин низкого FPS, фризов, вылетов и проблем с сетью.",
       "lang": "ru",
       "translation_key": "category-diagnosis",
@@ -587,7 +587,7 @@
     },
     {
       "layout": "doc",
-      "title": "Инструменты и справка",
+      "title": "Программы и файлы",
       "description": "Утилиты, безопасная диагностика, чек-листы и справочные материалы.",
       "lang": "ru",
       "translation_key": "category-tools",
@@ -627,7 +627,11 @@
         "en": "System settings, drivers, startup and storage.",
         "ru": "Настройки системы, драйверы, автозагрузка и накопители."
       },
-      "path": "/docs/windows/"
+      "path": "/docs/windows/",
+      "nav": {
+        "en": "Windows",
+        "ru": "Windows"
+      }
     },
     {
       "id": "hardware",
@@ -643,7 +647,11 @@
         "en": "BIOS, CPU, GPU, memory, monitors and gaming devices.",
         "ru": "BIOS, CPU, GPU, память, мониторы и игровые устройства."
       },
-      "path": "/docs/hardware/"
+      "path": "/docs/hardware/",
+      "nav": {
+        "en": "Hardware",
+        "ru": "Оборудование"
+      }
     },
     {
       "id": "games",
@@ -656,12 +664,16 @@
         "en": "Settings and performance guides for individual games.",
         "ru": "Настройки и производительность конкретных игр."
       },
-      "path": "/docs/games/"
+      "path": "/docs/games/",
+      "nav": {
+        "en": "Games",
+        "ru": "Игры"
+      }
     },
     {
       "id": "diagnosis",
-      "en": "Diagnostics",
-      "ru": "Диагностика",
+      "en": "Fix performance problems",
+      "ru": "Решение проблем",
       "groups": [
         "start",
         "diagnosis",
@@ -672,12 +684,16 @@
         "en": "Find the cause of low FPS, stutter, crashes and network problems.",
         "ru": "Поиск причин низкого FPS, фризов, вылетов и проблем с сетью."
       },
-      "path": "/docs/troubleshooting/"
+      "path": "/docs/troubleshooting/",
+      "nav": {
+        "en": "Fix problems",
+        "ru": "Решить проблему"
+      }
     },
     {
       "id": "tools",
-      "en": "Tools & reference",
-      "ru": "Инструменты и справка",
+      "en": "Tools & downloads",
+      "ru": "Программы и файлы",
       "groups": [
         "tools",
         "reference"
@@ -686,7 +702,11 @@
         "en": "Utilities, safe diagnostics, checklists and reference material.",
         "ru": "Утилиты, безопасная диагностика, чек-листы и справочные материалы."
       },
-      "path": "/docs/utilities/"
+      "path": "/docs/utilities/",
+      "nav": {
+        "en": "Tools",
+        "ru": "Программы"
+      }
     }
   ]
 }

@@ -49,7 +49,17 @@ for(const [route,p] of routes){
   assert.equal($('main h1').length,1,route+' heading');
   assert.equal($('.site-nav').length,1,route+' navigation');
   assert.equal($('.doc-nav,.guide-search,.article-toc,.on-this-page').length,0,route);
-  assert.equal($('.site-nav a.active').length,route.startsWith('/docs/')||route.startsWith('/ru/docs/')?1:0,route+' active navigation');
+  const pre=p.lang==='ru'?'/ru':'';
+  const group=catalog.groups.find(g=>route.startsWith(pre+g.path));
+  const area=p.translation_key==='ultimate-pc-gaming-guide-2026'?null:group?catalog.primary.find(a=>a.groups.includes(group.id)):route.startsWith('/downloads/')?catalog.primary.find(a=>a.id==='tools'):null;
+  assert.deepEqual($('.site-nav a').toArray().map(e=>$(e).attr('href')),catalog.primary.map(a=>base+pre+a.path),route+' menu order');
+  assert.equal($('.site-nav a.active').length,area?1:0,route+' active navigation');
+  if(area)assert.equal($('.site-nav a.active').attr('href'),base+pre+area.path,route+' active section');
+  if(p.layout==='home'){
+    assert.equal($('.home-hero .button-primary').attr('href'),base+pre+'/docs/knowledge-base/optimization-overview/');
+    assert.equal($('.home-hero .button-secondary').attr('href'),'#problems-heading');
+    assert.equal($('.full-guide,.topic-directory,.resource-grid').length,0,'Duplicate home navigation');
+  }
   const other=p.lang==='ru'?'en':'ru';
   const translation=keys.get(other+':'+p.translation_key);
   if(translation){
@@ -65,12 +75,12 @@ for(const [route,p] of routes){
   else if(p.directory_group==='games')assert.equal($('.game-directory').length,1,route);
   else if(p.directory_group){
     const area=catalog.primary.find(a=>a.id===p.directory_group);
-    assert.equal($('.guide-list').length,area?.groups.length??1,route);
+    assert.equal($('.guide-list').length,(area?.groups.length??1)+(p.directory_group==='tools'?1:0),route);
     for(const id of area?.groups??[p.directory_group]){
       const g=catalog.groups.find(g=>g.id===id);
       for(const item of g.items){
         const target=keys.get(p.lang+':'+item.key)??keys.get('en:'+item.key);
-        if(target.permalink!==route)assert($('.guide-list a').toArray().some(e=>$(e).attr('href')===base+target.permalink),'Missing guide '+target.permalink);
+        if(!target.directory_group&&target.permalink!==route)assert($('.guide-list a').toArray().some(e=>$(e).attr('href')===base+target.permalink),'Missing guide '+target.permalink);
       }
     }
   }

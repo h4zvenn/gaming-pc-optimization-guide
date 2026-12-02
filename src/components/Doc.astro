@@ -7,7 +7,7 @@ const pre=prefix(page.lang);
 const library=pre+'/docs/';
 const section=groups.find(g=>page.permalink.startsWith(pre+g.path));
 const area=section&&areaFor(section.id);
-const parent=area??section;
+const parent=page.translation_key==='ultimate-pc-gaming-guide-2026'?null:area??section;
 const visibleGroups=section&&area?.id===section.id?area.groups.map(id=>groups.find(g=>g.id===id)):(section?[section]:[]);
 const directory=page.directory_group;
 const game=gameArt[page.translation_key];
@@ -45,8 +45,9 @@ const games=groups.find(g=>g.id==='games');
       </div>:directory&&section?visibleGroups.map(group=><section class="guide-catalog-group">
       {visibleGroups.length>1&&<h2>{group[page.lang]}</h2>}
       <ul class="guide-list">
-        {group.items.map(entry=>{const target=localized(entry.key,page.lang);return target&&target.permalink!==page.permalink&&<li><a href={href(target.permalink)} hreflang={target.lang!==page.lang?'en':undefined}><span><strong>{entry[page.lang]}{target.lang!==page.lang&&<small> EN</small>}</strong><span class="guide-description">{target.description}</span></span><span class="guide-arrow" aria-hidden="true">→</span></a></li>})}
+        {group.items.map(entry=>{const target=localized(entry.key,page.lang);return target&&!target.directory_group&&target.permalink!==page.permalink&&<li><a href={href(target.permalink)} hreflang={target.lang!==page.lang?'en':undefined}><span><strong>{entry[page.lang]}{target.lang!==page.lang&&<small> EN</small>}</strong><span class="guide-description">{target.description}</span></span><span class="guide-arrow" aria-hidden="true">→</span></a></li>})}
       </ul></section>):null}
+      {directory==='tools'&&<section class="guide-catalog-group"><h2>{ru?'Файлы для скачивания':'Downloads'}</h2><ul class="guide-list"><li><a href={href('/downloads/')}><span><strong>{ru?'Скрипты, конфиги и чек-листы · EN':'Scripts, configs and checklists'}</strong></span><span class="guide-arrow" aria-hidden="true">→</span></a></li></ul></section>}
       <Fragment set:html={markdown(page.body)}/>
     </div>
     {parent&&!directory&&<nav class="related-guides" aria-label={ru?'Другие руководства':'More guides'}><a href={href(pre+parent.path)}>← {parent[page.lang]}</a></nav>}
