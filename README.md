@@ -78,12 +78,6 @@ bundle exec jekyll serve --host 127.0.0.1
 
 Open the local preview at `http://127.0.0.1:4000/trionix-gaming/`. VS Code tasks are available for lint, build and preview. Local preview does not publish changes.
 
-## Related links
-
-- [GitHub profile](https://github.com/h4zvenn)
-- [Web development and computer support](https://kuzmenko.vip)
-- [English resume](https://github.com/h4zvenn/cv)
-
 ## Help improve the guide
 
 Found an outdated recommendation, a broken link, or a result worth sharing? [Open an issue](https://github.com/h4zvenn/trionix-gaming/issues).
