@@ -3,31 +3,27 @@
   "tasks": [
     {
       "type": "npm",
-      "script": "lint",
+      "script": "dev",
       "problemMatcher": [],
-      "label": "npm: lint",
-      "detail": "markdownlint-cli2 \"**/*.md\"",
-      "group": {
-        "kind": "build",
-        "isDefault": true
-      }
+      "label": "Astro: dev"
     },
     {
-      "label": "Jekyll: build",
-      "type": "shell",
-      "command": "bundle exec jekyll build",
+      "type": "npm",
+      "script": "build",
       "problemMatcher": [],
-      "group": "build"
+      "label": "Astro: build"
     },
     {
-      "label": "Jekyll: local preview",
-      "type": "shell",
-      "command": "bundle exec jekyll serve --host 127.0.0.1",
+      "type": "npm",
+      "script": "preview",
       "problemMatcher": [],
-      "presentation": {
-        "reveal": "always",
-        "panel": "dedicated"
-      }
+      "label": "Astro: preview"
+    },
+    {
+      "type": "npm",
+      "script": "check",
+      "problemMatcher": [],
+      "label": "Astro: check"
     }
   ]
 }

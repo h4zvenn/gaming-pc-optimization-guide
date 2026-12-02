@@ -13,11 +13,8 @@ Thumbs.db
 *.sln.docstates
 
 # Build output and local dependencies
-_site/
-.jekyll-cache/
-.jekyll-metadata
-.bundle/
-vendor/
+dist/
+.astro/
 node_modules/
 npm_temp/
 *.gem

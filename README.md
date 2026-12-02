@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="site/assets/img/favicon.svg" alt="Trionix Gaming logo" width="80" height="80">
+  <img src="public/assets/img/favicon.svg" alt="Trionix Gaming logo" width="80" height="80">
 </p>
 
 <h1 align="center">Trionix Gaming</h1>

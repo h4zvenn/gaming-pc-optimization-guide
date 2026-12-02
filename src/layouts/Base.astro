@@ -1,0 +1,75 @@
+---
+import { absolute, href, prefix, pages, links, navigation } from '../lib/content.js';
+import '../styles/style.scss';
+const { page } = Astro.props;
+const ru = page.lang === 'ru';
+const homeUrl = prefix(page.lang) + '/';
+const url = page.permalink;
+const name = ru ? 'Trionix Gaming — оптимизация игрового ПК' : 'Trionix Gaming — Windows 11 Optimization Guide';
+const translations = page.translation_key ? pages.filter(p => p.translation_key === page.translation_key) : [];
+const section = url.includes('/games/') ? (ru ? 'Игры' : 'Games') : (ru ? 'Руководства' : 'Guides');
+const sectionUrl = prefix(page.lang) + (url.includes('/games/') ? '/docs/games/' : '/docs/');
+const crumbs = [{name:ru?'Главная':'Home',url:homeUrl}, ...(url===homeUrl?[]:[{name:section,url:sectionUrl}, ...(url===sectionUrl?[]:[{name:page.title,url}])])];
+const schema = [
+  {'@context':'https://schema.org','@type':'WebSite',name,url:absolute(homeUrl)},
+  {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:crumbs.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.name,item:absolute(c.url)}))},
+  ...(page.layout==='doc'?[{'@context':'https://schema.org','@type':'TechArticle',headline:page.title,description:page.description,inLanguage:page.lang,mainEntityOfPage:absolute(url)}]:[])
+];
+function active(item) {
+  const path = item.url === '/' ? homeUrl : prefix(page.lang)+item.url;
+  if (item.url === '/docs/' && ['/games/','/start/','/utilities/'].some(s=>url.includes(s))) return false;
+  return url===path || (item.url!=='/' && url.startsWith(path));
+}
+---
+<!doctype html>
+<html lang={page.lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>{page.title} — {name}</title>
+  <meta name="description" content={page.description} />
+  <link rel="canonical" href={absolute(url)} />
+  {translations.map(t=><link rel="alternate" hreflang={t.lang} href={absolute(t.permalink)} />)}
+  {translations.find(t=>t.lang==='en') && <link rel="alternate" hreflang="x-default" href={absolute(translations.find(t=>t.lang==='en').permalink)} />}
+  <meta property="og:type" content={page.layout==='doc'?'article':'website'} />
+  <meta property="og:site_name" content={name} />
+  <meta property="og:title" content={page.title} />
+  <meta property="og:description" content={page.description} />
+  <meta property="og:url" content={absolute(url)} />
+  <meta property="og:locale" content={ru?'ru_RU':'en_US'} />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content={page.title} />
+  <meta name="twitter:description" content={page.description} />
+  {schema.map(s=><script type="application/ld+json" set:html={JSON.stringify(s).replace(/</g,'\\u003c')} />)}
+  <link rel="icon" type="image/svg+xml" href={href('/assets/img/favicon.svg')} />
+</head>
+<body class:list={{'home-page':page.layout==='home'}}>
+  <a class="skip-link" href="#main-content">{ru?'К содержимому':'Skip to content'}</a>
+  <header class="site-header">
+    <div class="header-container">
+      <a href={href(homeUrl)} class="site-title"><img src={href('/assets/img/favicon.svg')} alt="" width="32" height="32" /><span>Trionix <em>Gaming</em></span></a>
+      <nav class="site-nav" aria-label={ru?'Главное меню':'Main navigation'}>
+        {navigation.main.map(item=>{const target=prefix(page.lang)+item.url;return <a href={href(target)} class:list={{active:active(item)}} aria-current={url===target?'page':undefined}>{ru?item.title_ru:item.title}</a>})}
+      </nav>
+      <div class="header-actions-group">
+        <nav class="language-switcher" aria-label={ru?'Язык сайта':'Website language'}>
+          {navigation.languages.map(lang=>lang.code===page.lang?<span class="current-lang" lang={lang.code} aria-current="true">{lang.name}</span>:<a class="lang-link" href={href(translations.find(t=>t.lang===lang.code)?.permalink??lang.url)} lang={lang.code} hreflang={lang.code}>{lang.name}</a>)}
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="site-main" tabindex="-1"><div class="container"><slot /></div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <a class="footer-brand" href={href(homeUrl)}><img src={href('/assets/img/favicon.svg')} width="24" height="24" alt="" />Trionix Gaming</a>
+      <nav class="footer-links" aria-label={ru?'Дополнительные ссылки':'Footer links'}><a href={links.repository}>GitHub</a><a href={links.issues}>{ru?'Сообщить об ошибке':'Report an issue'}</a><a href={links.license}>MIT</a></nav>
+    </div>
+    {(page.layout==='home'||url.includes('/docs/games/')) && <div class="container game-legal">
+      <p>Trionix Gaming is an independent fan project, not affiliated with the game publishers. Game artwork and trademarks belong to their respective owners; the repository MIT license does not apply to third-party artwork.</p>
+      <p>Trionix Gaming was created under Riot Games' “Legal Jibber Jabber” policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. NOT AN OFFICIAL MINECRAFT WEBSITE. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+    </div>}
+  </footer>
+  <script is:inline src={href('/assets/js/site.js')} defer data-copy={ru?'Копировать':'Copy'} data-copied={ru?'Скопировано':'Copied'} data-copy-failed={ru?'Не удалось скопировать':'Copy failed'}></script>
+</body>
+</html>

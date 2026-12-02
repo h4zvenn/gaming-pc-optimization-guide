@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/content.js';
+const page={lang:'en',title:'Page Not Found',description:'The page you are looking for does not exist.',permalink:'/404.html',layout:'default'};
+---
+<Base page={page}><h1>Page not found</h1><p>The page you are looking for does not exist or has moved.</p><div class="hero-actions"><a class="button button-primary" href={href('/')}>Back to home</a><a class="button button-secondary" href={href('/docs/games/')}>Browse game guides</a></div></Base>

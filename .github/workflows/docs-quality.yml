@@ -51,21 +51,23 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
 
-      - name: Set up Ruby
-        uses: ruby/setup-ruby@78c62f2208e480ce3d5ae4dfd9b9e181acf48b63 # v1.344.0
+      - name: Set up Node
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
-          ruby-version: "3.3"
-          bundler-cache: true
+          node-version: "26.13.1"
+          cache: npm
 
+      - name: Install dependencies
+        run: npm ci
 
-      - name: Build site
-        run: bundle exec jekyll build --destination ./_site
+      - name: Build Astro site
+        run: npm run build
         env:
-          JEKYLL_ENV: production
+          ASTRO_TELEMETRY_DISABLED: "1"
 
 
       - name: Validate content metadata and generated routes
-        run: bundle exec ruby scripts/check-content.rb --built
+        run: npm test
 
       - name: Validate sitemap and crawler instructions
         run: |
@@ -73,15 +75,15 @@ jobs:
           from pathlib import Path
           import xml.etree.ElementTree as ET
           from urllib.parse import urlsplit
-          root = ET.parse("_site/sitemap.xml").getroot()
+          root = ET.parse("dist/sitemap.xml").getroot()
           urls = [node.text for node in root.findall("{*}url/{*}loc")]
           assert urls and len(urls) == len(set(urls)), "Missing or duplicate sitemap URLs"
           for url in urls:
               path = urlsplit(url).path
               assert path.startswith("/trionix-gaming/"), url
               path = path.removeprefix("/trionix-gaming/")
-              output = Path("_site") / (path + "index.html" if path == "" or path.endswith("/") else path)
+              output = Path("dist") / (path + "index.html" if path == "" or path.endswith("/") else path)
               assert output.is_file(), url
-          assert "Sitemap:" in Path("_site/robots.txt").read_text()
+          assert "Sitemap:" in Path("dist/robots.txt").read_text()
           print(f"Verified {len(urls)} sitemap URLs")
           PY

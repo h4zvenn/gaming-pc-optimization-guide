@@ -1,0 +1,36 @@
+{
+  "main": [
+    {
+      "title": "Start",
+      "title_ru": "Начать",
+      "url": "/docs/start/"
+    },
+    {
+      "title": "Guides",
+      "title_ru": "Руководства",
+      "url": "/docs/"
+    },
+    {
+      "title": "Games",
+      "title_ru": "Игры",
+      "url": "/docs/games/"
+    },
+    {
+      "title": "Tools",
+      "title_ru": "Инструменты",
+      "url": "/docs/utilities/"
+    }
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "url": "/"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "url": "/ru/"
+    }
+  ]
+}

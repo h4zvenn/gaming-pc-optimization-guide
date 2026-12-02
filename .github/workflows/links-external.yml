@@ -25,7 +25,7 @@ jobs:
           from pathlib import Path
           from urllib.parse import urlsplit
 
-          links = json.loads(Path("site/data/links.json").read_text(encoding="utf-8"))
+          links = json.loads(Path("src/data/links.json").read_text(encoding="utf-8"))
           required = {"repository", "issues", "new_issue", "contributing", "license"}
           if not required <= links.keys():
               raise SystemExit("Missing shared external link keys")
