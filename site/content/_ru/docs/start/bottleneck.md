@@ -34,4 +34,4 @@ redirect_from:
 
 Повтори исходный тест. Оставляй изменения только при улучшении производительности или стабильности. [Методика тестирования]({{ '/ru/docs/benchmarks/methodology/' | relative_url }}).
 
-Источник (EN): [описание метрик PresentMon](https://github.com/GameTechDev/PresentMon/blob/main/README-ConsoleApplication.md).
+Источник (EN): [описание метрик PresentMon](https://raw.githubusercontent.com/GameTechDev/PresentMon/main/README-ConsoleApplication.md).

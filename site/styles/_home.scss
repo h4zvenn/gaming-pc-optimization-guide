@@ -23,9 +23,10 @@
 .game-list { border-top:1px solid var(--border); }
 .game-row { display:grid; grid-template-columns:minmax(130px,32%) minmax(0,1fr) auto; align-items:center; gap:22px; padding:10px 12px 10px 0; border-bottom:1px solid var(--border); color:var(--text); text-decoration:none; }
 .game-row:hover { background:var(--surface); }
-.game-art { display:flex; align-items:center; justify-content:center; position:relative; isolation:isolate; overflow:hidden; min-height:78px; padding:10px; background:#242c30; font-size:clamp(.95rem,1.4vw,1.4rem); font-weight:850; font-style:italic; text-transform:uppercase; letter-spacing:-.04em; text-align:center; }
-.game-art::before,.game-art::after { content:""; position:absolute; z-index:-1; inset:-25% auto -25% 7%; width:28%; transform:skewX(-28deg); background:currentColor; opacity:.17; }
-.game-art::after { left:40%; width:8%; }
+.game-art { display:flex; align-items:center; justify-content:center; position:relative; isolation:isolate; overflow:hidden; min-height:0; aspect-ratio:460/215; background:#242c30; font-size:clamp(.85rem,1.4vw,1.2rem); font-weight:750; text-align:center; line-height:1.2; }
+.game-art > span { padding:8px; }
+.game-art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; border-radius:0; }
+.game-art img[hidden] { display:none; }
 .game-art.game-valorant { background:#352025; color:#ffb1b8; }
 .game-art.game-cs2 { background:#34281a; color:#ffcc87; }
 .game-art.game-minecraft-java { background:#26372a; color:#b5d7a1; }
