@@ -267,11 +267,6 @@
       "icon": "·",
       "items": [
         {
-          "key": "powershell-diagnostics",
-          "en": "PC diagnostics",
-          "ru": "Диагностика ПК"
-        },
-        {
           "key": "system-tools",
           "en": "Programs and diagnostics",
           "ru": "Программы и диагностика"
@@ -280,6 +275,11 @@
           "key": "optimization-tools-evidence",
           "en": "GitHub projects and optimizers",
           "ru": "GitHub-проекты и оптимизаторы"
+        },
+        {
+          "key": "powershell-diagnostics",
+          "en": "PC diagnostics",
+          "ru": "Диагностика ПК"
         }
       ],
       "path": "/docs/utilities/"
@@ -395,8 +395,8 @@
     {
       "nav_order": 0,
       "layout": "doc",
-      "title": "Guides",
-      "description": "Choose a section to configure your PC or solve a performance problem.",
+      "title": "PC optimization guides",
+      "description": "Windows, PowerShell, software, hardware and diagnostics. Game settings are optional.",
       "lang": "en",
       "translation_key": "system-guides",
       "permalink": "/docs/",
@@ -435,7 +435,7 @@
     },
     {
       "layout": "doc",
-      "title": "Diagnostics",
+      "title": "Fix performance problems",
       "description": "Find the cause of low FPS, stutter, crashes and network problems.",
       "lang": "en",
       "translation_key": "category-diagnosis",
@@ -445,8 +445,8 @@
     },
     {
       "layout": "doc",
-      "title": "Tools & reference",
-      "description": "Utilities, safe diagnostics, checklists and reference material.",
+      "title": "Software & tools",
+      "description": "Choose monitoring utilities, Windows configuration projects or downloadable files.",
       "lang": "en",
       "translation_key": "category-tools",
       "permalink": "/docs/utilities/",
@@ -465,8 +465,8 @@
     },
     {
       "layout": "home",
-      "title": "Trionix Gaming — PC optimization",
-      "description": "Practical Windows, hardware and game settings. Diagnose low FPS, stutter and input lag.",
+      "title": "PC optimization",
+      "description": "Practical Windows optimization, PowerShell commands, software and PC diagnostics.",
       "lang": "en",
       "translation_key": "home",
       "permalink": "/",
@@ -537,8 +537,8 @@
     {
       "nav_order": 0,
       "layout": "doc",
-      "title": "Руководства",
-      "description": "Выбери раздел для настройки ПК или решения проблемы с производительностью.",
+      "title": "Руководства по оптимизации ПК",
+      "description": "Windows, PowerShell, программы, оборудование и диагностика. Настройки игр — дополнительно.",
       "lang": "ru",
       "translation_key": "system-guides",
       "permalink": "/ru/docs/",
@@ -577,7 +577,7 @@
     },
     {
       "layout": "doc",
-      "title": "Диагностика",
+      "title": "Решение проблем",
       "description": "Поиск причин низкого FPS, фризов, вылетов и проблем с сетью.",
       "lang": "ru",
       "translation_key": "category-diagnosis",
@@ -587,8 +587,8 @@
     },
     {
       "layout": "doc",
-      "title": "Инструменты и справка",
-      "description": "Утилиты, безопасная диагностика, чек-листы и справочные материалы.",
+      "title": "Программы и утилиты",
+      "description": "Выбери программы мониторинга, проекты настройки Windows или файлы для скачивания.",
       "lang": "ru",
       "translation_key": "category-tools",
       "permalink": "/ru/docs/utilities/",
@@ -607,8 +607,8 @@
     },
     {
       "layout": "home",
-      "title": "Trionix Gaming — оптимизация ПК",
-      "description": "Практические настройки Windows, оборудования и игр. Диагностика низкого FPS, фризов и задержки.",
+      "title": "Оптимизация ПК",
+      "description": "Практическая оптимизация Windows, команды PowerShell, полезные программы и диагностика ПК.",
       "lang": "ru",
       "translation_key": "home",
       "permalink": "/ru/",
@@ -627,7 +627,11 @@
         "en": "System settings, drivers, startup and storage.",
         "ru": "Настройки системы, драйверы, автозагрузка и накопители."
       },
-      "path": "/docs/windows/"
+      "path": "/docs/windows/",
+      "nav": {
+        "en": "Windows",
+        "ru": "Windows"
+      }
     },
     {
       "id": "hardware",
@@ -643,7 +647,11 @@
         "en": "BIOS, CPU, GPU, memory, monitors and gaming devices.",
         "ru": "BIOS, CPU, GPU, память, мониторы и игровые устройства."
       },
-      "path": "/docs/hardware/"
+      "path": "/docs/hardware/",
+      "nav": {
+        "en": "Hardware",
+        "ru": "Оборудование"
+      }
     },
     {
       "id": "games",
@@ -656,12 +664,16 @@
         "en": "Settings and performance guides for individual games.",
         "ru": "Настройки и производительность конкретных игр."
       },
-      "path": "/docs/games/"
+      "path": "/docs/games/",
+      "nav": {
+        "en": "Games",
+        "ru": "Игры"
+      }
     },
     {
       "id": "diagnosis",
-      "en": "Diagnostics",
-      "ru": "Диагностика",
+      "en": "Fix performance problems",
+      "ru": "Решение проблем",
       "groups": [
         "start",
         "diagnosis",
@@ -672,12 +684,16 @@
         "en": "Find the cause of low FPS, stutter, crashes and network problems.",
         "ru": "Поиск причин низкого FPS, фризов, вылетов и проблем с сетью."
       },
-      "path": "/docs/troubleshooting/"
+      "path": "/docs/troubleshooting/",
+      "nav": {
+        "en": "Fix problems",
+        "ru": "Решить проблему"
+      }
     },
     {
       "id": "tools",
-      "en": "Tools & reference",
-      "ru": "Инструменты и справка",
+      "en": "Tools & downloads",
+      "ru": "Программы и файлы",
       "groups": [
         "tools",
         "reference"
@@ -686,7 +702,111 @@
         "en": "Utilities, safe diagnostics, checklists and reference material.",
         "ru": "Утилиты, безопасная диагностика, чек-листы и справочные материалы."
       },
-      "path": "/docs/utilities/"
+      "path": "/docs/utilities/",
+      "nav": {
+        "en": "Tools",
+        "ru": "Программы"
+      }
+    }
+  ],
+  "entryPoints": [
+    {
+      "id": "optimization",
+      "path": "/docs/knowledge-base/optimization-overview/",
+      "en": "PC optimization",
+      "ru": "Оптимизация ПК",
+      "description": {
+        "en": "A complete workflow, from the first check to testing the result.",
+        "ru": "Полная настройка ПК: от первой проверки до оценки результата."
+      },
+      "nav": {
+        "en": "Optimization",
+        "ru": "Оптимизация"
+      }
+    },
+    {
+      "id": "powershell",
+      "path": "/docs/utilities/powershell-diagnostics/",
+      "en": "PowerShell",
+      "ru": "PowerShell",
+      "description": {
+        "en": "Commands, system inspection, scripts and Windows repair.",
+        "ru": "Команды, проверка системы, скрипты и восстановление Windows."
+      },
+      "nav": {
+        "en": "PowerShell",
+        "ru": "PowerShell"
+      }
+    },
+    {
+      "id": "tools",
+      "path": "/docs/utilities/",
+      "en": "Software & tools",
+      "ru": "Программы и утилиты",
+      "description": {
+        "en": "Official downloads, monitoring tools and Windows optimization projects.",
+        "ru": "Официальные загрузки, мониторинг и проекты для настройки Windows."
+      },
+      "nav": {
+        "en": "Software",
+        "ru": "Программы"
+      }
+    },
+    {
+      "id": "windows",
+      "path": "/docs/windows/",
+      "en": "Windows",
+      "ru": "Windows",
+      "description": {
+        "en": "System settings, drivers, startup and storage.",
+        "ru": "Настройки системы, драйверы, автозагрузка и накопители."
+      },
+      "nav": {
+        "en": "Windows",
+        "ru": "Windows"
+      }
+    },
+    {
+      "id": "hardware",
+      "path": "/docs/hardware/",
+      "en": "Hardware",
+      "ru": "Оборудование",
+      "description": {
+        "en": "BIOS, CPU, GPU, RAM, display and peripherals.",
+        "ru": "BIOS, CPU, GPU, RAM, монитор и периферия."
+      },
+      "nav": {
+        "en": "Hardware",
+        "ru": "Оборудование"
+      }
+    },
+    {
+      "id": "diagnosis",
+      "path": "/docs/troubleshooting/",
+      "en": "Diagnostics",
+      "ru": "Диагностика",
+      "description": {
+        "en": "Find the cause of stutter, crashes, heat and network issues.",
+        "ru": "Поиск причин фризов, вылетов, нагрева и проблем с сетью."
+      },
+      "nav": {
+        "en": "Diagnostics",
+        "ru": "Диагностика"
+      }
+    },
+    {
+      "id": "games",
+      "path": "/docs/games/",
+      "en": "Game settings",
+      "ru": "Настройки игр",
+      "description": {
+        "en": "Optional game-specific settings after the PC is stable.",
+        "ru": "Настройки отдельных игр после базовой оптимизации ПК."
+      },
+      "nav": {
+        "en": "Game settings",
+        "ru": "Настройки игр"
+      }
     }
   ]
 }

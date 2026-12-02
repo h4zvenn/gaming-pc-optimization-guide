@@ -6,13 +6,21 @@
   },
   "hardware": {
     "image": "/assets/img/categories/hardware.webp",
-    "source": "https://www.pexels.com/photo/close-up-photo-of-computer-processor-mounted-on-a-motherboard-18338405/",
+    "source": "https://www.pexels.com/photo/close-up-of-computer-motherboard-and-cpu-37368170/",
+    "original_url": "https://images.pexels.com/photos/37368170/pexels-photo-37368170.jpeg?auto=compress&cs=tinysrgb&w=1100",
+    "credit": "Pexels — processor photograph",
+    "width": 800,
+    "height": 450,
     "license": "Pexels License"
   },
   "windows": {
     "image": "/assets/img/categories/windows.webp",
-    "source": "https://www.pexels.com/photo/modern-laptop-with-open-application-menu-display-33092502/",
-    "license": "Pexels License"
+    "source": "https://support.microsoft.com/en-us/windows/experience/personalization/personalize-your-colors-in-windows",
+    "original_url": "https://support.microsoft.com/en-us/windows/media/dark-mode.png",
+    "credit": "Microsoft — Windows 11 screenshot",
+    "width": 800,
+    "height": 450,
+    "license": "Microsoft screenshot usage guidelines; Microsoft retains copyright"
   },
   "graphics": {
     "image": "/assets/img/categories/graphics.webp",
@@ -36,13 +44,22 @@
   },
   "games": {
     "image": "/assets/img/categories/games.webp",
-    "source": "https://www.pexels.com/photo/a-computer-displaying-a-game-19012036/",
-    "license": "Pexels License"
+    "source": "https://playvalorant.com/en-gb/news/game-updates/valorant-asset-kit/",
+    "original_url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8f0df8efd5b986039cd37a4d5f3bf31b815d0c54-3840x2160.jpg?w=920",
+    "credit": "Riot Games — VALORANT artwork",
+    "width": 800,
+    "height": 450,
+    "license": "Riot Games Legal Jibber Jabber; non-commercial fan use"
   },
   "diagnosis": {
     "image": "/assets/img/categories/diagnosis.webp",
-    "source": "https://www.pexels.com/photo/man-screwing-a-screw-into-a-computer-7859349/",
-    "license": "Pexels License"
+    "source": "https://github.com/CXWorld/CapFrameX",
+    "original_url": "https://raw.githubusercontent.com/CXWorld/CapFrameX/master/images/1.9.0/analysis.png",
+    "credit": "CapFrameX — analysis screenshot",
+    "width": 800,
+    "height": 450,
+    "license": "CapFrameX project documentation; copyright retained by its owners",
+    "note": "Official project screenshot, not a Trionix benchmark result."
   },
   "benchmarks": {
     "image": "/assets/img/categories/benchmarks.webp",
@@ -52,13 +69,35 @@
   },
   "tools": {
     "image": "/assets/img/categories/tools.webp",
-    "source": "Original Trionix Gaming illustration",
-    "license": "MIT",
-    "note": "Illustrative only; no measured data or actual software interface."
+    "source": "https://github.com/CXWorld/CapFrameX",
+    "original_url": "https://raw.githubusercontent.com/CXWorld/CapFrameX/master/images/1.9.0/info.png",
+    "credit": "CapFrameX — system information screenshot",
+    "width": 800,
+    "height": 450,
+    "license": "CapFrameX project documentation; copyright retained by its owners",
+    "note": "Official project screenshot, not a Trionix benchmark result."
   },
   "reference": {
     "image": "/assets/img/categories/reference.webp",
     "source": "https://www.pexels.com/photo/creative-workspace-with-notebooks-and-monitors-38888711/",
     "license": "Pexels License"
+  },
+  "optimization": {
+    "image": "/assets/img/categories/optimization.webp",
+    "source": "https://www.pexels.com/photo/computer-setup-in-dark-room-7720712/",
+    "original_url": "https://images.pexels.com/photos/7720712/pexels-photo-7720712.jpeg?auto=compress&cs=tinysrgb&w=1100",
+    "credit": "Pexels — PC setup photograph",
+    "license": "Pexels License",
+    "width": 800,
+    "height": 450
+  },
+  "powershell": {
+    "image": "/assets/img/categories/powershell.webp",
+    "source": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command",
+    "credit": "Original Trionix Gaming — actual PowerShell command output",
+    "license": "Original project illustration, no third-party artwork",
+    "width": 800,
+    "height": 450,
+    "note": "Real output from Get-Command, typeset for the website. Not an application screenshot."
   }
 }

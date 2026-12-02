@@ -25,6 +25,8 @@ export const getPage = (route) => pages.find(p => p.permalink === route);
 export const localized = (key, lang) => byKey(key, lang) ?? byKey(key, 'en');
 export const groups = catalog.groups;
 export const primary = catalog.primary;
+export const entryPoints = catalog.entryPoints;
+export const mainMenu = entryPoints.filter(e=>e.id!=='games');
 export const areaFor = id => primary.find(a=>a.groups.includes(id));
 export function markdown(body = '') {
   const parser = new Marked(gfmHeadingId());

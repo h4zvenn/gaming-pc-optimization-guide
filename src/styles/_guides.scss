@@ -57,13 +57,17 @@ hr { border:0; border-top:1px solid var(--border); margin:28px 0; }
 .game-legal p { margin:5px 0; max-width:110ch; }
 @media (max-width:640px) { .game-directory { grid-template-columns:1fr; gap:20px; } .game-art { min-height:0; } }
 
-/* Primary guide directory: a single, compact list without intermediary photo cards. */
+/* Compact illustrated directory. */
 .guide-library { display:grid; grid-template-columns:1fr; gap:0; }
-.library-category { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:24px 2px; border-bottom:1px solid var(--border); text-decoration:none; color:var(--text); min-width:0; }
-.library-category-copy { min-width:0; }
+.library-category { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:16px 2px; border-bottom:1px solid var(--border); text-decoration:none; color:var(--text); min-width:0; }
+.library-cover { display:block; width:clamp(128px,20vw,220px); height:auto; aspect-ratio:16/9; object-fit:contain; background:var(--surface-2); border-radius:3px; flex:none; }
+.library-category-copy { min-width:0; flex:1; }
 .library-category strong { display:block; font-size:clamp(1.05rem,2vw,1.3rem); line-height:1.35; }
 .library-category-copy > span { display:block; margin-top:5px; color:var(--muted); font-size:.94rem; line-height:1.55; }
 .library-arrow { color:var(--accent); flex:none; }
 .library-category:hover strong { color:var(--accent); }
 .library-category:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
-@media (max-width:540px) { .library-category { padding:18px 0; gap:12px; } }
+@media (max-width:540px) { .library-category { padding:14px 0; gap:12px; } .library-cover { width:104px; } .library-category-copy > span { font-size:.8rem; } }
+.library-credits { margin-top:16px; font-size:.75rem; color:var(--muted); }
+.library-credits summary { cursor:pointer; }
+.library-credits p { max-width:90ch; }
