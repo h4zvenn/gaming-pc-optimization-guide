@@ -1,8 +1,8 @@
 ---
 nav_order: 4
 layout: doc
-title: "Find the bottleneck"
-description: "Use a short repeatable test to identify what is limiting your game."
+title: "Find the performance limit"
+description: "Identify the active performance limit with a repeatable test."
 lang: en
 translation_key: find-the-bottleneck
 permalink: /docs/start/bottleneck/
@@ -12,28 +12,20 @@ redirect_from:
   - /docs/02-find-the-bottleneck.html
 ---
 
-## Run a test
+## Test the same scene
 
-Use the same scene and graphics settings. Record FPS, frame times, CPU/GPU load and temperatures, RAM and VRAM use. For a short diagnostic run, temporarily remove the FPS cap and V-Sync only if temperatures and power are safe; restore them afterward.
+Record FPS, frame times, GPU load, CPU/GPU temperatures and memory use. If necessary, briefly remove the FPS cap and V-Sync while monitoring temperatures. Restore both settings afterward.
 
-Lower render resolution and repeat the test without changing other settings.
+Lower the render resolution without changing other settings and repeat the test.
 
-## Interpret the result
-
-| What you see | Check next |
+| Result | Next step |
 | --- | --- |
-| GPU stays near full load and lower resolution improves FPS | [GPU settings]({{ '/docs/graphics/gpu-settings/' | relative_url }}) |
-| Lower resolution barely changes FPS | CPU-heavy settings, background tasks and memory; check [hardware]({{ '/docs/hardware/' | relative_url }}) |
-| Frame-time spikes when loading areas | RAM, VRAM, SSD, shaders and background downloads |
-| FPS falls as the PC heats up | [Temperatures and clocks]({{ '/docs/hardware/temperatures/' | relative_url }}) |
-| Crashes, artifacts, WHEA errors | Restore stock clocks and investigate [stability]({{ '/docs/troubleshooting/diagnose/' | relative_url }}) |
+| FPS increases and GPU load was high | [Graphics settings]({{ '/docs/graphics/gpu-settings/' | relative_url }}) |
+| FPS barely changes | Check CPU limits, RAM, frame caps and background load |
+| Frame-time spikes | Check RAM, VRAM, storage and shader compilation |
+| FPS falls as temperatures rise | [Cooling and clocks]({{ '/docs/hardware/temperatures/' | relative_url }}) |
+| Crashes or hardware errors | Restore stock settings and [diagnose]({{ '/docs/troubleshooting/diagnose/' | relative_url }}) |
 
-GPU usage alone cannot prove a limit. A game can be CPU-limited even with modest total CPU usage. In PresentMon, GPU Busy measures active GPU work in milliseconds; compare it with frame duration and other metrics, not with a fixed percentage.
+Overall CPU utilization can be low while the game is CPU-limited. PresentMon GPU Busy measures GPU work in milliseconds, not a utilization percentage. Compare multiple metrics before drawing a conclusion.
 
-## Make one change
-
-For a GPU limit, start with resolution or expensive graphics effects. For a CPU limit, check simulation-heavy settings and background load. For stutters, investigate memory and storage before applying tweaks. Keep the system-managed page file; do not use RAM cleaners.
-
-Repeat the baseline test and retain a change only if performance or stability improves. [Benchmark method]({{ '/docs/benchmarks/methodology/' | relative_url }}).
-
-Source: [PresentMon metric definitions](https://raw.githubusercontent.com/GameTechDev/PresentMon/main/README-ConsoleApplication.md).
+[Testing method]({{ '/docs/benchmarks/methodology/' | relative_url }}) · [PresentMon metric definitions](https://raw.githubusercontent.com/GameTechDev/PresentMon/main/README-ConsoleApplication.md)

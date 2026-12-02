@@ -1,7 +1,7 @@
 ---
 layout: home
-title: "Настройка игрового ПК"
-description: "Низкий FPS, рывки или задержка управления? Найди причину, измени нужную настройку и проверь результат."
+title: "Trionix Gaming — оптимизация ПК"
+description: "Практические настройки Windows, оборудования и игр. Диагностика низкого FPS, фризов и задержки."
 lang: ru
 translation_key: home
 permalink: /ru/

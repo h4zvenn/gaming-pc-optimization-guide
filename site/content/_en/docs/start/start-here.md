@@ -2,7 +2,7 @@
 nav_order: 1
 layout: doc
 title: "Choose a problem"
-description: "Find the right guide for the problem you notice in game."
+description: "Find the right guide without changing settings at random."
 lang: en
 translation_key: start-here
 permalink: /docs/start/start-here/
@@ -12,17 +12,17 @@ redirect_from:
   - /docs/start-here.html
 ---
 
-| Problem | Start here |
+| Symptom | First check |
 | --- | --- |
-| Low FPS | [Find the bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}) |
-| Stutters or crashes | [Troubleshooting]({{ '/docs/troubleshooting/diagnose/' | relative_url }}) |
-| Input lag | [Graphics and sync]({{ '/docs/graphics/gpu-settings/' | relative_url }}) |
+| Low FPS | [CPU or GPU limit]({{ '/docs/start/bottleneck/' | relative_url }}) |
+| Stutter, freezes or crashes | [Troubleshooting]({{ '/docs/troubleshooting/diagnose/' | relative_url }}) |
+| Input lag | [Graphics and synchronization]({{ '/docs/graphics/gpu-settings/' | relative_url }}) |
 | Heat or loud fans | [Temperatures and stability]({{ '/docs/hardware/temperatures/' | relative_url }}) |
-| High ping or disconnects | [Network]({{ '/docs/network/ping-wifi/' | relative_url }}) |
-| Slow laptop | [Laptop settings]({{ '/docs/hardware/laptops/' | relative_url }}) |
-| Stutter during recording | [Recording and streaming]({{ '/docs/knowledge-base/streaming-capture/' | relative_url }}) |
-| Full system drive | [Disk cleanup]({{ '/docs/windows/disk-cleanup/' | relative_url }}) |
+| Ping or packet loss | [Network]({{ '/docs/network/ping-wifi/' | relative_url }}) |
+| Slow laptop | [Power and cooling]({{ '/docs/hardware/laptops/' | relative_url }}) |
+| Recording causes stutter | [Capture settings]({{ '/docs/knowledge-base/streaming-capture/' | relative_url }}) |
+| Low free disk space | [Disk cleanup]({{ '/docs/windows/disk-cleanup/' | relative_url }}) |
 
-Before changing settings, [prepare your PC]({{ '/docs/start/prepare/' | relative_url }}). Change one setting, then [repeat the benchmark]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}). Undo changes that make things worse.
+For a new PC, follow the [complete setup workflow]({{ '/docs/knowledge-base/optimization-overview/' | relative_url }}).
 
-For a new setup, open the [complete optimization workflow]({{ '/docs/knowledge-base/optimization-overview/' | relative_url }}).
+Before changing settings, [record a baseline]({{ '/docs/start/prepare/' | relative_url }}).
