@@ -9,4 +9,3 @@ permalink: /docs/
 ---
 
 Choose a section below. Start with the problem you want to solve; you do not need to apply every setting.
-
