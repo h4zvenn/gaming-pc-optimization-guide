@@ -10,6 +10,18 @@ redirect_from:
   - /docs/03-bios-and-hardware.html
 ---
 
+## Do you need to change BIOS?
+
+If your PC is stable and you are happy with FPS, you can leave BIOS alone. Start by checking your RAM speed in **Task Manager → Performance → Memory**. Compare it with the specifications of your installed memory kit and motherboard; DDR memory transfer rates may be displayed in MT/s or labelled MHz.
+
+To enter BIOS, save your work and restart the computer. Press the key documented for your motherboard (often Delete or F2). Menu layouts differ by model. If you cannot find an option, do not change unrelated settings.
+
+## Memory profiles: XMP and EXPO
+
+Look for XMP or EXPO in the memory or overclocking menu. If your hardware supports the profile, enable one profile, save and restart according to the motherboard manual. The first boot may take longer while the system trains memory. If the computer becomes unstable, restore the previous memory settings. These profiles run memory beyond standard settings and are not guaranteed on every system.
+
+Avoid changing voltage, power limits or Curve Optimizer just because another player uses those settings.
+
 ## Before entering UEFI
 
 Save important files and the BitLocker recovery key, if applicable. Record existing firmware settings. Use the manual for the exact motherboard model and revision.

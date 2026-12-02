@@ -11,6 +11,14 @@ redirect_from:
   - /docs/hardware/amd-cpu.html
 ---
 
+## Open AMD Software
+
+Search Start for **AMD Software: Adrenalin Edition**. Open Gaming, select your installed game and look at the graphics options. If the game is missing, add it using the application's game management options. Availability depends on your Radeon model and driver.
+
+Start from the default profile rather than enabling every feature. If you want less input delay, test Anti-Lag in a supported game. If you want a smoother picture without tearing, check that FreeSync is enabled on your compatible monitor and in AMD Software. For more FPS, use FSR inside the game if it supports it.
+
+You can return to the default game profile if you notice stutter or other problems.
+
 ## Ryzen processors
 
 Start with the motherboard's supported defaults. Install the chipset driver, confirm RAM is in the correct slots, and test an EXPO profile separately if supported. Leave PBO and Curve Optimizer at default until there is a measured CPU limit. No universal negative offset is stable on every chip.

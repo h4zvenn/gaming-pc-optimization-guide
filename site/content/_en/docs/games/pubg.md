@@ -24,8 +24,14 @@ redirect_from:
 
 Use a supported in-game latency feature if present. Avoid modified game files and unsupported launch options.
 
+## Upscaling (DLSS / FSR)
+
+PC update 43.1 introduced support for NVIDIA DLSS and AMD FSR. If available in your graphics menu, compare a quality mode with native rendering. Keep the clearer option if FPS is already sufficient.
+
+[Update 43.1](https://pubg.com/en/news/11057)
+
 ## Test
 
 Compare the same route in Training Mode or a repeatable replay. Then check real matches. Watch frame-time spikes separately from ping and packet loss. If the game crashes, verify files, restore stock clocks and use the publisher's troubleshooting guide.
 
-[PUBG Support](https://support.pubg.com/) — see the graphics settings and crashing/performance articles.
+[PUBG official patch notes](https://pubg.com/en/news?category=patch_notes) — check performance changes and known issues.

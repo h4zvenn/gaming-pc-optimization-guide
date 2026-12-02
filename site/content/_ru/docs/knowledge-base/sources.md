@@ -23,7 +23,7 @@ redirect_from:
 - [Поддержка Riot](https://support-valorant.riotgames.com/)
 - [Поддержка Steam](https://help.steampowered.com/)
 - [Поддержка Minecraft](https://help.minecraft.net/)
-- [Поддержка PUBG](https://support.pubg.com/)
+- [Официальные обновления PUBG](https://pubg.com/en/news?category=patch_notes) — изменения производительности и известные проблемы.
 - [Поддержка Wargaming](https://wargaming.net/support/en/)
 
 ## Измерения

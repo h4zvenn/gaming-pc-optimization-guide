@@ -12,6 +12,20 @@ redirect_from:
   - /docs/15-troubleshooting-decision-trees.html
 ---
 
+## The game was fine yesterday — what changed?
+
+Think about the last Windows update, graphics driver, game patch, monitor setting or hardware adjustment. Restore the last setting you changed before trying new tweaks.
+
+## Check for crashes
+
+Press **Win + R**, enter `perfmon /rel` and open Reliability Monitor. Select the day when the game crashed and look for the application or Windows failure details. This gives you a clue, not always the root cause.
+
+If you changed BIOS memory profiles or CPU/GPU tuning recently, return to your known stable settings. If the PC shuts down suddenly, stop repeated stress tests until cooling and power are checked.
+
+## Check stutters without reinstalling Windows
+
+Test one game with background recording off, downloads paused and the original graphics profile. Check temperatures and frame times during the problem. If the issue only affects one game, verify its files through its launcher and check official support for known issues.
+
 ## Start with the symptom
 
 | Problem | First action | Next guide |

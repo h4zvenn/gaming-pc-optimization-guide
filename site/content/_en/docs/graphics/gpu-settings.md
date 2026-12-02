@@ -12,6 +12,18 @@ redirect_from:
   - /docs/06-gpu-settings.html
 ---
 
+## Which settings affect FPS?
+
+Open the video or graphics menu in your game. Start at the native resolution of your monitor. If performance is low, reduce expensive effects such as ray tracing, shadows and reflections first. Texture quality mainly affects memory use; reducing it is useful when your graphics card runs short of VRAM.
+
+For example, if 2560×1440 is too demanding, compare a supported quality upscaler or a lower render scale. The picture may become less sharp. If lowering resolution barely changes FPS, look for a CPU limit rather than continuing to reduce graphics.
+
+## Why limit FPS?
+
+A cap can reduce power consumption and make performance more consistent. Try a value your PC can maintain in the demanding parts of a game. For example, compare uncapped FPS with a sustainable cap of 120 if your game generally stays above 120 FPS. This is an example, not a universal target.
+
+V-Sync prevents tearing but may add latency. VRR (G-SYNC or FreeSync) allows a compatible monitor to adjust its refresh rate to frame delivery. Choose the setup that suits your priorities, and test it in your game.
+
 ## Choose your target
 
 | Goal | Start with |
