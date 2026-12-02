@@ -10,6 +10,18 @@ redirect_from:
   - /docs/games/valorant.html
 ---
 
+## Where to start
+
+Launch VALORANT, open Settings → Video → General and choose the correct monitor, resolution and display mode. Under Graphics Quality, use the table below as your starting point. Leave your mouse sensitivity alone while testing performance.
+
+If you have a strong PC, you do not need to use the lowest possible resolution. Choose a picture that lets you see opponents clearly.
+
+## If the game still feels slow
+
+In Video → Stats, display Client FPS and frame-time metrics as text or graphs. Walk the same route in the practice range and then play a match. If mouse movement causes spikes, temporarily lower high mouse polling rates and compare. If the game freezes after Alt+Tab, compare fullscreen and borderless modes rather than changing the registry.
+
+If a Vanguard error appears, read its error code in Riot's support center. Do not disable the anti-cheat or change TPM/Secure Boot blindly.
+
 ## Video settings
 
 | Setting | Competitive starting point |

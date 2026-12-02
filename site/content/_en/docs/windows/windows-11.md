@@ -10,28 +10,36 @@ redirect_from:
   - /docs/05-windows-11.html
 ---
 
-## Settings worth checking
+## 1. Turn on Game Mode
 
-| Setting | Recommended starting point |
-| --- | --- |
-| Gaming → Game Mode | On |
-| System → Display → Advanced display | Highest stable supported refresh rate |
-| System → Display → Graphics | Choose high-performance GPU per game on hybrid systems |
-| Graphics → Optimizations for windowed games | On for compatible DX10/DX11 games; test if issues occur |
-| Hardware-accelerated GPU scheduling | Keep current default; compare only when troubleshooting |
-| Power mode | Balanced on desktops; choose a supported performance mode on AC for laptops |
-| Gaming → Captures | Turn off background recording if unused |
+Press **Win + I → Gaming → Game Mode** and turn it on. This helps Windows prioritize gaming. It is not a guaranteed FPS boost, but it is a sensible default.
 
-Menu names and availability vary with Windows build and hardware.
+## 2. Check your monitor
 
-## Fix actual background load
+Open **Settings → System → Display → Advanced display**. Select your gaming monitor and choose its highest stable refresh rate. For example, if you own a 144 Hz monitor but Windows is set to 60 Hz, you are not getting the full benefit of that display.
 
-Open Task Manager during a slowdown. Check CPU, GPU, disk and memory usage. Disable unused startup applications, not Windows services. Keep security, updates and the system-managed page file enabled.
+## 3. Choose the correct graphics card
 
-## Test
+Open **Settings → System → Display → Graphics**. Select the game (add its executable if necessary), open its graphics options and choose **High performance** if your laptop or PC has multiple GPUs. Check that the listed GPU is the one you want. On a PC with only one GPU this may make no difference.
 
-Compare the same game scene before and after each change. If a setting causes freezes or worse frame times, restore it. Do not copy registry, timer or scheduler tweaks from another PC.
+## 4. Windowed games and HAGS
 
-[Graphics settings]({{ '/docs/graphics/gpu-settings/' | relative_url }}) · [Benchmark method]({{ '/docs/benchmarks/methodology/' | relative_url }})
+In Graphics settings, find **Optimizations for windowed games**. Enable it for compatible DirectX 10/11 windowed or borderless games. If a particular game has issues, disable it for that game and compare.
+
+Hardware-accelerated GPU scheduling (HAGS) is a separate setting. Leave it at its current value unless diagnosing a problem or a feature requires it. Restart Windows after changing it.
+
+## 5. Turn off unused background recording
+
+Open **Settings → Gaming → Captures**. Turn off background recording if you never save gameplay clips. This does not prevent you from recording manually when needed.
+
+## 6. Check power and startup apps
+
+Open **Settings → System → Power & battery**. Start with Balanced; on a laptop connected to its charger, compare the manufacturer's performance mode. Press **Ctrl + Shift + Esc**, open Startup apps and disable only recognizable applications you do not need when Windows starts.
+
+## Check the result
+
+Launch a game you know well and compare the same scene. If FPS is fine but the picture jerks, look at [frame times and stutter]({{ '/docs/troubleshooting/diagnose/' | relative_url }}). Do not disable Defender, Windows Update or the page file for gaming.
+
+Menu names may differ with your Windows version and language.
 
 Sources: [Microsoft — windowed games](https://support.microsoft.com/en-au/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11), [Microsoft — display refresh rate](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows).

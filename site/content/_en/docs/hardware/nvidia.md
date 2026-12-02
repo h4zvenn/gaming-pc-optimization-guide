@@ -10,6 +10,22 @@ redirect_from:
   - /docs/hardware/nvidia.html
 ---
 
+## How to open the settings
+
+Open NVIDIA Control Panel from the Start menu. Select **Manage 3D settings → Program Settings**, choose your game and edit its profile instead of applying changes globally. Some settings are also available in NVIDIA App.
+
+If your game is not listed, add the correct game executable. Click Apply after changing a setting. Save its original value so you can restore it later.
+
+## Two useful starting profiles
+
+For competitive play, enable Reflex inside a supported game and compare V-Sync Off. For tear-free gaming on a compatible monitor, enable G-SYNC in the monitor menu and NVIDIA Control Panel → Set up G-SYNC. Test V-Sync with a frame-rate cap below the monitor's maximum refresh rate. Reflex can automatically limit FPS in some configurations; check actual FPS before adding another limiter.
+
+Do not force a global maximum-performance power mode. It can increase idle power consumption and heat. If a specific game has unstable clocks, compare the per-game setting instead.
+
+## DLSS and frame generation
+
+Open the game's graphics menu. If native resolution is too demanding, try DLSS Quality first. Compare image clarity before choosing Balanced or Performance. Frame generation can make movement look smoother, but it does not make the game's underlying simulation run faster. Prefer responsive base FPS for competitive shooters.
+
 ## Configure a game profile
 
 Use NVIDIA App or NVIDIA Control Panel. Keep global settings at default and change individual games.
