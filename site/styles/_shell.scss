@@ -8,8 +8,11 @@
 .site-nav .active { color:var(--accent); background:var(--surface); box-shadow:inset 0 -2px var(--accent); }
 .header-actions-group,.language-switcher { display:flex; align-items:center; gap:12px; font: .8rem var(--mono); }
 .header-actions-group { justify-self:end; }
-.current-lang { color:var(--text); font-weight:650; }
+.language-switcher { gap:2px; padding:3px; border:1px solid var(--border); border-radius:6px; font-family:system-ui,sans-serif; }
+.language-switcher :is(.current-lang,.lang-link) { display:block; padding:6px 9px; border-radius:3px; line-height:1.25; white-space:nowrap; text-decoration:none; }
+.current-lang { color:var(--text); background:var(--surface-2); font-weight:650; }
 .lang-link { color:var(--muted); }
+.lang-link:hover { color:var(--text); background:var(--surface); }
 .site-main { padding-block:40px 72px; min-height:70vh; }
 .skip-link { position:fixed; top:8px; left:12px; transform:translateY(-150%); z-index:100; padding:12px; background:var(--surface); }
 .skip-link:focus { transform:translateY(0); }

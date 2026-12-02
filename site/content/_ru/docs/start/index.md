@@ -1,7 +1,7 @@
 ---
 layout: doc
-title: "Начало"
-description: "Руководства раздела «Начало»."
+title: "Первые шаги"
+description: "Подготовь ПК, найди причину проблемы и выбери подходящий способ диагностики."
 lang: ru
 translation_key: category-start
 permalink: /ru/docs/start/

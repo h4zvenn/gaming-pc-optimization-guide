@@ -10,11 +10,6 @@ layout: default
     <details class="guide-menu" open>
       <summary>{% if ru %}Навигатор{% else %}Guide navigator{% endif %}</summary>
       <nav aria-label="{% if ru %}Разделы руководства{% else %}Guide sections{% endif %}">
-        <div class="guide-search" hidden>
-          <label for="guide-filter">{% if ru %}Найти раздел{% else %}Find a guide{% endif %}</label>
-          <input id="guide-filter" type="search" autocomplete="off" placeholder="{% if ru %}Например: пинг{% else %}Try: drivers{% endif %}">
-          <p class="guide-empty" role="status" hidden>{% if ru %}Раздел не найден. Попробуй другое слово.{% else %}No guides found. Try another word.{% endif %}</p>
-        </div>
         <a class="nav-index" href="{{ prefix | append: '/docs/' | relative_url }}"{% if page.translation_key == 'system-guides' %} aria-current="page"{% endif %}>{% if ru %}Все разделы{% else %}All guides{% endif %}</a>
         {% include guide-nav.html %}
         <a class="nav-index" href="{{ '/downloads/' | relative_url }}">{% if ru %}Файлы и инструменты · EN{% else %}Files & tools{% endif %}</a>

@@ -24,8 +24,8 @@
         {% assign target = site.en | where: 'translation_key', entry.key | first %}
         {% assign fallback = true %}
       {% endunless %}
-      {% if target %}
-      <li data-search="{{ target.title | escape }}"><a href="{{ target.url | relative_url }}"{% if target.url == page.url %} aria-current="page"{% endif %}{% if fallback %} hreflang="en"{% endif %}>{{ entry[nav_lang] | escape }}{% if fallback %} <span class="nav-language">EN</span>{% endif %}</a></li>
+      {% if target and target.url != category_url %}
+      <li><a href="{{ target.url | relative_url }}"{% if target.url == page.url %} aria-current="page"{% endif %}{% if fallback %} hreflang="en"{% endif %}>{{ entry[nav_lang] | escape }}{% if fallback %} <span class="nav-language">EN</span>{% endif %}</a></li>
       {% endif %}
     {% endfor %}
     </ul>
