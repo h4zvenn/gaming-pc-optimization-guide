@@ -45,7 +45,7 @@ All notable changes to this project are documented in this file.
 - Clarified that the methodology specifies an evidence standard rather than certifying every recommendation as benchmarked.
 - Renamed long English and Russian guide source files while keeping published URLs and translation keys stable.
 - Moved diagnostic scripts into `downloads/tools/` and updated download links, repository guidance, and release packaging.
-- Updated GitHub issue and Copilot guidance to match the current content structure.
+- Updated GitHub issue and repository guidance to match the current content structure.
 - Consolidated and clarified project structure and safety guidance.
 
 ### Removed
@@ -148,7 +148,7 @@ All notable changes to this project are documented in this file.
 - Updated Common Builds navigation to point to Optimization Tools Evidence.
 - Updated Optimization Tools navigation to point to Disk Cleanup.
 - Made Disk Cleanup safer by removing automatic process termination and bulk folder deletion.
-- Changed AI-tool removal guidance to use official uninstallers and explicit manual cleanup.
+- Changed application removal guidance to use official uninstallers and explicit manual cleanup.
 - Separated cache-cleaning commands into safer, clearly scoped examples.
 - Improved CONTRIBUTING.md with safer contribution rules and repository checks.
 

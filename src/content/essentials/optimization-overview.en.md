@@ -41,7 +41,7 @@ Keep BIOS settings at known stable values. If memory is running at its default s
 | Page file | System managed |
 | Security and updates | Keep enabled |
 
-Before playing, close unused downloads, browser tabs, local AI workloads and development servers after saving work. Do not end unknown processes, audio drivers, anti-cheat or system services. A process using memory is not necessarily slowing down the game; investigate sustained CPU, GPU or disk activity.
+Before playing, close unused downloads, browser tabs, resource-intensive background applications and development servers after saving work. Do not end unknown processes, audio drivers, anti-cheat or system services. A process using memory is not necessarily slowing down the game; investigate sustained CPU, GPU or disk activity.
 
 ## 4. Set graphics and frame pacing
 

@@ -22,7 +22,7 @@ Save work and close unnecessary apps through their own menus. Use End task only 
 | Launcher | Pause updates; keep the launcher if the game requires it |
 | Cloud synchronization | Pause large transfers temporarily |
 | Recording / overlays | Disable unused features one at a time |
-| Local AI, builds and development servers | Save work and stop the specific workload |
+| Heavy background tasks, builds and development servers | Save work and stop the specific workload |
 | Voice chat and peripheral software | Keep required voice, sound and device-profile functions |
 
 Do not terminate processes by a generic name such as python.exe or node.exe without identifying the owning application. The runtime may be running a remote-control tool or server you still need.

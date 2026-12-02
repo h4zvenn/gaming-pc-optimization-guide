@@ -34,7 +34,7 @@ Get-Process |
         @{Name='RAM_MB';Expression={[math]::Round($_.WorkingSet64 / 1MB)}}
 ```
 
-Check live CPU, GPU and disk usage in Task Manager. Save your work and close unnecessary apps from their own menus. A browser, local AI model, download or build may cause real background load; a large RAM number alone does not demonstrate a performance problem.
+Check live CPU, GPU and disk usage in Task Manager. Save your work and close unnecessary apps from their own menus. A browser, resource-intensive application, download or build may cause real background load; a large RAM number alone does not demonstrate a performance problem.
 
 ## Close a specific application only when necessary
 
