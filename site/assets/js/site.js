@@ -1,4 +1,10 @@
 (() => {
+  document.querySelectorAll('.game-art img').forEach((img) => {
+    const hideBroken = () => { img.hidden = true; };
+    img.addEventListener('error', hideBroken, { once: true });
+    if (img.complete && img.naturalWidth === 0) hideBroken();
+  });
+
   const labels = {
     copy: document.currentScript.dataset.copy,
     copied: document.currentScript.dataset.copied,

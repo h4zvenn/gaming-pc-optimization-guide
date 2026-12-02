@@ -36,4 +36,4 @@ For a GPU limit, start with resolution or expensive graphics effects. For a CPU 
 
 Repeat the baseline test and retain a change only if performance or stability improves. [Benchmark method]({{ '/docs/benchmarks/methodology/' | relative_url }}).
 
-Source: [PresentMon metric definitions](https://github.com/GameTechDev/PresentMon/blob/main/README-ConsoleApplication.md).
+Source: [PresentMon metric definitions](https://raw.githubusercontent.com/GameTechDev/PresentMon/main/README-ConsoleApplication.md).

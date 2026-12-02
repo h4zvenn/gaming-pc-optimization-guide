@@ -35,9 +35,9 @@ Use the motherboard manual and exact CPU and GPU specifications when changing AM
 3. **Enable FSR in the game** when available. Compare Quality, Balanced, and Performance modes for image quality and frame-time consistency. Generated frames do not replace stable base performance.
 4. **Configure FreeSync for a compatible monitor.** Enable it in the monitor's on-screen menu and in Adrenalin, then verify the game runs within the monitor's variable-refresh range.
 5. **Check Smart Access Memory/Resizable BAR** only when the CPU, motherboard, GPU, and firmware support it. Follow the motherboard manual; do not change boot mode, CSM, TPM, or Secure Boot without understanding the consequences.
-6. **Use [AMD Cleanup Utility](https://www.amd.com/en/support/kb/faq/gpu-601) only when driver troubleshooting requires a clean removal.** Prefer a normal installer or rollback first. Avoid third-party removal utilities unless AMD's official process cannot resolve the issue.
+6. **Use [AMD Cleanup Utility](https://www.amd.com/en/resources/support-articles/faqs/GPU-601.html) only when driver troubleshooting requires a clean removal.** Prefer a normal installer or rollback first. Avoid third-party removal utilities unless AMD's official process cannot resolve the issue.
 
-Download drivers and Adrenalin only from [AMD Support](https://www.amd.com/en/support) or the [official Adrenalin page](https://www.amd.com/en/products/software/adrenalin.html).
+Download drivers and Adrenalin only from [AMD Support](https://www.amd.com/en/support/download/drivers.html) or the [official Adrenalin page](https://www.amd.com/en/products/software/adrenalin.html).
 
 ## Verify the result
 
@@ -67,11 +67,11 @@ Download drivers and Adrenalin only from [AMD Support](https://www.amd.com/en/su
 - [AMD EXPO](https://www.amd.com/en/products/processors/technologies/expo.html)
 - [AMD processor specifications](https://www.amd.com/en/products/processors/desktops/ryzen.html)
 - [AMD Software: Adrenalin Edition](https://www.amd.com/en/products/software/adrenalin.html)
-- [AMD Cleanup Utility](https://www.amd.com/en/support/kb/faq/gpu-601)
-- [AMD FSR](https://www.amd.com/en/technologies/fidelityfx-super-resolution)
+- [AMD Cleanup Utility](https://www.amd.com/en/resources/support-articles/faqs/GPU-601.html)
+- [AMD FSR](https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html)
 - [AMD FreeSync setup](https://www.amd.com/en/resources/support-articles/faqs/DH3-013.html)
-- [AMD Smart Access Memory](https://www.amd.com/en/support/kb/faq/pa-120)
-- [AMD driver installation](https://www.amd.com/driverinstall)
+- [AMD Smart Access Memory](https://www.amd.com/en/gaming/technologies/smart-technologies.html)
+- [AMD driver installation](https://www.amd.com/en/resources/support-articles/faqs/RSX2-Install.html)
 
 Check limits and feature support for your exact processor, graphics card, motherboard, and monitor.
 

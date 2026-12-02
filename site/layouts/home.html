@@ -27,7 +27,7 @@ layout: default
         {% unless target %}{% assign target = site.en | where: 'translation_key', key | first %}{% endunless %}
         {% if target and game %}
           <a class="game-row" href="{{ target.url | relative_url }}">
-            <span class="game-art {{ key }}"><span>{{ game[page.lang] | escape }}</span></span>
+            {% include game-cover.html key=key %}
             <span class="game-copy"><strong>{{ target.title | escape }}</strong><span>{{ target.description | escape }}</span></span>
             <span class="game-arrow" aria-hidden="true">→</span>
           </a>

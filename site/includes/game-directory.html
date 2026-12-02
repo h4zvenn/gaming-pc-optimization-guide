@@ -1,0 +1,20 @@
+{% assign games = site.data.guide_nav | where: 'id', 'games' | first %}
+<div class="game-directory">
+  {% for game in games.items %}
+    {% assign artwork = site.data.game_art[game.key] %}
+    {% unless artwork %}{% continue %}{% endunless %}
+    {% assign target = site[page.lang] | where: 'translation_key', game.key | first %}
+    {% assign fallback = false %}
+    {% unless target %}{% assign target = site.en | where: 'translation_key', game.key | first %}{% assign fallback = true %}{% endunless %}
+    {% if target %}
+    <div class="game-directory-item">
+      <a href="{{ target.url | relative_url }}"{% if fallback %} hreflang="en"{% endif %}>
+        {% include game-cover.html key=game.key %}
+        <strong>{{ artwork.name | escape }}{% if fallback %} · EN{% endif %}</strong>
+        <p>{{ target.description | escape }}</p>
+      </a>
+      <small><a href="{{ artwork.source | escape }}">{{ artwork.owner | escape }}</a></small>
+    </div>
+    {% endif %}
+  {% endfor %}
+</div>

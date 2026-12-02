@@ -162,6 +162,12 @@
         <a href="{{ site.data.links.license | escape }}">MIT</a>
       </nav>
     </div>
+    {% if page.layout == 'home' or page.url contains '/docs/games/' %}
+    <div class="container game-legal">
+      <p>Trionix Gaming is an independent fan project, not affiliated with the game publishers. Game artwork and trademarks belong to their respective owners; the repository MIT license does not apply to third-party artwork.</p>
+      <p>Trionix Gaming was created under Riot Games' “Legal Jibber Jabber” policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. NOT AN OFFICIAL MINECRAFT WEBSITE. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+    </div>
+    {% endif %}
   </footer>
   <script src="{{ '/assets/js/site.js' | relative_url }}" defer
     data-copy="{{ copy_label | escape }}"

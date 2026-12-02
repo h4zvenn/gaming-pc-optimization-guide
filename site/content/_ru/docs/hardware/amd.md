@@ -36,7 +36,7 @@ redirect_from:
 5. **Проверяй Smart Access Memory/Resizable BAR** только при поддержке со стороны CPU, материнской платы, GPU и прошивки. Следуй руководству платы; не меняй режим загрузки, CSM, TPM или Secure Boot, не понимая последствий.
 6. **Используй AMD Cleanup Utility только при необходимости чисто удалить драйвер для диагностики.** Сначала попробуй обычный установщик или откат. Не применяй сторонние утилиты удаления, если официальный способ AMD может решить проблему.
 
-Загружай драйверы и Adrenalin только с [сайта поддержки AMD](https://www.amd.com/en/support) или [официальной страницы Adrenalin](https://www.amd.com/en/products/software/adrenalin.html).
+Загружай драйверы и Adrenalin только с [сайта поддержки AMD](https://www.amd.com/en/support/download/drivers.html) или [официальной страницы Adrenalin](https://www.amd.com/en/products/software/adrenalin.html).
 
 ## Проверка результата
 
@@ -66,11 +66,11 @@ redirect_from:
 - [AMD EXPO](https://www.amd.com/en/products/processors/technologies/expo.html)
 - [Характеристики процессоров AMD](https://www.amd.com/en/products/processors/desktops/ryzen.html)
 - [AMD Software: Adrenalin Edition](https://www.amd.com/en/products/software/adrenalin.html)
-- [AMD Cleanup Utility](https://www.amd.com/en/support/kb/faq/gpu-601)
-- [AMD FSR](https://www.amd.com/en/technologies/fidelityfx-super-resolution)
+- [AMD Cleanup Utility](https://www.amd.com/en/resources/support-articles/faqs/GPU-601.html)
+- [AMD FSR](https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html)
 - [Настройка AMD FreeSync](https://www.amd.com/en/resources/support-articles/faqs/DH3-013.html)
-- [AMD Smart Access Memory](https://www.amd.com/en/support/kb/faq/pa-120)
-- [Установка драйверов AMD](https://www.amd.com/driverinstall)
+- [AMD Smart Access Memory](https://www.amd.com/en/gaming/technologies/smart-technologies.html)
+- [Установка драйверов AMD](https://www.amd.com/en/resources/support-articles/faqs/RSX2-Install.html)
 
 Проверяй лимиты и поддержку функций для конкретных CPU, видеокарты, материнской платы и монитора.
 
