@@ -98,9 +98,37 @@ aliases.each do |old, canonical|
   end
 end
 if ARGV.include?('--built')
+  css_path = '_site/assets/css/style.css'
+  if File.file?(css_path)
+    css = File.read(css_path, encoding: 'utf-8')
+    %w[.site-header .doc-content .guide-library .library-category .game-directory].each do |selector|
+      errors << "compiled CSS missing #{selector}" unless css.include?(selector)
+    end
+  else
+    errors << "missing compiled stylesheet #{css_path}"
+  end
+  %w[en ru].each do |lang|
+    prefix = lang == 'ru' ? '/ru' : ''
+    root = "_site#{prefix}/docs/index.html"
+    if File.file?(root)
+      html = File.read(root, encoding: 'utf-8')
+      links = html.scan(/<a class="library-category" href="([^"]+)"/).flatten
+      expected = nav.map { |group| "/trionix-gaming#{prefix}#{group.fetch('path')}" }
+      errors << "#{root}: category links missing or duplicated" unless links.sort == expected.sort
+    end
+    nav.each do |group|
+      category = "_site#{prefix}#{group.fetch('path')}index.html"
+      next unless File.file?(category)
+      html = File.read(category, encoding: 'utf-8')
+      marker = group.fetch('id') == 'games' ? 'class="game-directory"' : 'class="guide-list"'
+      errors << "#{category}: missing rendered category content" unless html.include?(marker)
+      errors << "#{category}: rendered HTML was escaped" if html.include?('&lt;section class="guide-catalog-group"')
+    end
+  end
   routes.each do |output, path|
     next unless File.file?("_site#{output}")
     html = File.read("_site#{output}", encoding: 'utf-8')
+    errors << "#{path}: missing stylesheet reference" unless html.include?('href="/trionix-gaming/assets/css/style.css"')
     errors << "#{path}: removed sidebar or search is present" if html.match?(/class="[^"]*\b(?:doc-nav|guide-menu|guide-search)\b/) || html.include?('id="guide-filter"')
     errors << "#{path}: removed article outline is present" if html.match?(/class="[^"]*\b(?:article-toc|on-this-page)\b/)
     related = html[/<nav class="related-guides"[^>]*>(.*?)<\/nav>/m, 1]

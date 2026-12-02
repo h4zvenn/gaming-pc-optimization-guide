@@ -51,13 +51,9 @@ layout: default
 {% endif %}
     </div>
     {% if section and is_directory == false %}
-      {% assign category = prefix | append: section.path %}
-      {% if page.url != category %}
-      <nav class="related-guides" aria-label="{% if ru %}По этой теме{% else %}In this section{% endif %}">
-        <h2>{% if ru %}По этой теме{% else %}In this section{% endif %}</h2>
-        {% include guide-nav.html catalog=true group_id=section.id exclude_current=true %}
+      <nav class="related-guides" aria-label="{% if ru %}Другие руководства{% else %}More guides{% endif %}">
+        <a href="{{ prefix | append: section.path | relative_url }}">← {{ section[page.lang] | escape }}</a>
       </nav>
-      {% endif %}
     {% endif %}
   </article>
 </div>
