@@ -15,7 +15,7 @@ permalink: /docs/games/valorant.html
 | --- | --- |
 | Game | VALORANT |
 | Platform | Riot Client |
-| Engine | Unreal Engine 4 |
+| Engine | Unreal Engine 5 (migration in patch 11.02) |
 | Anti-cheat | Riot Vanguard |
 | Status | Needs verification per game patch |
 
@@ -56,7 +56,6 @@ Start with these values, then change one setting at a time.
 | Setting | Recommended start | Why |
 | --- | --- | --- |
 | Resolution | Native | Best clarity and predictable scaling |
-| Render Scale | 100% | Avoids blur from internal upscaling |
 | Limit FPS | Test a stable cap | Improves frame-time consistency |
 | V-Sync | Off | Avoids added latency; use VRR separately if supported |
 | Multithreaded Rendering | On | Can improve CPU utilization |
@@ -102,7 +101,7 @@ For VRR monitors:
 - Keep in-game V-Sync disabled unless you need to tune VRR behavior.
 - Set an FPS cap within the VRR range if frame pacing is inconsistent.
 
-Test Raw Input Buffer separately. Keep it only if mouse behavior and frame times remain stable.
+Raw Input Buffer is no longer a configurable setting: Riot removed the toggle in patch 11.06 and made it always enabled. Do not look for a legacy toggle.
 
 ---
 
@@ -158,6 +157,13 @@ Confirm current Riot guidance for Vanguard, Secure Boot, TPM, and any patch-sens
 5. Reboot and repeat the benchmark scenario.
 
 ---
+
+## Patch references
+
+- [Riot: patch 11.02, engine migration](https://playvalorant.com/en-gb/news/game-updates/valorant-patch-notes-11-02/)
+- [Riot: patch 11.06, Raw Input Buffer](https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-11-06/)
+
+These two facts were checked on 2026-12-01; other patch-sensitive recommendations still require review.
 
 ## Related guides
 

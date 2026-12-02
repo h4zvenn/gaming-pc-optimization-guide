@@ -18,7 +18,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Expand shared external link registry
+      - name: Validate repository file links and expand external link registry
         run: |
           python3 - <<'PY'
           import json
@@ -29,6 +29,12 @@ jobs:
           required = {"repository", "issues", "new_issue", "contributing", "license"}
           if not required <= links.keys():
               raise SystemExit("Missing shared external link keys")
+          # Repository-owned file links are verified against the checked-out tree.
+          # Keep external HTTP checks strict; do not accept 503 or other errors.
+          local_files = {
+              "contributing": ("https://github.com/h4zvenn/trionix-gaming/blob/main/CONTRIBUTING.md", "CONTRIBUTING.md"),
+              "license": ("https://raw.githubusercontent.com/h4zvenn/trionix-gaming/main/LICENSE", "LICENSE"),
+          }
           rows = []
           for key, url in sorted(links.items()):
               if not isinstance(url, str) or any(c.isspace() for c in url):
@@ -36,6 +42,12 @@ jobs:
               parsed = urlsplit(url)
               if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
                   raise SystemExit(f"Invalid external URL: {key}")
+              if key in local_files:
+                  expected_url, local_path = local_files[key]
+                  if url != expected_url or not Path(local_path).is_file():
+                      raise SystemExit(f"Invalid repository file link: {key}")
+                  print(f"Verified repository file: {local_path}")
+                  continue
               rows.append(f"- [{key}]({url})")
           Path("ci-generated-links.md").write_text("# Shared external links\n\n" + "\n".join(rows) + "\n", encoding="utf-8")
           PY

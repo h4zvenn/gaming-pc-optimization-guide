@@ -3,6 +3,8 @@ nav_order: 30
 translation_key: system-tools
 title: System Utilities
 layout: doc
+lang: en
+description: "Diagnostic utilities for memory, processes, temperatures, frame times and driver latency."
 permalink: /docs/tools.html
 ---
 

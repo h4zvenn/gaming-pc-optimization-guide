@@ -1,6 +1,7 @@
 ---
 layout: doc
 lang: en
+description: "A disabled-by-default CS2 configuration example with manual testing and rollback."
 title: "CS2: configuration example"
 translation_key: cs2-verified-configurations
 parent_guide: game-cs2

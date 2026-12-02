@@ -141,11 +141,14 @@ bundle install
 npm install
 ```
 
-Build the site:
+Build and preview the site:
 
 ```bash
 bundle exec jekyll build
+bundle exec jekyll serve --host 127.0.0.1
 ```
+
+Open `http://127.0.0.1:4000/trionix-gaming/`. The same commands are available as VS Code tasks. Keep existing published permalinks until redirects are explicitly tested.
 
 Run Markdown lint:
 
@@ -170,15 +173,11 @@ Releases are published automatically when a valid version tag is pushed. This im
 
 The release workflow validates the version-tag format, requires one matching changelog heading, and uses only that section as the GitHub Release notes. It attaches only the contents of `site/downloads/tools/` as `GamingPCGuide-Diagnostics-<tag>.zip` with a `.sha256` checksum. The release job uses the `release` GitHub Environment. To require human approval, add required reviewers to that environment in repository Settings before pushing version tags.
 
-Before committing, remove generated output:
-
-```bash
-Remove-Item -Recurse -Force .jekyll-cache, _site -ErrorAction SilentlyContinue
-```
+Generated output (`_site/`, `.jekyll-cache/`) and local dependencies are ignored by Git. Do not commit them.
 
 ## Reporting issues
 
-- Use the unified issue template: `.github/ISSUE_TEMPLATE/general_issue.md`.
+- Choose the relevant [issue template](https://github.com/h4zvenn/trionix-gaming/issues/new/choose): correction, improvement, game guide, benchmark, or diagnostic tool.
 - Include Windows version, hardware, driver version, game, and exact steps to reproduce.
 - Include benchmark results when reporting a performance issue.
 - Never post passwords, tokens, API keys, serial numbers, or personal data.

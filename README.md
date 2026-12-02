@@ -38,6 +38,52 @@ The process is simple: **Measure → Diagnose → Change → Compare → Keep or
 > [!NOTE]
 > There is no universal best configuration. Hardware, drivers, games, and personal priorities all affect the outcome.
 
+## Repository structure
+
+```text
+trionix-gaming/
+├── .github/           # CI, releases and issue templates
+├── .vscode/           # Editor tasks and settings
+├── scripts/           # Content structure checks
+├── site/
+│   ├── content/
+│   │   ├── _en/       # English home, docs, games and hardware
+│   │   └── _ru/       # Russian home, docs, games and hardware
+│   ├── assets/       # CSS entry point, JavaScript and images
+│   ├── data/         # Navigation, home copy and external links
+│   ├── downloads/    # Checklists, configs and diagnostic tools
+│   ├── includes/     # Shared page components
+│   ├── layouts/      # Jekyll page templates
+│   └── styles/       # SCSS modules
+├── _config.yml       # Jekyll configuration
+├── Gemfile           # Site dependencies
+├── Gemfile.lock      # Locked Ruby dependencies
+└── package.json      # Markdown validation
+```
+
+Edit Markdown, JSON, Liquid and SCSS directly in VS Code. No separate CMS is required. Keep existing front matter permalinks and translation keys until a tested redirect migration is ready.
+
+## Local development
+
+Install Ruby 3.3, Bundler, Node.js and npm. From the repository root:
+
+```powershell
+bundle install
+npm install
+npm run lint
+bundle exec jekyll build
+bundle exec ruby scripts/check-content.rb --built
+bundle exec jekyll serve --host 127.0.0.1
+```
+
+Open the local preview at `http://127.0.0.1:4000/trionix-gaming/`. VS Code tasks are available for lint, build and preview. Local preview does not publish changes.
+
+## Related links
+
+- [GitHub profile](https://github.com/h4zvenn)
+- [Web development and computer support](https://kuzmenko.vip)
+- [English resume](https://github.com/h4zvenn/cv)
+
 ## Help improve the guide
 
 Found an outdated recommendation, a broken link, or a result worth sharing? [Open an issue](https://github.com/h4zvenn/trionix-gaming/issues).
