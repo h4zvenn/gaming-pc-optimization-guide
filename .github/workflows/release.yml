@@ -64,7 +64,10 @@ jobs:
         run: |
           set -euo pipefail
           zip_name="GamingPCGuide-Diagnostics-${GITHUB_REF_NAME}.zip"
-          (cd site/downloads/tools && zip -r "../../../${zip_name}" . -x '*.log' '*.txt')
+          mkdir -p release-tools
+          cp public/downloads/tools/GamingPCGuide-Diagnostics.* release-tools/
+          cp src/content/tools/diagnostic-downloads.en.md release-tools/usage.md
+          (cd release-tools && zip -r "../${zip_name}" .)
           sha256sum "${zip_name}" > "${zip_name}.sha256"
 
       - name: Publish GitHub Release

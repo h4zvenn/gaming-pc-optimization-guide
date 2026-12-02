@@ -1,0 +1,11 @@
+---
+import { pages, buildRoute } from '../lib/content.js';
+import Base from '../layouts/Base.astro';
+import Doc from '../components/Doc.astro';
+import Home from '../components/Home.astro';
+export function getStaticPaths() {
+  return pages.map(page=>({params:{slug:buildRoute(page)||undefined},props:{page}}));
+}
+const {page}=Astro.props;
+---
+<Base page={page}>{page.layout==='home'?<Home page={page}/>:<Doc page={page}/>}</Base>

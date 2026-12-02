@@ -25,7 +25,7 @@ jobs:
           from pathlib import Path
           from urllib.parse import urlsplit
 
-          links = json.loads(Path("site/data/links.json").read_text(encoding="utf-8"))
+          links = json.loads(Path("src/data/links.json").read_text(encoding="utf-8"))
           required = {"repository", "issues", "new_issue", "contributing", "license"}
           if not required <= links.keys():
               raise SystemExit("Missing shared external link keys")
@@ -52,6 +52,18 @@ jobs:
           Path("ci-generated-links.md").write_text("# Shared external links\n\n" + "\n".join(rows) + "\n", encoding="utf-8")
           PY
 
+      - name: Set up Node
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: "26.13.1"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Collect external URLs
+        run: node scripts/collect-external-links.mjs
+
       - name: Check links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
@@ -69,7 +81,7 @@ jobs:
             --exclude '^/'
             --exclude '^https://h4zvenn\.github\.io/trionix-gaming(/|$)'
             --exclude '^https://www\.msi\.com/Landing/Afterburner$'
-            './**/*.md'
+            './ci-external-urls.txt'
 
       - name: Check vendor URL with restricted automated access
         if: always()

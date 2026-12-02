@@ -1,0 +1,9 @@
+---
+import { gameArt } from '../lib/content.js';
+const { gameKey } = Astro.props;
+const artwork = gameArt[gameKey];
+---
+{artwork && <span class={`game-art ${gameKey}`} aria-hidden="true">
+  <span>{artwork.name}</span>
+  <img src={artwork.image} alt="" width="460" height="215" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</span>}
