@@ -1,7 +1,7 @@
 ---
 layout: home
-title: "Gaming PC setup"
-description: "Low FPS, stutters or input lag? Find the cause, change the right setting, and check whether it helped."
+title: "Trionix Gaming — PC optimization"
+description: "Practical Windows, hardware and game settings. Diagnose low FPS, stutter and input lag."
 lang: en
 translation_key: home
 permalink: /

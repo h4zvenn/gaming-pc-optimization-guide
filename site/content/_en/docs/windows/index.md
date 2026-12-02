@@ -1,10 +1,9 @@
 ---
 layout: doc
 title: "Windows"
-description: "Browse guides in Windows."
+description: "Configure Windows, drivers, startup and storage without unnecessary tweaks."
 lang: en
 translation_key: category-windows
 permalink: /docs/windows/
+directory_group: windows
 ---
-
-{% include guide-nav.html catalog=true group_id="windows" %}

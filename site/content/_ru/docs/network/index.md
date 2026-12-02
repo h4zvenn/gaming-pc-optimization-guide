@@ -1,10 +1,9 @@
 ---
 layout: doc
 title: "Сеть"
-description: "Руководства раздела «Сеть»."
+description: "Найди причину высокого пинга, джиттера, потерь пакетов и проблем Wi-Fi."
 lang: ru
 translation_key: category-network
 permalink: /ru/docs/network/
+directory_group: network
 ---
-
-{% include guide-nav.html catalog=true group_id="network" %}

@@ -1,7 +1,7 @@
 ---
 nav_order: 28
 layout: doc
-title: "Testing Methodology"
+title: "How to test performance"
 description: "How recommendations are tested, what to measure, and how to compare before and after."
 lang: en
 translation_key: methodology
@@ -10,60 +10,22 @@ redirect_from:
   - /docs/methodology.html
 ---
 
-## Testing Conditions
+## A/B testing
 
-This page defines the protocol for evaluating recommendations. It does not certify that every recommendation in the guide has a published benchmark. A measured claim needs the test conditions and results below.
+1. Record the game build, Windows and driver versions, hardware, resolution, settings, cap, sync and capture tool.
+2. Warm up the same scene. Run at least three captures for configuration A.
+3. Change only one setting. Repeat the same route and duration for B.
+4. Save the raw frame-time captures, median and range for each configuration.
+5. Check temperatures, artifacts, crashes and WHEA events during a longer gaming session.
 
-### System Configuration
+| Metric | What it tells you |
+| --- | --- |
+| Average FPS | Overall throughput |
+| 1% low / 0.1% low | Slow-frame performance; use the same tool and definition |
+| P99 frame time | Near-worst frame duration, in ms |
+| GPU Busy | GPU work duration, in ms |
+| Input latency | Use suitable measurement hardware or software; subjective feel is not a millisecond measurement |
 
-- Consistent hardware configuration (CPU, GPU, RAM, storage)
-- Same Windows version and driver versions
-- Identical BIOS settings across tests
-- Controlled background processes and applications
-- Standardized environmental conditions (temperature, ventilation)
+If the difference is within normal variation, report it as inconclusive. A repeatable gain with instability is not a successful result.
 
-### Test Scenarios
-
-- Use benchmark templates for consistent testing
-- Run at least 3 repetitions for each test condition
-- Document baseline performance before making changes
-- Apply only one variable change at a time
-- Record all relevant system metrics during tests
-
-## What to Measure
-
-### Performance Metrics
-
-- **Average FPS**: Overall game performance
-- **1% low FPS**: A low-end frame-rate statistic; record the tool and calculation method
-- **0.1% low FPS**: A statistic for rarer slow frames, sensitive to capture duration
-- **P99 frame time**: Near-worst case performance
-- **GPU busy time**: How much time GPU spends processing frames
-- **CPU core saturation**: Which CPU cores are most active
-
-### Stability Indicators
-
-- System temperatures and power consumption
-- WHEA errors or system crashes
-- Application stability during extended play sessions
-- Driver resets or graphical glitches
-
-## Before and After Comparison
-
-A documented comparison should include:
-
-1. Baseline performance measurement
-2. Change implementation with clear steps
-3. Post-change performance verification
-4. Statistical analysis of improvements or regressions
-5. Notes about limitations or caveats
-
-## Validation Requirements
-
-Each recommendation must be:
-
-- Reproducible by other users with similar systems
-- Based on measurable data rather than assumptions
-- Documented with clear instructions for implementation
-- Tested under conditions that match the user's system
-- Updated when new information becomes available
+[Benchmark worksheet]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})

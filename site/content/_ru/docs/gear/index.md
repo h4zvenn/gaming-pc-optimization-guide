@@ -1,10 +1,9 @@
 ---
 layout: doc
-title: "Игровые устройства"
-description: "Руководства раздела «Игровые устройства»."
+title: "Периферия"
+description: "Настрой мышь, клавиатуру, наушники и микрофон."
 lang: ru
 translation_key: category-gaming-gear
 permalink: /ru/docs/gear/
+directory_group: gaming-gear
 ---
-
-{% include guide-nav.html catalog=true group_id="gaming-gear" %}
