@@ -1,30 +1,11 @@
 {
   "en": {
-    "eyebrow": "TRIONIX GAMING / KNOWLEDGE BASE",
-    "title": "Understand your PC.",
-    "accent": "Tune what matters.",
-    "intro": "Low FPS, stutters or input lag? Find the cause, change the right setting, and check whether it helped.",
-    "cta": "Find my starting point",
-    "secondary": "Browse all guides",
-    "panel": "Your first session",
-    "panelNote": "One problem. One change. One comparison.",
-    "steps": [
-      [
-        "Prepare",
-        "Save your settings and record how the game runs.",
-        "/docs/start/prepare/"
-      ],
-      [
-        "Diagnose",
-        "Find what is limiting performance.",
-        "/docs/start/bottleneck/"
-      ],
-      [
-        "Compare",
-        "Repeat the same scene before and after a change.",
-        "/docs/benchmarks/benchmark-templates/"
-      ]
-    ],
+    "eyebrow": "PC OPTIMIZATION / PERFORMANCE / STABILITY",
+    "title": "Get more from",
+    "accent": "your gaming PC.",
+    "intro": "Practical guides to Windows, hardware, drivers and games. Diagnose performance issues, reduce avoidable latency and test every change.",
+    "cta": "Start with the basics",
+    "secondary": "All guides",
     "problemsTitle": "What gets in the way?",
     "problemsIntro": "Choose the symptom you actually see. Start with a check, then decide what to change.",
     "problems": [
@@ -65,9 +46,8 @@
         "/docs/hardware/laptops/"
       ]
     ],
-    "gamesTitle": "Go straight to your game.",
-    "gamesIntro": "Game-specific settings, checks and trade-offs.",
-    "gamesLink": "All game guides",
+    "gamesTitle": "Game optimization",
+    "gamesLink": "All games",
     "toolTitle": "Keep the useful tools close.",
     "tools": [
       [
@@ -104,34 +84,25 @@
     "noteTitle": "Measure first. Keep what helps.",
     "note": "You do not need to apply every tweak. Change one thing, repeat the test, and undo it if the result gets worse. This guide focuses on Windows 11; Windows 10 has a separate reference.",
     "legacy": "Windows 10 notes",
-    "downloadNote": ""
+    "downloadNote": "",
+    "fullLabel": "STEP-BY-STEP",
+    "fullTitle": "PC optimization",
+    "fullAccent": "from A to Z",
+    "fullDescription": "A practical workflow for preparing, tuning and testing your system safely.",
+    "fullCta": "Open the guide",
+    "featuredGames": [
+      "game-valorant",
+      "game-cs2",
+      "game-minecraft-java"
+    ]
   },
   "ru": {
-    "eyebrow": "TRIONIX GAMING / БАЗА ЗНАНИЙ",
-    "title": "Разберись в своём ПК.",
-    "accent": "Настрой главное.",
-    "intro": "Низкий FPS, рывки или задержка управления? Найди причину, измени нужную настройку и проверь результат.",
-    "cta": "Найти, с чего начать",
+    "eyebrow": "ОПТИМИЗАЦИЯ ПК / НАСТРОЙКИ / СТАБИЛЬНАЯ ИГРА",
+    "title": "Производительность",
+    "accent": "твоего игрового ПК.",
+    "intro": "Практические руководства по настройке Windows, оборудования, драйверов и игр. Найди причину проблем, настрой систему и проверь результат.",
+    "cta": "Начать с основ",
     "secondary": "Все руководства",
-    "panel": "Твой первый шаг",
-    "panelNote": "Одна проблема. Одно изменение. Сравнение.",
-    "steps": [
-      [
-        "Подготовься",
-        "Сохрани настройки и запиши, как работает игра.",
-        "/docs/start/prepare/"
-      ],
-      [
-        "Найди причину",
-        "Определи, что ограничивает производительность.",
-        "/docs/start/bottleneck/"
-      ],
-      [
-        "Сравни результат",
-        "Повтори одну и ту же сцену до и после изменения.",
-        "/docs/benchmarks/benchmark-templates/"
-      ]
-    ],
     "problemsTitle": "Что мешает играть?",
     "problemsIntro": "Выбери свой симптом. Сначала проверка, затем решение, что менять.",
     "problems": [
@@ -172,8 +143,7 @@
         "/docs/hardware/laptops/"
       ]
     ],
-    "gamesTitle": "Сразу к твоей игре.",
-    "gamesIntro": "Настройки и проверки с учётом конкретной игры.",
+    "gamesTitle": "Оптимизация по играм",
     "gamesLink": "Все игры",
     "toolTitle": "Всё нужное под рукой.",
     "tools": [
@@ -211,6 +181,16 @@
     "noteTitle": "Проверяй. Оставляй то, что помогает.",
     "note": "Не нужно применять все советы подряд. Измени одно, повтори тест и верни настройку назад, если стало хуже. Основная система в гайде — Windows 11; для Windows 10 есть отдельная справка.",
     "legacy": "Справка по Windows 10",
-    "downloadNote": "Материалы в загрузках — на английском. Непереведённые руководства отмечены EN."
+    "downloadNote": "Материалы в загрузках — на английском. Непереведённые руководства отмечены EN.",
+    "fullLabel": "ПОШАГОВОЕ РУКОВОДСТВО",
+    "fullTitle": "Оптимизация ПК",
+    "fullAccent": "от А до Я",
+    "fullDescription": "Практический порядок подготовки, настройки и проверки системы без необоснованных обещаний FPS.",
+    "fullCta": "Открыть руководство",
+    "featuredGames": [
+      "game-valorant",
+      "game-cs2",
+      "game-minecraft-java"
+    ]
   }
 }

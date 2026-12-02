@@ -4,50 +4,60 @@ layout: default
 {% assign t = site.data.home[page.lang] %}
 {% assign prefix = '' %}{% if page.lang == 'ru' %}{% assign prefix = '/ru' %}{% endif %}
 <section class="home-hero">
+  <div class="hero-visual" aria-hidden="true"><img src="https://images.pexels.com/photos/27559560/pexels-photo-27559560/free-photo-of-a-computer-desk-with-a-monitor-and-speakers.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="" width="1260" height="750" fetchpriority="high" referrerpolicy="no-referrer"></div>
   <div class="home-hero-text">
     <p class="hero-eyebrow">{{ t.eyebrow | escape }}</p>
     <h1>{{ t.title | escape }} <span>{{ t.accent | escape }}</span></h1>
     <p class="hero-subtitle">{{ t.intro | escape }}</p>
     <div class="hero-actions">
-      <a class="button button-primary" href="{{ prefix | append: '/docs/start/start-here/' | relative_url }}">{{ t.cta | escape }} <span aria-hidden="true">→</span></a>
-      <a class="button button-secondary" href="{{ prefix | append: '/docs/' | relative_url }}">{{ t.secondary | escape }}</a>
+      <a class="button button-primary" href="{{ prefix | append: '/docs/start/start-here/' | relative_url }}"><span>{{ t.cta | escape }} &nbsp;→</span></a>
+      <a class="button button-secondary" href="{{ prefix | append: '/docs/' | relative_url }}"><span>{{ t.secondary | escape }}</span></a>
     </div>
   </div>
-  <div class="session-panel">
-    <div class="session-heading"><span class="terminal-mark" aria-hidden="true">&gt;_</span><h2>{{ t.panel | escape }}</h2></div>
-    <ol class="home-method">
-      {% for step in t.steps %}<li><a href="{{ prefix | append: step[2] | relative_url }}"><strong>{{ step[0] | escape }} <span aria-hidden="true">↗</span></strong><span>{{ step[1] | escape }}</span></a></li>{% endfor %}
-    </ol>
-    <p class="session-note">{{ t.panelNote | escape }}</p>
-  </div>
+  <a class="photo-credit" href="https://www.pexels.com/photo/a-computer-desk-with-a-monitor-and-speakers-27559560/">Photo: minhphuc .workspace / Pexels</a>
 </section>
-<section class="home-section" aria-labelledby="problems-heading">
-  <div class="section-heading"><div><h2 id="problems-heading">{{ t.problemsTitle | escape }}</h2><p>{{ t.problemsIntro | escape }}</p></div></div>
-  <div class="tile-grid">
-    {% for problem in t.problems %}<a class="tile" href="{{ prefix | append: problem[3] | relative_url }}"><strong>{{ problem[1] | escape }}</strong><span>{{ problem[2] | escape }}</span></a>{% endfor %}
-  </div>
-</section>
+<div class="home-feature-grid">
+  <section class="games-section" aria-labelledby="games-heading">
+    <div class="section-heading section-heading-inline"><div><p class="section-kicker">{% if page.lang == 'ru' %}Руководства{% else %}Guides{% endif %}</p><h2 id="games-heading">{{ t.gamesTitle | escape }}</h2></div><a class="section-link" href="{{ prefix | append: '/docs/games/' | relative_url }}">{{ t.gamesLink | escape }} →</a></div>
+    <div class="game-list">
+      {% for key in t.featuredGames %}
+        {% assign games = site.data.guide_nav | where: 'id', 'games' | first %}
+        {% assign game = games.items | where: 'key', key | first %}
+        {% assign target = site[page.lang] | where: 'translation_key', key | first %}
+        {% unless target %}{% assign target = site.en | where: 'translation_key', key | first %}{% endunless %}
+        {% if target and game %}
+          <a class="game-row" href="{{ target.url | relative_url }}">
+            <span class="game-art {{ key }}"><span>{{ game[page.lang] | escape }}</span></span>
+            <span class="game-copy"><strong>{{ target.title | escape }}</strong><span>{{ target.description | escape }}</span></span>
+            <span class="game-arrow" aria-hidden="true">→</span>
+          </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  <section class="full-guide">
+    <p class="section-kicker">{{ t.fullLabel | escape }}</p>
+    <h2>{{ t.fullTitle | escape }} <em>{{ t.fullAccent | escape }}</em></h2>
+    <p>{{ t.fullDescription | escape }}</p>
+    <a class="button button-secondary" href="{{ prefix | append: '/docs/knowledge-base/safe-changes/' | relative_url }}"><span>{{ t.fullCta | escape }} →</span></a>
+  </section>
+</div>
 <section class="home-section" aria-labelledby="topics-heading">
-  <div class="section-heading"><div><h2 id="topics-heading">{% if page.lang == 'ru' %}Разделы руководства{% else %}Browse by topic{% endif %}</h2><p>{% if page.lang == 'ru' %}Выбери раздел, который нужен именно сейчас.{% else %}Find the relevant guide without changing settings you do not need to touch.{% endif %}</p></div></div>
+  <div class="section-heading"><h2 id="topics-heading">{% if page.lang == 'ru' %}Разделы руководства{% else %}Explore the knowledge base{% endif %}</h2><p>{% if page.lang == 'ru' %}Выбери раздел, который нужен именно сейчас.{% else %}Find the relevant guide without changing settings you do not need to touch.{% endif %}</p></div>
   <ul class="topic-directory">
     {% for group in site.data.guide_nav %}
     <li><a href="{{ prefix | append: group.path | relative_url }}"><strong>{{ group[page.lang] | escape }}</strong><span aria-hidden="true">→</span></a></li>
     {% endfor %}
   </ul>
 </section>
-<section class="home-section games-section" aria-labelledby="games-heading">
-  <div class="section-heading"><div><h2 id="games-heading">{{ t.gamesTitle | escape }}</h2><p>{{ t.gamesIntro | escape }}</p></div></div>
-  <div class="game-grid">
-    {% assign games = site.data.guide_nav | where: 'id', 'games' | first %}
-    {% for game in games.items %}{% if game.key == 'game-guides' %}{% continue %}{% endif %}
-      {% assign target = site[page.lang] | where: 'translation_key', game.key | first %}{% unless target %}{% assign target = site.en | where: 'translation_key', game.key | first %}{% endunless %}{% unless target %}{% continue %}{% endunless %}
-      <a class="game-link" href="{{ target.url | relative_url }}"><strong>{{ game[page.lang] | escape }}</strong><span aria-hidden="true">↗</span></a>
-    {% endfor %}
+<section class="home-section" aria-labelledby="problems-heading">
+  <div class="section-heading"><h2 id="problems-heading">{{ t.problemsTitle | escape }}</h2><p>{{ t.problemsIntro | escape }}</p></div>
+  <div class="tile-grid">
+    {% for problem in t.problems %}<a class="tile" href="{{ prefix | append: problem[3] | relative_url }}"><strong>{{ problem[1] | escape }}</strong><span>{{ problem[2] | escape }}</span></a>{% endfor %}
   </div>
-  <a class="section-link" href="{{ prefix | append: '/docs/games/' | relative_url }}">{{ t.gamesLink | escape }} →</a>
 </section>
 <section class="home-section" aria-labelledby="tools-heading">
-  <div class="section-heading"><div><h2 id="tools-heading">{{ t.toolTitle | escape }}</h2></div></div>
+  <div class="section-heading"><h2 id="tools-heading">{{ t.toolTitle | escape }}</h2></div>
   <div class="resource-grid">
     {% for tool in t.tools %}
       {% assign tool_url = tool[3] %}{% unless tool_url contains '/downloads/' %}{% assign tool_url = prefix | append: tool_url %}{% endunless %}

@@ -16,10 +16,13 @@ layout: default
       </nav>
     </details>
   </aside>
-  <article class="doc-content">
-    <div class="article-meta"><a href="{{ prefix | append: '/docs/' | relative_url }}">{% if ru %}База знаний{% else %}Knowledge base{% endif %}</a><span class="article-context">{{ page.lang | upcase }} / {{ page.url | escape }}</span></div>
-    <h1>{{ page.title | escape }}</h1>
-    {% if page.description %}<p class="article-lead">{{ page.description | escape }}</p>{% endif %}
+  <article class="doc-content{% if page.url contains '/docs/games/' %} game-article{% endif %}">
+    <header class="article-header{% if page.translation_key == 'game-valorant' %} article-valorant{% elsif page.translation_key == 'game-cs2' %} article-cs2{% endif %}">
+      <div class="article-meta"><a href="{{ home_url | relative_url }}">{% if ru %}Главная{% else %}Home{% endif %}</a><span aria-hidden="true">/</span><a href="{{ prefix | append: '/docs/' | relative_url }}">{% if ru %}Руководства{% else %}Guides{% endif %}</a>{% for group in site.data.guide_nav %}{% assign category = prefix | append: group.path %}{% if page.url contains category and page.url != category %}<span aria-hidden="true">/</span><a href="{{ category | relative_url }}">{{ group[page.lang] | escape }}</a>{% break %}{% endif %}{% endfor %}</div>
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.description %}<p class="article-lead">{{ page.description | escape }}</p>{% endif %}
+      {% if page.last_checked %}<p class="article-date">{% if ru %}Последняя проверка{% else %}Last reviewed{% endif %}: <time datetime="{{ page.last_checked | date: '%Y-%m-%d' }}">{{ page.last_checked | date: '%Y-%m-%d' }}</time></p>{% endif %}
+    </header>
     <div class="article-body">
 {{ content }}
     </div>
