@@ -10,7 +10,7 @@ Use [GitHub Issues](https://github.com/h4zvenn/trionix-gaming/issues) for docume
 
 ## Contribution principles
 
-- English is the source language; Russian translations live in `site/content/_ru/`.
+- English is the source language; use matching topic folders and file names in `site/content/_en/docs/` and `site/content/_ru/docs/`. Keep `translation_key` stable in both versions.
 - Tone: balanced technical precision with gamer-friendly language.
 - Keep it focused: one clear change or topic per pull request.
 - Format: prefer short actionable steps, checklists, tables, and code blocks.

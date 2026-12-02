@@ -9,7 +9,7 @@ permalink: /docs/games/template.html
 ---
 
 
-> Copy this file to `site/content/_en/games/<game-slug>.md` and fill in every section. Use the same filename in `site/content/_ru/games/` for its Russian translation. Set a unique `nav_order`, matching translation keys, and explicit permalinks under `/docs/games/` and `/ru/docs/games/`. Do not duplicate common base content; link to it.
+> Copy this file to `site/content/_en/docs/games/<game-slug>.md` and fill in every section. Use the same filename in `site/content/_ru/docs/games/` for its Russian translation. Set a unique `nav_order`, matching translation keys, and explicit permalinks under `/docs/games/` and `/ru/docs/games/`. Do not duplicate common base content; link to it.
 
 ## Applicability
 

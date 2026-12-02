@@ -1,10 +1,12 @@
-.home-hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(290px,1fr); gap:clamp(32px,5vw,72px); align-items:center; padding:42px 0 56px; }
-.hero-eyebrow { color:var(--accent); font-size:.75rem; font-weight:650; letter-spacing:.08em; text-transform:uppercase; }
-.home-hero h1 { font-size:clamp(2.4rem,4vw,4rem); line-height:1.1; margin:22px 0; letter-spacing:-.045em; text-wrap:initial; }
+.home-hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(290px,1fr); gap:clamp(32px,5vw,72px); align-items:center; padding:clamp(40px,6vw,82px) clamp(20px,3vw,44px); border:1px solid var(--border); border-top:2px solid var(--accent); background:var(--surface); margin-bottom:30px; }
+.hero-eyebrow { color:var(--accent); font:600 .75rem var(--mono); letter-spacing:.08em; text-transform:uppercase; }
+.home-hero h1 { font-size:clamp(2.4rem,4.7vw,4.75rem); line-height:1.1; margin:22px 0; letter-spacing:-.045em; text-wrap:initial; }
 .home-hero h1>span { display:block; color:var(--accent); }
 .hero-subtitle { max-width:50ch; color:var(--muted); font-size:1.08rem; }
-.session-panel { border-left:1px solid var(--border); padding:12px 0 12px 32px; }
-.session-heading { padding-bottom:16px; }
+.session-panel { border:1px solid var(--border); border-radius:var(--radius); background:var(--code-bg); padding:20px; }
+.session-heading { display:flex; align-items:center; gap:12px; padding-bottom:16px; }
+.terminal-mark { color:var(--accent); font:600 1rem var(--mono); }
+.session-heading h2 { font-family:var(--mono); }
 .session-heading h2 { margin:0; font-size:1rem; }
 .home-method { list-style:none; counter-reset:method; padding:0; margin:0; }
 .home-method li { counter-increment:method; position:relative; border-top:1px solid var(--border); }
@@ -31,7 +33,7 @@
 .game-link:last-child { border-right:0; }
 .game-link:hover { background:var(--surface); color:var(--accent); }
 .game-link>span:last-child { color:var(--muted); }
-.game-link strong { font-size:.95rem; }
+.game-link strong { font:600 .95rem var(--mono); }
 .resource-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 28px; }
 .resource-card { display:flex; flex-direction:column; text-decoration:none; padding:18px 0; border-top:1px solid var(--border); color:var(--text); }
 .resource-card:hover h3 { color:var(--accent); }

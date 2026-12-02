@@ -14,7 +14,7 @@ layout: default
     </div>
   </div>
   <div class="session-panel">
-    <div class="session-heading"><h2>{{ t.panel | escape }}</h2></div>
+    <div class="session-heading"><span class="terminal-mark" aria-hidden="true">&gt;_</span><h2>{{ t.panel | escape }}</h2></div>
     <ol class="home-method">
       {% for step in t.steps %}<li><a href="{{ prefix | append: step[2] | relative_url }}"><strong>{{ step[0] | escape }} <span aria-hidden="true">↗</span></strong><span>{{ step[1] | escape }}</span></a></li>{% endfor %}
     </ol>

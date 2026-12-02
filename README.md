@@ -47,8 +47,8 @@ trionix-gaming/
 ├── scripts/           # Content structure checks
 ├── site/
 │   ├── content/
-│   │   ├── _en/       # English home, docs, games and hardware
-│   │   └── _ru/       # Russian home, docs, games and hardware
+│   │   ├── _en/       # English home and topic folders under docs/
+│   │   └── _ru/       # Matching Russian topic folders under docs/
 │   ├── assets/       # CSS entry point, JavaScript and images
 │   ├── data/         # Navigation, home copy and external links
 │   ├── downloads/    # Checklists, configs and diagnostic tools
@@ -61,7 +61,7 @@ trionix-gaming/
 └── package.json      # Markdown validation
 ```
 
-Edit Markdown, JSON, Liquid and SCSS directly in VS Code. No separate CMS is required. Keep existing front matter permalinks and translation keys until a tested redirect migration is ready.
+Both language collections use `docs/<topic>/index.md` for section indexes and named Markdown files for guides. Games and hardware are also inside `docs/`. Edit Markdown, JSON, Liquid and SCSS directly in VS Code. No separate CMS is required. Keep existing front matter permalinks and translation keys until a tested redirect migration is ready.
 
 ## Local development
 

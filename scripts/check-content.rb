@@ -39,6 +39,7 @@ routes = {}
       errors << "#{path}: invalid or wrong-language permalink"
       next
     end
+    puts "ROUTE #{path} #{route}" if ARGV.include?('--routes')
     output = route.end_with?('/') ? route + 'index.html' : route
     errors << "#{path}: duplicate output #{output}" if routes.key?(output)
     routes[output] = path
