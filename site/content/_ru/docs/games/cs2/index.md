@@ -5,7 +5,9 @@ title: "Counter-Strike 2"
 description: "Настройки Counter-Strike 2, задержка, ограничение FPS, конфигурация и тестирование."
 lang: ru
 translation_key: game-cs2
-permalink: /ru/docs/games/cs2.html
+permalink: /ru/docs/games/cs2/
+redirect_from:
+  - /ru/docs/games/cs2.html
 ---
 > Полное руководство по повышению производительности Counter-Strike 2 на Source 2: уменьши фризы, улучши равномерность времени кадров и добейся стабильного минимального FPS. Проверяй каждое изменение на своей системе.
 
@@ -28,14 +30,14 @@ permalink: /ru/docs/games/cs2.html
 
 Сначала пройди общий порядок подготовки:
 
-1. [Перед началом](../01-before-you-start.html)
-2. [Поиск узкого места](../02-find-the-bottleneck.html)
-3. [BIOS и оборудование](../03-bios-and-hardware.html)
-4. [Драйверы и обновления](../04-drivers-and-updates.html)
-5. [Настройки Windows 11 для игр](../05-windows-11.html)
-6. [Настройки GPU](../06-gpu-settings.html)
-7. [Фоновые приложения](../07-background-apps.html)
-8. [Температуры и стабильность](../10-temperatures-stability.html)
+1. [Перед началом]({{ '/ru/docs/start/prepare/' | relative_url }})
+2. [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }})
+3. [BIOS и оборудование]({{ '/ru/docs/hardware/bios-memory/' | relative_url }})
+4. [Драйверы и обновления]({{ '/ru/docs/windows/drivers/' | relative_url }})
+5. [Настройки Windows 11 для игр]({{ '/ru/docs/windows/windows-11/' | relative_url }})
+6. [Настройки GPU]({{ '/ru/docs/graphics/gpu-settings/' | relative_url }})
+7. [Фоновые приложения]({{ '/ru/docs/windows/background-apps/' | relative_url }})
+8. [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
 
 Не меняй настройки CS2, пока система не стабильна, а частота обновления монитора, драйверы, температуры и фоновая нагрузка не проверены.
 
@@ -142,7 +144,7 @@ CS2 сам обрабатывает большую часть сетевого �
 4. Проверь другой регион серверов.
 5. Измеряй задержку до того региона серверов, где ты действительно играешь.
 
-Базовые проверки соединения см. в разделе [Диагностика в PowerShell](../09-powershell-diagnostics.html#network).
+Базовые проверки соединения см. в разделе [Диагностика в PowerShell]({{ '/ru/docs/utilities/powershell-diagnostics/#network' | relative_url }}).
 
 ---
 
@@ -174,7 +176,7 @@ Source 2 компилирует шейдеры динамически в нач�
 | Инструменты | CapFrameX, PresentMon или HWiNFO |
 | Контроль | Одно разрешение, настройки, драйвер, оверлеи и фоновая нагрузка |
 
-Полный протокол см. в [шаблонах бенчмарка](../16-benchmark-templates.html).
+Полный протокол см. в [шаблонах бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ---
 
@@ -198,6 +200,6 @@ Source 2 компилирует шейдеры динамически в нач�
 
 ## Связанные руководства
 
-- [Руководства по играм](./)
-- [Шаблоны бенчмарка](../16-benchmark-templates.html)
-- [Деревья диагностики проблем](../15-troubleshooting-decision-trees.html)
+- [Руководства по играм]({{ '/ru/docs/games/' | relative_url }})
+- [Шаблоны бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Деревья диагностики проблем]({{ '/ru/docs/troubleshooting/diagnose/' | relative_url }})

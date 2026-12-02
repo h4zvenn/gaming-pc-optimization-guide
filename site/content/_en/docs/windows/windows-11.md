@@ -5,12 +5,14 @@ title: "Windows 11 Gaming Settings"
 description: "Review Windows 11 settings for gaming, display, background activity, and power; not every option applies to Windows 10."
 lang: en
 translation_key: windows-11
-permalink: /docs/05-windows-11.html
+permalink: /docs/windows/windows-11/
+redirect_from:
+  - /docs/05-windows-11.html
 ---
 
 > The goal of Windows tuning is to reduce real background load, choose correct gaming options, and keep the system stable and secure. You do not need to disable dozens of services, Defender, or updates for questionable “FPS tweaks.”
 
-This page covers Windows 11-specific menus and behavior. Windows 10 reached end of support on October 14, 2025; see [Windows 10 legacy notes](windows-10-legacy.html). Do not assume every setting below exists or behaves identically on older builds.
+This page covers Windows 11-specific menus and behavior. Windows 10 reached end of support on October 14, 2025; see [Windows 10 legacy notes]({{ '/docs/windows/windows-10/' | relative_url }}). Do not assume every setting below exists or behaves identically on older builds.
 
 ## Principles
 
@@ -75,7 +77,7 @@ For laptops:
 - Select a performance mode in Windows and, if available, in the laptop vendor utility.
 - Remember that a higher power mode increases heat, noise, and battery usage.
 
-Use the [read-only diagnostics menu](09-powershell-diagnostics.html) to inspect the active and available power plans.
+Use the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to inspect the active and available power plans.
 
 > **Note:** Ultimate Performance does not guarantee higher FPS. On modern PCs, it may provide little or no gain while increasing idle power consumption and temperature. Test it instead of choosing it by name.
 
@@ -311,7 +313,7 @@ Microsoft recommends keeping memory integrity enabled unless there is a specific
 
 ## Useful diagnostics
 
-Use the [read-only diagnostics menu](09-powershell-diagnostics.html) to inspect power plans, startup entries, and processes without changing Windows. Individual commands are kept in the diagnostics guide.
+Use the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to inspect power plans, startup entries, and processes without changing Windows. Individual commands are kept in the diagnostics guide.
 
 ---
 
@@ -332,4 +334,4 @@ Use the [read-only diagnostics menu](09-powershell-diagnostics.html) to inspect 
 
 ## Next step
 
-[GPU Settings](06-gpu-settings.html)
+[GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }})

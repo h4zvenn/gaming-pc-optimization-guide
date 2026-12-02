@@ -5,13 +5,15 @@ title: "Поиск узкого места"
 description: "Определи, что ограничивает производительность игрового ПК: процессор, видеокарта, память, накопитель или температуры."
 lang: ru
 translation_key: find-the-bottleneck
-permalink: /ru/docs/02-find-the-bottleneck.html
+permalink: /ru/docs/start/bottleneck/
+redirect_from:
+  - /ru/docs/02-find-the-bottleneck.html
 ---
 
 
 > **Status:** Translation complete.  
 > The authoritative English version is available here:  
-> [Find the Bottleneck]({{ '/docs/02-find-the-bottleneck.html' | relative_url }})
+> [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
 
 ## Что вы узнаете
 
@@ -220,4 +222,4 @@ CPU-ограничение часто встречается в соревнов
 Теперь ты можешь определить, что ограничивает систему: GPU, CPU, память, накопитель или температуры.
 
 Следующий шаг:  
-[Настройки видеокарты — EN]({{ '/docs/06-gpu-settings.html' | relative_url }}).
+[Настройки видеокарты — EN]({{ '/docs/graphics/gpu-settings/' | relative_url }}).

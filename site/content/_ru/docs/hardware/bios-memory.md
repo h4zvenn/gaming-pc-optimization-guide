@@ -5,7 +5,9 @@ title: "BIOS и оборудование"
 description: "Проверь настройки BIOS и оборудование, влияющие на игры, стабильность и работу памяти."
 lang: ru
 translation_key: bios-and-hardware
-permalink: /ru/docs/03-bios-and-hardware.html
+permalink: /ru/docs/hardware/bios-memory/
+redirect_from:
+  - /ru/docs/03-bios-and-hardware.html
 ---
 
 Настройки BIOS и правильное подключение компонентов могут повлиять на стабильность, время загрузки, 1% low и производительность в играх. Ошибочные настройки могут привести к сбоям, ошибкам WHEA и невозможности загрузить систему.
@@ -80,7 +82,7 @@ permalink: /ru/docs/03-bios-and-hardware.html
 
 По умолчанию память может работать на базовой скорости JEDEC, а не на заявленной скорости комплекта.
 
-Подробности о профилях памяти и рисках настройки процессора см. в руководствах по [CPU AMD]({{ '/ru/docs/hardware/amd.html' | relative_url }}) и [CPU Intel]({{ '/ru/docs/hardware/intel.html' | relative_url }}).
+Подробности о профилях памяти и рисках настройки процессора см. в руководствах по [CPU AMD]({{ '/ru/docs/hardware/amd/' | relative_url }}) и [CPU Intel]({{ '/ru/docs/hardware/intel/' | relative_url }}).
 
 ### Что включить
 
@@ -92,7 +94,7 @@ permalink: /ru/docs/03-bios-and-hardware.html
 
 ### Проверка в Windows
 
-Используй [меню диагностики без изменений](09-powershell-diagnostics.html), чтобы проверить модули памяти и настроенные частоты. Ручная команда приведена в руководстве по диагностике.
+Используй [меню диагностики без изменений]({{ '/ru/docs/utilities/powershell-diagnostics/' | relative_url }}), чтобы проверить модули памяти и настроенные частоты. Ручная команда приведена в руководстве по диагностике.
 
 > **Примечание:** в CPU-Z и похожих программах частота DRAM может быть примерно вдвое ниже заявленной, потому что DDR означает Double Data Rate. Например, около 3000 MHz DRAM соответствует DDR5-6000.
 
@@ -176,7 +178,7 @@ Auto
 
 ## Процессор: PBO, Curve Optimizer и разгон
 
-Общие правила безопасности приведены ниже. См. также руководства по [настройкам CPU AMD]({{ '/ru/docs/hardware/amd.html' | relative_url }}) и [настройкам CPU Intel]({{ '/ru/docs/hardware/intel.html' | relative_url }}).
+Общие правила безопасности приведены ниже. См. также руководства по [настройкам CPU AMD]({{ '/ru/docs/hardware/amd/' | relative_url }}) и [настройкам CPU Intel]({{ '/ru/docs/hardware/intel/' | relative_url }}).
 
 Это необязательная продвинутая настройка, в основном актуальная для некоторых процессоров AMD Ryzen.
 
@@ -276,4 +278,4 @@ Auto
 
 ## Следующий шаг
 
-[Драйверы и обновления](04-drivers-and-updates.html)
+[Драйверы и обновления]({{ '/ru/docs/windows/drivers/' | relative_url }})

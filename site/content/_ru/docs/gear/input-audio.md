@@ -4,7 +4,9 @@ title: "Gaming Gear"
 description: "Настройка мыши, клавиатуры, звука и геймпадов."
 lang: ru
 translation_key: gaming-gear
-permalink: /ru/docs/gaming-gear.html
+permalink: /ru/docs/gear/input-audio/
+redirect_from:
+  - /ru/docs/gaming-gear.html
 ---
 
 Сохраняй отдельный профиль для каждой игры и исходные настройки устройств. Универсального соревновательного пресета нет.

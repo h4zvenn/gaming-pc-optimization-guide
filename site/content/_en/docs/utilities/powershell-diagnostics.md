@@ -5,7 +5,9 @@ title: "PowerShell Diagnostics"
 description: "Use safe PowerShell commands to inspect hardware, services, network status, and system errors."
 lang: en
 translation_key: powershell-diagnostics
-permalink: /docs/09-powershell-diagnostics.html
+permalink: /docs/utilities/powershell-diagnostics/
+redirect_from:
+  - /docs/09-powershell-diagnostics.html
 ---
 
 
@@ -155,7 +157,7 @@ Disable startup items in:
 Task Manager → Startup apps → Disable
 ```
 
-See [Background Apps](07-background-apps.html).
+See [Background Apps]({{ '/docs/windows/background-apps/' | relative_url }}).
 
 ---
 
@@ -216,7 +218,7 @@ Get-Service *audio* |
 Select-Object Status, Name, DisplayName
 ```
 
-See [Services & Security](08-services-and-security.html).
+See [Services & Security]({{ '/docs/windows/services/' | relative_url }}).
 
 ---
 
@@ -331,4 +333,4 @@ driverquery /v /fo csv | Out-File -Encoding utf8 "$env:USERPROFILE\Desktop\drive
 
 ## Next step
 
-[Temperatures & Stability](10-temperatures-stability.html)
+[Temperatures & Stability]({{ '/docs/hardware/temperatures/' | relative_url }})

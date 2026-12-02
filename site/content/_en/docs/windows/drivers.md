@@ -5,7 +5,9 @@ title: "Drivers & Updates"
 description: "Manage chipset, GPU, and peripheral drivers safely without unnecessary clean installations."
 lang: en
 translation_key: drivers-and-updates
-permalink: /docs/04-drivers-and-updates.html
+permalink: /docs/windows/drivers/
+redirect_from:
+  - /docs/04-drivers-and-updates.html
 ---
 
 
@@ -251,7 +253,7 @@ Before updating SSD firmware:
 3. Check for devices with yellow warning icons.
 4. Open target device properties → `Driver` tab.
 
-For the GPU driver version and Windows build, use the [read-only diagnostics menu](09-powershell-diagnostics.html). The individual PowerShell commands are kept in the diagnostics guide.
+For the GPU driver version and Windows build, use the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}). The individual PowerShell commands are kept in the diagnostics guide.
 
 ---
 
@@ -301,4 +303,4 @@ A stable baseline is more important than chasing every new version. Use official
 
 ## Next step
 
-[Windows 11 Gaming Settings](05-windows-11.html)
+[Windows 11 Gaming Settings]({{ '/docs/windows/windows-11/' | relative_url }})

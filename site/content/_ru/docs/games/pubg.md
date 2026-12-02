@@ -5,7 +5,9 @@ title: "PUBG: BATTLEGROUNDS"
 description: "Настройки PUBG, особенности античита, параметры графики и тестирование производительности."
 lang: ru
 translation_key: game-pubg
-permalink: /ru/docs/games/pubg.html
+permalink: /ru/docs/games/pubg/
+redirect_from:
+  - /ru/docs/games/pubg.html
 ---
 > Улучши производительность PUBG: найди узкое место в CPU или GPU, уменьши фризы и проверяй настройки графики по одной. Не изменяй файлы игры и не используй неодобренное стороннее ПО.
 
@@ -23,13 +25,13 @@ permalink: /ru/docs/games/pubg.html
 
 Сначала пройди общий порядок подготовки:
 
-1. [Перед началом](../01-before-you-start.html)
-2. [Поиск узкого места](../02-find-the-bottleneck.html)
-3. [Драйверы и обновления](../04-drivers-and-updates.html)
-4. [Настройки Windows 11 для игр](../05-windows-11.html)
-5. [Настройки GPU](../06-gpu-settings.html)
-6. [Фоновые приложения](../07-background-apps.html)
-7. [Температуры и стабильность](../10-temperatures-stability.html)
+1. [Перед началом]({{ '/ru/docs/start/prepare/' | relative_url }})
+2. [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }})
+3. [Драйверы и обновления]({{ '/ru/docs/windows/drivers/' | relative_url }})
+4. [Настройки Windows 11 для игр]({{ '/ru/docs/windows/windows-11/' | relative_url }})
+5. [Настройки GPU]({{ '/ru/docs/graphics/gpu-settings/' | relative_url }})
+6. [Фоновые приложения]({{ '/ru/docs/windows/background-apps/' | relative_url }})
+7. [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
 
 Не меняй настройки PUBG, пока не проверены драйверы, температуры, фоновая нагрузка и частота обновления монитора.
 
@@ -148,7 +150,7 @@ BattlEye защищает процесс игры и может блокиров
 | Метрики | Средний FPS, 1% минимумов, 0,1% минимумов, время кадров, занятость GPU, температуры |
 | Контроль | Одна карта, настройки, драйвер, оверлеи и фоновая нагрузка |
 
-Полный протокол см. в [шаблонах бенчмарка](../16-benchmark-templates.html).
+Полный протокол см. в [шаблонах бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ---
 
@@ -170,6 +172,6 @@ BattlEye защищает процесс игры и может блокиров
 
 ## Связанные руководства
 
-- [Руководства по играм](./)
-- [Шаблоны бенчмарка](../16-benchmark-templates.html)
-- [Деревья диагностики проблем](../15-troubleshooting-decision-trees.html)
+- [Руководства по играм]({{ '/ru/docs/games/' | relative_url }})
+- [Шаблоны бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Деревья диагностики проблем]({{ '/ru/docs/troubleshooting/diagnose/' | relative_url }})

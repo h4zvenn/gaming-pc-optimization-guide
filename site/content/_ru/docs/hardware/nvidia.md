@@ -5,7 +5,9 @@ title: "Настройки GPU NVIDIA"
 description: "Настройка NVIDIA App и Control Panel, Reflex, DLSS, G-SYNC и драйверов отдельно для каждой игры."
 lang: ru
 translation_key: hardware-nvidia
-permalink: /ru/docs/hardware/nvidia.html
+permalink: /ru/docs/hardware/nvidia/
+redirect_from:
+  - /ru/docs/hardware/nvidia.html
 ---
 
 Используй NVIDIA App или NVIDIA Control Panel для настройки профиля отдельной игры. Отдавай предпочтение поддерживаемым функциям самой игры и проверяй изменения на одной и той же сцене.
@@ -42,9 +44,9 @@ permalink: /ru/docs/hardware/nvidia.html
 
 ## Связанные руководства
 
-- [Настройки графики](../06-gpu-settings.html)
-- [Драйверы и обновления](../04-drivers-and-updates.html)
-- [Температуры и стабильность](../10-temperatures-stability.html)
+- [Настройки графики]({{ '/ru/docs/graphics/gpu-settings/' | relative_url }})
+- [Драйверы и обновления]({{ '/ru/docs/windows/drivers/' | relative_url }})
+- [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
 
 ## Официальные источники
 

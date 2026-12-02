@@ -5,7 +5,9 @@ title: "World of Tanks"
 description: "Настройки World of Tanks, безопасность Mod Hub, параметры клиента и тестирование производительности."
 lang: ru
 translation_key: game-world-of-tanks
-permalink: /ru/docs/games/world-of-tanks.html
+permalink: /ru/docs/games/world-of-tanks/
+redirect_from:
+  - /ru/docs/games/world-of-tanks.html
 ---
 > Улучши производительность World of Tanks: найди узкое место в CPU или GPU, уменьши фризы и проверяй настройки графики по одной. Используй только моды, разрешённые актуальной политикой Wargaming.
 
@@ -23,13 +25,13 @@ permalink: /ru/docs/games/world-of-tanks.html
 
 Сначала пройди общий порядок подготовки:
 
-1. [Перед началом](../01-before-you-start.html)
-2. [Поиск узкого места](../02-find-the-bottleneck.html)
-3. [Драйверы и обновления](../04-drivers-and-updates.html)
-4. [Настройки Windows 11 для игр](../05-windows-11.html)
-5. [Настройки GPU](../06-gpu-settings.html)
-6. [Фоновые приложения](../07-background-apps.html)
-7. [Температуры и стабильность](../10-temperatures-stability.html)
+1. [Перед началом]({{ '/ru/docs/start/prepare/' | relative_url }})
+2. [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }})
+3. [Драйверы и обновления]({{ '/ru/docs/windows/drivers/' | relative_url }})
+4. [Настройки Windows 11 для игр]({{ '/ru/docs/windows/windows-11/' | relative_url }})
+5. [Настройки GPU]({{ '/ru/docs/graphics/gpu-settings/' | relative_url }})
+6. [Фоновые приложения]({{ '/ru/docs/windows/background-apps/' | relative_url }})
+7. [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
 
 Не устанавливай моды и не меняй настройки графики, пока не проверены драйверы, температуры, фоновая нагрузка и частота обновления монитора.
 
@@ -135,7 +137,7 @@ permalink: /ru/docs/games/world-of-tanks.html
 | Метрики | Средний FPS, 1% минимумов, 0,1% минимумов, время кадров, занятость GPU, температуры |
 | Контроль | Одна карта, настройки, моды, драйвер, оверлеи и фоновая нагрузка |
 
-Полный протокол см. в [шаблонах бенчмарка](../16-benchmark-templates.html).
+Полный протокол см. в [шаблонах бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ---
 
@@ -157,6 +159,6 @@ permalink: /ru/docs/games/world-of-tanks.html
 
 ## Связанные руководства
 
-- [Руководства по играм](./)
-- [Шаблоны бенчмарка](../16-benchmark-templates.html)
-- [Деревья диагностики проблем](../15-troubleshooting-decision-trees.html)
+- [Руководства по играм]({{ '/ru/docs/games/' | relative_url }})
+- [Шаблоны бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Деревья диагностики проблем]({{ '/ru/docs/troubleshooting/diagnose/' | relative_url }})

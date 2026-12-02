@@ -5,9 +5,11 @@ title: "Find the Bottleneck"
 description: "Identify whether CPU, GPU, memory, storage, thermals, or background activity limits gaming performance."
 lang: en
 translation_key: find-the-bottleneck
-permalink: /docs/02-find-the-bottleneck.html
+permalink: /docs/start/bottleneck/
 last_checked: 2026-11-03
 applicable_to: Windows 11, Windows 10 (legacy), NVIDIA, AMD, Intel GPU and CPU
+redirect_from:
+  - /docs/02-find-the-bottleneck.html
 ---
 
 Before changing BIOS options, Windows settings, or driver parameters, identify what actually limits performance: CPU, GPU, memory, storage, thermals, or background load.
@@ -255,7 +257,7 @@ Restore the original FPS cap and V-Sync state immediately after the short diagno
 
 ## Related guides
 
-- [GPU Settings](06-gpu-settings.html)
-- [Temperatures and Stability](10-temperatures-stability.html)
-- [Benchmark Templates](16-benchmark-templates.html)
-- [BIOS and Hardware](03-bios-and-hardware.html)
+- [GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }})
+- [Temperatures and Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [BIOS and Hardware]({{ '/docs/hardware/bios-memory/' | relative_url }})

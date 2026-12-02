@@ -5,7 +5,9 @@ title: "Словарь терминов"
 description: "Определения терминов и сокращений из руководств по оптимизации."
 lang: ru
 translation_key: glossary
-permalink: /ru/docs/glossary.html
+permalink: /ru/docs/knowledge-base/glossary/
+redirect_from:
+  - /ru/docs/glossary.html
 ---
 
 ## Частота и время кадров

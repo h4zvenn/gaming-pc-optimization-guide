@@ -5,7 +5,9 @@ title: "Disk Cleanup"
 description: "Remove unused AI tools and reclaim disk space without breaking required applications."
 lang: en
 translation_key: ai-software-and-disk-cleanup
-permalink: /docs/19-ai-software-and-disk-cleanup.html
+permalink: /docs/windows/disk-cleanup/
+redirect_from:
+  - /docs/19-ai-software-and-disk-cleanup.html
 ---
 
 Use this page to find unused AI tools, inspect large folders, and clean only safe caches. Do not delete application folders automatically.
@@ -104,7 +106,7 @@ Delete it manually only if you are certain that its models and settings are no l
 
 ## Analyze disk usage
 
-Use the [read-only diagnostics menu](09-powershell-diagnostics.html) to view drive capacity and free space. The larger folder scan below is separate because it can take several minutes and traverses files in your user profile.
+Use the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to view drive capacity and free space. The larger folder scan below is separate because it can take several minutes and traverses files in your user profile.
 
 Find the largest folders in your user profile:
 
@@ -217,4 +219,4 @@ if (Get-Command npm -ErrorAction SilentlyContinue) {
 
 ## Home
 
-[Home](../)
+[Home]({{ '/' | relative_url }})

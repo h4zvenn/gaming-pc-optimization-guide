@@ -7,7 +7,7 @@ translation_key: safe-optimization-checklist
 permalink: /downloads/checklists/safe-optimization-checklist.html
 ---
 
-Use this checklist for one change at a time. Start with [Before You Start]({{ '/docs/01-before-you-start.html' | relative_url }}) if you have not recorded a baseline.
+Use this checklist for one change at a time. Start with [Before You Start]({{ '/docs/start/prepare/' | relative_url }}) if you have not recorded a baseline.
 
 ## Prepare
 
@@ -37,4 +37,4 @@ Use this checklist for one change at a time. Start with [Before You Start]({{ '/
 - [ ] Recheck the affected game or Windows feature after restoring it.
 - [ ] Do not stack another change until the first result is understood.
 
-For a repeatable comparison, use the [Benchmark Templates]({{ '/docs/16-benchmark-templates.html' | relative_url }}).
+For a repeatable comparison, use the [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).

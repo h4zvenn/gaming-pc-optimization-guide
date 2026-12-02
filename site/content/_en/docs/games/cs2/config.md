@@ -42,4 +42,4 @@ Commands and competition rules can change. Verify support in your installed game
 - [Counter-Strike 2 on Steam](https://store.steampowered.com/app/730/CounterStrike_2/)
 - [Counter-Strike updates](https://www.counter-strike.net/news/updates)
 - [Steam Support: developer console](https://help.steampowered.com/en/faqs/view/4700-D10E-26BE-DDDD)
-- [CS2 guide]({{ '/docs/games/cs2.html' | relative_url }})
+- [CS2 guide]({{ '/docs/games/cs2/' | relative_url }})

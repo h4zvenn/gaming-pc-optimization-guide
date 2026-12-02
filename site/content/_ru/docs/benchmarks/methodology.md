@@ -5,7 +5,9 @@ title: "Методика тестирования"
 description: "Условия измерений, показатели и сравнение результатов до и после изменения."
 lang: ru
 translation_key: methodology
-permalink: /ru/docs/methodology.html
+permalink: /ru/docs/benchmarks/methodology/
+redirect_from:
+  - /ru/docs/methodology.html
 ---
 
 ## Условия тестирования

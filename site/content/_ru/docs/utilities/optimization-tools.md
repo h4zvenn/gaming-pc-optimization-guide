@@ -5,7 +5,9 @@ title: "Инструменты оптимизации"
 description: "Как оценивать сторонние программы для оптимизации по доказательствам, рискам и измеримому результату."
 lang: ru
 translation_key: optimization-tools-evidence
-permalink: /ru/docs/18-optimization-tools-evidence.html
+permalink: /ru/docs/utilities/optimization-tools/
+redirect_from:
+  - /ru/docs/18-optimization-tools-evidence.html
 ---
 
 > Сторонний инструмент может опубликовать заявление, документацию и код. Фактический эффект подтверждает только независимое тестирование. Это руководство требует всех трёх уровней, прежде чем приводить число FPS или задержки.
@@ -40,13 +42,13 @@ permalink: /ru/docs/18-optimization-tools-evidence.html
 
 ## Более безопасные альтернативы
 
-- Найди узкое место по руководству [Поиск узкого места](02-find-the-bottleneck.html).
+- Найди узкое место по руководству [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }}).
 - Меняй поддерживаемые настройки игры, Windows или драйвера напрямую и по одной.
-- Записывай результаты по [шаблонам бенчмарка](16-benchmark-templates.html).
+- Записывай результаты по [шаблонам бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 - Никогда не отключай Defender, брандмауэр, Windows Update или защиту античита ради заявленной производительности.
 
 ---
 
 ## Следующий шаг
 
-[Очистка диска и удаление ПО](19-ai-software-and-disk-cleanup.html)
+[Очистка диска и удаление ПО]({{ '/ru/docs/windows/disk-cleanup/' | relative_url }})

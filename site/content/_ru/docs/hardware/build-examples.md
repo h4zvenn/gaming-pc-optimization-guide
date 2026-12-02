@@ -5,7 +5,9 @@ title: "Типовые сборки"
 description: "Ориентиры и стартовые настройки для распространённых конфигураций NVIDIA, AMD и Intel."
 lang: ru
 translation_key: common-builds-quick-cards
-permalink: /ru/docs/17-common-builds-quick-cards.html
+permalink: /ru/docs/hardware/build-examples/
+redirect_from:
+  - /ru/docs/17-common-builds-quick-cards.html
 ---
 
 > Начни быстро с безопасных значений по умолчанию. Затем проводи бенчмарки и настраивай каждую игру отдельно.
@@ -14,7 +16,7 @@ permalink: /ru/docs/17-common-builds-quick-cards.html
 
 1. Выбери карточку своей платформы.
 2. Применяй только базовые настройки.
-3. Проведи бенчмарк по [шаблонам бенчмарка](16-benchmark-templates.html).
+3. Проведи бенчмарк по [шаблонам бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 4. Настраивай по одному параметру.
 
 ---
@@ -123,4 +125,4 @@ permalink: /ru/docs/17-common-builds-quick-cards.html
 
 ## Следующий шаг
 
-[Инструменты оптимизации](18-optimization-tools-evidence.html)
+[Инструменты оптимизации]({{ '/ru/docs/utilities/optimization-tools/' | relative_url }})

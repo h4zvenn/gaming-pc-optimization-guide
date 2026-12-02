@@ -5,7 +5,9 @@ title: "Minecraft Java"
 description: "Настройки производительности Minecraft Java, параметры JVM, моды и рекомендации по тестированию."
 lang: ru
 translation_key: game-minecraft-java
-permalink: /ru/docs/games/minecraft-java.html
+permalink: /ru/docs/games/minecraft-java/
+redirect_from:
+  - /ru/docs/games/minecraft-java.html
 ---
 > Улучши производительность Minecraft Java: уменьши фризы при загрузке чанков, управляй выделением ОЗУ и проверяй моды по одному. Java и Bedrock — отдельные издания, для них нужны разные рекомендации.
 
@@ -23,12 +25,12 @@ permalink: /ru/docs/games/minecraft-java.html
 
 Сначала пройди общий порядок подготовки:
 
-1. [Перед началом](../01-before-you-start.html)
-2. [Поиск узкого места](../02-find-the-bottleneck.html)
-3. [Драйверы и обновления](../04-drivers-and-updates.html)
-4. [Настройки Windows 11 для игр](../05-windows-11.html)
-5. [Фоновые приложения](../07-background-apps.html)
-6. [Температуры и стабильность](../10-temperatures-stability.html)
+1. [Перед началом]({{ '/ru/docs/start/prepare/' | relative_url }})
+2. [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }})
+3. [Драйверы и обновления]({{ '/ru/docs/windows/drivers/' | relative_url }})
+4. [Настройки Windows 11 для игр]({{ '/ru/docs/windows/windows-11/' | relative_url }})
+5. [Фоновые приложения]({{ '/ru/docs/windows/background-apps/' | relative_url }})
+6. [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
 
 Не устанавливай моды для производительности и не меняй аргументы JVM, пока ванильная игра не стабильна.
 
@@ -152,7 +154,7 @@ permalink: /ru/docs/games/minecraft-java.html
 | Метрики | Средний FPS, 1% минимумов, 0,1% минимумов, время кадров, использование ОЗУ |
 | Тестирование модов | Сначала ванильная база, затем по одному моду |
 
-Полный протокол см. в [шаблонах бенчмарка](../16-benchmark-templates.html).
+Полный протокол см. в [шаблонах бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ---
 
@@ -173,6 +175,6 @@ permalink: /ru/docs/games/minecraft-java.html
 
 ## Связанные руководства
 
-- [Руководства по играм](./)
-- [Шаблоны бенчмарка](../16-benchmark-templates.html)
-- [Деревья диагностики проблем](../15-troubleshooting-decision-trees.html)
+- [Руководства по играм]({{ '/ru/docs/games/' | relative_url }})
+- [Шаблоны бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Деревья диагностики проблем]({{ '/ru/docs/troubleshooting/diagnose/' | relative_url }})

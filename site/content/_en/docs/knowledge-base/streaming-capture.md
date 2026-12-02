@@ -5,14 +5,16 @@ title: "Streaming and Game Capture"
 description: "Reduce the performance cost of recording and streaming by measuring encoder, capture, and overlay impact."
 lang: en
 translation_key: streaming-and-capture
-permalink: /docs/22-streaming-and-capture.html
+permalink: /docs/knowledge-base/streaming-capture/
+redirect_from:
+  - /docs/22-streaming-and-capture.html
 ---
 
 Recording and streaming add load to the GPU, CPU, memory, and disk. Measure that cost instead of copying someone else's encoder settings.
 
 ## Measure the cost
 
-1. Benchmark the game alone with the method in [Benchmark Templates](16-benchmark-templates.html).
+1. Benchmark the game alone with the method in [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 2. Repeat the same test with your recording or streaming software running.
 3. Compare average FPS, 1% lows, and frame times. The difference is the real cost on your system.
 
@@ -41,7 +43,7 @@ Every overlay (recording software, game launcher, performance monitor, chat) can
 
 - **Encoding overloaded** in the software: the encoder cannot keep up. Lower the output resolution, frame rate, or preset load, or move to a different encoder.
 - **Rendering lag**: the GPU is saturated by the game. Cap the game frame rate or lower game settings.
-- **Network drops** while streaming: see [Network, Wi-Fi, and Online Latency](20-network-and-wifi.html).
+- **Network drops** while streaming: see [Network, Wi-Fi, and Online Latency]({{ '/docs/network/ping-wifi/' | relative_url }}).
 
 ## What to avoid
 

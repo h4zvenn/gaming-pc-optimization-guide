@@ -5,9 +5,11 @@ title: "Before You Start"
 lang: en
 translation_key: before-you-start
 description: "Create rollback options, record baseline performance, and prepare a Windows gaming PC before optimization."
-permalink: /docs/01-before-you-start.html
+permalink: /docs/start/prepare/
 last_checked: 2026-11-03
 applicable_to: Windows 11, Windows 10 (legacy), NVIDIA, AMD, Intel GPU and CPU
+redirect_from:
+  - /docs/01-before-you-start.html
 ---
 
 
@@ -88,7 +90,7 @@ An overfilled system drive can affect Windows updates, page-file behavior, game 
 
 Keep enough free space for updates, the page file, and game installations. A practical starting point is 15–20% free space on the system drive, but the exact requirement depends on the SSD model, firmware, and workload.
 
-Use the [read-only diagnostics menu](09-powershell-diagnostics.html) to view drive capacity and free space.
+Use the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to view drive capacity and free space.
 
 | Column | Meaning |
 | --- | --- |
@@ -131,7 +133,7 @@ Before optimization, record how the system performs now.
 4. Warm up for 5–10 minutes, then run at least 3 passes.
 5. Report the median and minimum–maximum range, not only the best run.
 
-See [Benchmark Templates](16-benchmark-templates.html) for metric definitions and the full testing protocol.
+See [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}) for metric definitions and the full testing protocol.
 
 ### Baseline note template
 
@@ -153,7 +155,7 @@ Change: Before optimization
 
 ## Check basic PC information
 
-Use the [read-only diagnostics menu](09-powershell-diagnostics.html) to view CPU, GPU, memory, drive, BIOS, Windows, and power-plan information. It does not change settings. The full PowerShell commands remain in the diagnostics guide if you prefer to inspect or run them individually.
+Use the [read-only diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to view CPU, GPU, memory, drive, BIOS, Windows, and power-plan information. It does not change settings. The full PowerShell commands remain in the diagnostics guide if you prefer to inspect or run them individually.
 
 ---
 
@@ -178,4 +180,4 @@ If the PC is unstable at stock settings, do not proceed with PBO, Curve Optimize
 
 ## Next step
 
-[Find the Bottleneck](02-find-the-bottleneck.html)
+[Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})

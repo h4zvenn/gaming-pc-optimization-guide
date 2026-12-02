@@ -62,6 +62,8 @@ All notable changes to this project are documented in this file.
 - Add actual hreflang links, sitemap and crawler instructions, and a link to the author's GitHub profile.
 - Refine the home page as a topic directory, replace decorative gradients and counters with flat content rows, and improve header, article and mobile navigation.
 - Validate bilingual metadata, section routes and generated sitemap in CI.
+- Organize English and Russian source files into matching topic directories. Replace 85 legacy article URLs with clean directory paths, retain redirects, and check them in CI.
+- Widen article pages, move guide navigation to the right, and generate an on-page outline from article headings. Use restrained gaming and developer-style typography.
 
 ## v1.4.0 - 2026-11-01
 

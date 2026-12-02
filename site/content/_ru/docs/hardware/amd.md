@@ -5,7 +5,9 @@ title: "Настройки CPU и GPU AMD"
 description: "Безопасная настройка профилей памяти, лимитов процессора, Adrenalin, Anti-Lag, FSR, FreeSync и Smart Access Memory."
 lang: ru
 translation_key: hardware-amd
-permalink: /ru/docs/hardware/amd.html
+permalink: /ru/docs/hardware/amd/
+redirect_from:
+  - /ru/docs/hardware/amd.html
 ---
 
 При изменении настроек AMD сверяйся с руководством к материнской плате и характеристиками конкретных CPU и GPU. Профили памяти и настройка Boost могут повлиять на стабильность и гарантию. Меняй по одной настройке и проверяй результат повторяемыми тестами.
@@ -53,11 +55,11 @@ permalink: /ru/docs/hardware/amd.html
 
 ## Связанные руководства
 
-- [BIOS и оборудование](../03-bios-and-hardware.html)
-- [Настройки графики](../06-gpu-settings.html)
-- [Драйверы и обновления](../04-drivers-and-updates.html)
-- [Температуры и стабильность](../10-temperatures-stability.html)
-- [Шаблоны измерений](../16-benchmark-templates.html)
+- [BIOS и оборудование]({{ '/ru/docs/hardware/bios-memory/' | relative_url }})
+- [Настройки графики]({{ '/ru/docs/graphics/gpu-settings/' | relative_url }})
+- [Драйверы и обновления]({{ '/ru/docs/windows/drivers/' | relative_url }})
+- [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
+- [Шаблоны измерений]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
 
 ## Официальные источники
 
@@ -74,4 +76,4 @@ permalink: /ru/docs/hardware/amd.html
 
 ## Настройка конкретной модели
 
-- [Ryzen 9800X3D: настройка PBO](9800x3d.html)
+- [Ryzen 9800X3D: настройка PBO]({{ '/ru/docs/hardware/9800x3d/' | relative_url }})

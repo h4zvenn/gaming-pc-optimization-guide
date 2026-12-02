@@ -12,16 +12,16 @@ permalink: /ru/docs/hardware/
 
 ## Руководства производителей
 
-- [Настройки CPU и GPU AMD]({{ '/ru/docs/hardware/amd.html' | relative_url }})
-- [Настройки CPU и GPU Intel]({{ '/ru/docs/hardware/intel.html' | relative_url }})
-- [Настройки GPU NVIDIA]({{ '/ru/docs/hardware/nvidia.html' | relative_url }})
+- [Настройки CPU и GPU AMD]({{ '/ru/docs/hardware/amd/' | relative_url }})
+- [Настройки CPU и GPU Intel]({{ '/ru/docs/hardware/intel/' | relative_url }})
+- [Настройки GPU NVIDIA]({{ '/ru/docs/hardware/nvidia/' | relative_url }})
 
 ## Подготовка и проверка
 
-- [BIOS и оборудование]({{ '/ru/docs/03-bios-and-hardware.html' | relative_url }})
-- [Температуры и стабильность]({{ '/ru/docs/10-temperatures-stability.html' | relative_url }})
-- [Шаблоны измерений]({{ '/ru/docs/16-benchmark-templates.html' | relative_url }})
+- [BIOS и оборудование]({{ '/ru/docs/hardware/bios-memory/' | relative_url }})
+- [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
+- [Шаблоны измерений]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
 
 ## По модели процессора
 
-- [Ryzen 9800X3D: настройка PBO](9800x3d.html)
+- [Ryzen 9800X3D: настройка PBO]({{ '/ru/docs/hardware/9800x3d/' | relative_url }})

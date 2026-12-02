@@ -5,14 +5,16 @@ title: "Sources and Evidence"
 description: "Where recommendations come from, how sources are ranked, and how claims are labeled."
 lang: en
 translation_key: sources
-permalink: /docs/sources.html
+permalink: /docs/knowledge-base/sources/
 last_checked: 2026-11-03
 applicable_to: All guides in this project
+redirect_from:
+  - /docs/sources.html
 ---
 
 Every recommendation should trace back to something you can check: official documentation, a repeatable measurement, or a clearly labeled community report. This page explains how sources are ranked and where to find the main ones.
 
-For how tests are run and compared, see [Methodology](methodology.html) and [Benchmark templates](16-benchmark-templates.html).
+For how tests are run and compared, see [Methodology]({{ '/docs/benchmarks/methodology/' | relative_url }}) and [Benchmark templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ## How sources are ranked
 
@@ -44,13 +46,13 @@ A claim that rests only on Tier 4 is either tested first or left out.
 
 - [PresentMon](https://github.com/GameTechDev/PresentMon) for frame-time capture
 - [CapFrameX](https://www.capframex.com/) for frame-time analysis
-- See [System utilities](tools.html) for the full list of tools used in this guide
+- See [System utilities]({{ '/docs/utilities/system-utilities/' | relative_url }}) for the full list of tools used in this guide
 
 ### Motherboard, CPU and game sources
 
 - The motherboard manual and BIOS release notes for your exact board
 - CPU manufacturer specification pages (Intel ARK, AMD product pages)
-- Official patch notes, settings documentation and anti-cheat rules for each game. Each [game guide](games/) links its own sources
+- Official patch notes, settings documentation and anti-cheat rules for each game. Each [game guide]({{ '/docs/games/' | relative_url }}) links its own sources
 
 ## Claim labels
 

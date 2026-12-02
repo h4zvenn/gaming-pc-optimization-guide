@@ -5,10 +5,12 @@ title: Системные утилиты
 layout: doc
 lang: ru
 description: "Диагностика памяти, процессов, температур, времени кадра и задержек драйверов."
-permalink: /ru/docs/tools/
+permalink: /ru/docs/utilities/system-utilities/
+redirect_from:
+  - /ru/docs/tools/
 ---
 
-Утилиты помогают измерять состояние ПК, но сами по себе не увеличивают FPS. Сравнивай результаты по [шаблону замеров]({{ '/ru/docs/16-benchmark-templates.html' | relative_url }}).
+Утилиты помогают измерять состояние ПК, но сами по себе не увеличивают FPS. Сравнивай результаты по [шаблону замеров]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 > Скачивай программы из официальных источников. Не устанавливай неизвестные сборки и «ускорители RAM».
 
@@ -50,6 +52,6 @@ permalink: /ru/docs/tools/
 
 Для большинства задач достаточно Resource Monitor, Process Explorer и HWiNFO. Wireshark нужен для углублённого анализа сети, а не для уменьшения пинга.
 
-См. [диагностику PowerShell]({{ '/ru/docs/09-powershell-diagnostics.html' | relative_url }}).
+См. [диагностику PowerShell]({{ '/ru/docs/utilities/powershell-diagnostics/' | relative_url }}).
 
-[Английская версия]({{ '/docs/tools.html' | relative_url }}).
+[Английская версия]({{ '/docs/utilities/system-utilities/' | relative_url }}).

@@ -5,7 +5,9 @@ title: "Фоновые приложения и автозагрузка"
 description: "Проверь автозагрузку, фоновую активность и ненужные приложения, не отключая важные компоненты Windows."
 lang: ru
 translation_key: background-apps
-permalink: /ru/docs/07-background-apps.html
+permalink: /ru/docs/windows/background-apps/
+redirect_from:
+  - /ru/docs/07-background-apps.html
 ---
 
 
@@ -62,7 +64,7 @@ permalink: /ru/docs/07-background-apps.html
 
 ## 2. Проверь автозагрузку через PowerShell
 
-Для базового просмотра процессов и автозагрузки используй пункт 2 в [меню диагностики](09-powershell-diagnostics.html). Оно только показывает сведения и ничего не отключает. Команды ниже оставлены для точечной проверки расположения элементов автозагрузки.
+Для базового просмотра процессов и автозагрузки используй пункт 2 в [меню диагностики]({{ '/ru/docs/utilities/powershell-diagnostics/' | relative_url }}). Оно только показывает сведения и ничего не отключает. Команды ниже оставлены для точечной проверки расположения элементов автозагрузки.
 
 ```powershell
 Write-Host "`n===== АВТОЗАГРУЗКА ====="
@@ -188,4 +190,4 @@ foreach ($name in $disable) {
 Теперь у тебя меньше ненужных фоновых процессов и более предсказуемая нагрузка на систему.
 
 Следующий шаг:  
-[Службы и безопасность — RU]({{ '/ru/docs/08-services-and-security.html' | relative_url }}).
+[Службы и безопасность — RU]({{ '/ru/docs/windows/services/' | relative_url }}).

@@ -5,7 +5,9 @@ title: "What Not To Do"
 description: "Avoid risky debloat scripts, registry hacks, RAM cleaners, and blanket service disabling."
 lang: en
 translation_key: what-not-to-do
-permalink: /docs/11-what-not-to-do.html
+permalink: /docs/troubleshooting/mistakes/
+redirect_from:
+  - /docs/11-what-not-to-do.html
 ---
 
 > Around Windows “optimization,” many tips promise huge FPS gains with one command. In most cases, they either provide no measurable result or create stability, security, anti-cheat, update, and driver issues.
@@ -102,7 +104,7 @@ UAC warns when an app requests administrator rights. Disabling it makes unwanted
 
 Do not disable updates permanently. If updates interfere right now, pause them, configure active hours, or wait until the download completes.
 
-See [Services & Security](08-services-and-security.html).
+See [Services & Security]({{ '/docs/windows/services/' | relative_url }}).
 
 ---
 
@@ -276,7 +278,7 @@ The problem is not the usage number itself, but:
 - RAM or VRAM shortage
 - Instability
 
-First identify the bottleneck: [Find the Bottleneck](02-find-the-bottleneck.html).
+First identify the bottleneck: [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}).
 
 ---
 
@@ -325,4 +327,4 @@ Result: roll back this tweak.
 
 ## Next step
 
-[FAQ](12-faq.html)
+[FAQ]({{ '/docs/knowledge-base/faq/' | relative_url }})

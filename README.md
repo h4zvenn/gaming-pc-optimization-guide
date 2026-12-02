@@ -61,7 +61,7 @@ trionix-gaming/
 └── package.json      # Markdown validation
 ```
 
-Both language collections use `docs/<topic>/index.md` for section indexes and named Markdown files for guides. Games and hardware are also inside `docs/`. Edit Markdown, JSON, Liquid and SCSS directly in VS Code. No separate CMS is required. Keep existing front matter permalinks and translation keys until a tested redirect migration is ready.
+Both language collections use `docs/<topic>/index.md` for section indexes and named Markdown files for guides. Games and hardware are also inside `docs/`. Edit Markdown, JSON, Liquid and SCSS directly in VS Code. No separate CMS is required. A guide's public URL mirrors its Markdown path: `docs/windows/windows-11.md` becomes `/docs/windows/windows-11/`, or `/ru/docs/windows/windows-11/` in Russian. Keep `translation_key` stable. When changing a published route, retain the previous path in `redirect_from` and register it in `scripts/legacy-routes.json`. Use Jekyll's `relative_url` filter for internal links.
 
 ## Local development
 

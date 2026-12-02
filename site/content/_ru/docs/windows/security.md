@@ -5,7 +5,9 @@ title: "Базовая настройка безопасности"
 description: "Сохраняй безопасную конфигурацию Windows во время настройки игрового ПК."
 lang: ru
 translation_key: security-hardening-baseline
-permalink: /ru/docs/13-security-hardening-baseline.html
+permalink: /ru/docs/windows/security/
+redirect_from:
+  - /ru/docs/13-security-hardening-baseline.html
 ---
 
 Цель — поддерживать реальную безопасность с минимальным влиянием на FPS, сохраняя совместимость с играми, античитами и обновлениями.
@@ -32,7 +34,7 @@ permalink: /ru/docs/13-security-hardening-baseline.html
 - Оставь UAC на уровне по умолчанию или выше.
 - По возможности не используй учётную запись администратора для повседневных задач.
 
-Чтобы проверить группы учётной записи и состояние безопасности, используй пункт 5 [руководства по диагностике без изменений](09-powershell-diagnostics.html).
+Чтобы проверить группы учётной записи и состояние безопасности, используй пункт 5 [руководства по диагностике без изменений]({{ '/ru/docs/utilities/powershell-diagnostics/' | relative_url }}).
 
 ## Базовая защита Defender
 
@@ -93,7 +95,7 @@ Select-Object Status, SignerCertificate
 - служба Windows Update не отключена;
 - не появились неизвестные элементы автозагрузки, службы или запланированные задачи.
 
-Чтобы проверить элементы автозагрузки и запланированные задачи, используй пункт 5 [меню диагностики](09-powershell-diagnostics.html). Оно не отключает и не меняет их.
+Чтобы проверить элементы автозагрузки и запланированные задачи, используй пункт 5 [меню диагностики]({{ '/ru/docs/utilities/powershell-diagnostics/' | relative_url }}). Оно не отключает и не меняет их.
 
 ## Безопасная проверка исключений
 
@@ -119,4 +121,4 @@ Select-Object Status, SignerCertificate
 
 ## Следующий шаг
 
-[Пресеты для быстрого старта](14-quick-start-presets.html)
+[Пресеты для быстрого старта]({{ '/ru/docs/knowledge-base/settings-checklists/' | relative_url }})

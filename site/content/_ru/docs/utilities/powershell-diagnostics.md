@@ -5,12 +5,14 @@ title: "Диагностика через PowerShell"
 description: "Безопасная проверка компонентов, драйверов, служб, сети и ошибок Windows."
 lang: ru
 translation_key: powershell-diagnostics
-permalink: /ru/docs/09-powershell-diagnostics.html
+permalink: /ru/docs/utilities/powershell-diagnostics/
+redirect_from:
+  - /ru/docs/09-powershell-diagnostics.html
 ---
 
 Используй PowerShell для диагностики, а не для запуска случайных скриптов «ускорения FPS».
 
-> Английский оригинал: [PowerShell Diagnostics](../../docs/09-powershell-diagnostics.html).
+> Английский оригинал: [PowerShell Diagnostics]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}).
 
 ## Меню диагностики без изменений
 
@@ -90,7 +92,7 @@ Get-CimInstance Win32_StartupCommand |
 Select-Object Name, Command, Location, User
 ```
 
-Отключай выбранные приложения через **Диспетчер задач → Автозагрузка приложений**. См. [фоновые приложения](07-background-apps.html).
+Отключай выбранные приложения через **Диспетчер задач → Автозагрузка приложений**. См. [фоновые приложения]({{ '/ru/docs/windows/background-apps/' | relative_url }}).
 
 Наибольшее накопленное процессорное время:
 
@@ -143,7 +145,7 @@ Get-Service *audio* |
 Select-Object Status, Name, DisplayName
 ```
 
-Не меняй службы массово. См. [службы и безопасность](08-services-and-security.html).
+Не меняй службы массово. См. [службы и безопасность]({{ '/ru/docs/windows/services/' | relative_url }}).
 
 <a id="network"></a>
 
@@ -208,4 +210,4 @@ driverquery /v /fo csv | Out-File -Encoding utf8 "$env:USERPROFILE\Desktop\drive
 - Проверяй вывод и сравнивай FPS, 1% low, время кадра и стабильность.
 - Не изменяй неизвестные процессы и службы.
 
-Следующий шаг: [температуры и стабильность](10-temperatures-stability.html).
+Следующий шаг: [температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }}).

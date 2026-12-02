@@ -5,7 +5,9 @@ title: "Services & Security"
 description: "Review third-party services safely, avoid mass service disabling, and preserve Windows security and rollback options."
 lang: en
 translation_key: services-and-security
-permalink: /docs/08-services-and-security.html
+permalink: /docs/windows/services/
+redirect_from:
+  - /docs/08-services-and-security.html
 ---
 
 
@@ -232,7 +234,7 @@ SmartScreen warns about suspicious files and sites. Do not disable it just to ru
 
 ## Safe service checks
 
-Use option 3 in the [read-only diagnostics guide](09-powershell-diagnostics.html) to review running and third-party services. It only displays information. The manual PowerShell examples remain in that guide.
+Use option 3 in the [read-only diagnostics guide]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to review running and third-party services. It only displays information. The manual PowerShell examples remain in that guide.
 
 ---
 
@@ -326,4 +328,4 @@ Before running any script:
 
 ## Next step
 
-[PowerShell Diagnostics](09-powershell-diagnostics.html)
+[PowerShell Diagnostics]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }})

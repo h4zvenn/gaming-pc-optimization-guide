@@ -5,7 +5,9 @@ title: "Службы и безопасность"
 description: "Проверь сторонние службы, измени только действительно ненужные и сохрани возможность отката."
 lang: ru
 translation_key: services-and-security
-permalink: /ru/docs/08-services-and-security.html
+permalink: /ru/docs/windows/services/
+redirect_from:
+  - /ru/docs/08-services-and-security.html
 ---
 
 
@@ -36,7 +38,7 @@ permalink: /ru/docs/08-services-and-security.html
 
 ## 1. Посмотреть сторонние службы
 
-Чтобы посмотреть имена, пути и типы запуска служб через меню, используй пункт 3 в [диагностическом руководстве](09-powershell-diagnostics.html). Проверка только показывает сведения и ничего не изменяет. Ручные команды приведены в английской главе диагностики.
+Чтобы посмотреть имена, пути и типы запуска служб через меню, используй пункт 3 в [диагностическом руководстве]({{ '/ru/docs/utilities/powershell-diagnostics/' | relative_url }}). Проверка только показывает сведения и ничего не изменяет. Ручные команды приведены в английской главе диагностики.
 
 ### На что смотреть
 
@@ -142,4 +144,4 @@ LGHUBUpdaterService  Stopped Manual
 Проверка служб сама по себе не требует изменений. Сначала найди источник нагрузки и проверь настройки приложения; системные службы, защиту и обновления оставляй включёнными.
 
 Следующий шаг:  
-[Диагностика через PowerShell — EN]({{ '/docs/09-powershell-diagnostics.html' | relative_url }}).
+[Диагностика через PowerShell — EN]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}).

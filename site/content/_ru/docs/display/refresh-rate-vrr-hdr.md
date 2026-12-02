@@ -4,7 +4,9 @@ title: "Мониторы"
 description: "Частота обновления, VRR, HDR и стабильные настройки дисплея."
 lang: ru
 translation_key: display-basics
-permalink: /ru/docs/display-basics.html
+permalink: /ru/docs/display/refresh-rate-vrr-hdr/
+redirect_from:
+  - /ru/docs/display-basics.html
 ---
 
 Это стартовый чек-лист, а не рейтинг мониторов по результатам измерений. Запиши исходные параметры и меняй по одному значению.

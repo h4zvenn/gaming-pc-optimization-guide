@@ -5,7 +5,9 @@ title: "Background Apps"
 description: "Find heavy background apps, review startup entries, reduce overlays and downloads, and avoid unsafe process termination."
 lang: en
 translation_key: background-apps
-permalink: /docs/07-background-apps.html
+permalink: /docs/windows/background-apps/
+redirect_from:
+  - /docs/07-background-apps.html
 ---
 
 
@@ -44,7 +46,7 @@ This is especially noticeable on PCs with limited RAM, weaker CPUs, slower stora
 
 Do not end a process if you do not know what it is. First right-click it and select `Open file location`, or search for the app name.
 
-For a menu-based view of processes and startup entries, use option 2 in the [read-only diagnostics guide](09-powershell-diagnostics.html). The command-line examples remain available there; PowerShell's `CPU` value is cumulative CPU time, not current usage percentage. For real-time load, use Task Manager or HWiNFO.
+For a menu-based view of processes and startup entries, use option 2 in the [read-only diagnostics guide]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}). The command-line examples remain available there; PowerShell's `CPU` value is cumulative CPU time, not current usage percentage. For real-time load, use Task Manager or HWiNFO.
 
 ---
 
@@ -113,7 +115,7 @@ Format-List
 
 Do not manually delete registry startup keys unless you understand the entry and have confirmed that Task Manager cannot disable it.
 
-Startup apps and services are related, but they are not the same thing. Do not disable Windows services only to reduce startup load. See [Services & Security](08-services-and-security.html).
+Startup apps and services are related, but they are not the same thing. Do not disable Windows services only to reduce startup load. See [Services & Security]({{ '/docs/windows/services/' | relative_url }}).
 
 ---
 
@@ -251,7 +253,7 @@ Do not randomly terminate:
 - Anti-cheat processes while gaming
 - System processes such as `Service Host` or `svchost.exe`
 
-If a process constantly creates load, first identify which application owns it. See [Services & Security](08-services-and-security.html).
+If a process constantly creates load, first identify which application owns it. See [Services & Security]({{ '/docs/windows/services/' | relative_url }}).
 
 ---
 

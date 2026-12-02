@@ -5,7 +5,9 @@ title: "Security Hardening"
 description: "Maintain a safe Windows security baseline while optimizing a gaming PC."
 lang: en
 translation_key: security-hardening-baseline
-permalink: /docs/13-security-hardening-baseline.html
+permalink: /docs/windows/security/
+redirect_from:
+  - /docs/13-security-hardening-baseline.html
 ---
 
 
@@ -35,7 +37,7 @@ permalink: /docs/13-security-hardening-baseline.html
 - Keep UAC enabled at the default level or higher.
 - Avoid daily use of a full administrator account when possible.
 
-Use option 5 in the [read-only diagnostics guide](09-powershell-diagnostics.html) to review account groups and security status.
+Use option 5 in the [read-only diagnostics guide]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to review account groups and security status.
 
 ---
 
@@ -110,7 +112,7 @@ After any optimization session, verify that:
 - The Windows Update service is not disabled.
 - No unknown startup items, services, or scheduled tasks were added.
 
-Use option 5 in the [diagnostics menu](09-powershell-diagnostics.html) to review startup entries and scheduled tasks. It does not disable or modify them.
+Use option 5 in the [diagnostics menu]({{ '/docs/utilities/powershell-diagnostics/' | relative_url }}) to review startup entries and scheduled tasks. It does not disable or modify them.
 
 ---
 
@@ -142,4 +144,4 @@ If a game has a compatibility issue, use a targeted exception and keep core prot
 
 ## Next step
 
-[Quick-Start Presets](14-quick-start-presets.html)
+[Quick-Start Presets]({{ '/docs/knowledge-base/settings-checklists/' | relative_url }})

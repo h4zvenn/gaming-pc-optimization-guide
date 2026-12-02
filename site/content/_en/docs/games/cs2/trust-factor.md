@@ -89,4 +89,4 @@ Be skeptical of guides promising guaranteed Trust Factor improvements through sp
 - [Steam Support — CS2 Competitive Cooldowns and Bans](https://help.steampowered.com/en/faqs/view/7580-7BDB-1C9A-AC67)
 - [Steam Support — CS2 Trusted Mode](https://help.steampowered.com/en/faqs/view/09A0-4879-4353-EF95)
 
-[CS2 settings and performance]({{ '/docs/games/cs2.html' | relative_url }})
+[CS2 settings and performance]({{ '/docs/games/cs2/' | relative_url }})

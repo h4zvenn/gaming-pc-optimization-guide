@@ -5,12 +5,14 @@ title: "Стартовые наборы настроек"
 description: "Осторожные контрольные списки для разных игровых ПК и симптомов."
 lang: ru
 translation_key: quick-start-presets
-permalink: /ru/docs/14-quick-start-presets.html
+permalink: /ru/docs/knowledge-base/settings-checklists/
+redirect_from:
+  - /ru/docs/14-quick-start-presets.html
 ---
 
 Используй подходящий список как отправную точку, а не как набор обязательных твиков. Выполняй **один шаг за раз**, проверяй его на одинаковой сцене и оставляй только при измеримом улучшении FPS, 1% low, времени кадра или стабильности.
 
-> Английский оригинал: [Quick-Start Presets](../../docs/14-quick-start-presets.html). Не смешивай наборы в одном тесте.
+> Английский оригинал: [Quick-Start Presets]({{ '/docs/knowledge-base/settings-checklists/' | relative_url }}). Не смешивай наборы в одном тесте.
 
 ## Выбор набора
 
@@ -18,8 +20,8 @@ permalink: /ru/docs/14-quick-start-presets.html
 | --- | --- |
 | Низкий FPS в тяжёлых сценах | Начальный или средний ПК |
 | Подёргивания после долгой игры | Игровой ноутбук или ПК с высокой частотой обновления |
-| Вылеты после настройки | Останови изменения и проверь [температуры и стабильность](10-temperatures-stability.html) |
-| Неясно, что ограничивает FPS | [Поиск узкого места](02-find-the-bottleneck.html) |
+| Вылеты после настройки | Останови изменения и проверь [температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }}) |
+| Неясно, что ограничивает FPS | [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }}) |
 
 ## Начальный игровой ПК
 
@@ -81,8 +83,8 @@ permalink: /ru/docs/14-quick-start-presets.html
 
 - Используй только один набор.
 - Сравнивай одинаковую сцену и настройки до и после изменения.
-- Запиши FPS, 1% low и время кадра по [шаблону бенчмарка](16-benchmark-templates.html).
+- Запиши FPS, 1% low и время кадра по [шаблону бенчмарка]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 - Проверь вылеты, WHEA, BSOD и температуры.
 - Откати изменения, если результат хуже или нестабилен.
 
-Следующий шаг: [деревья поиска неисправностей](15-troubleshooting-decision-trees.html).
+Следующий шаг: [деревья поиска неисправностей]({{ '/ru/docs/troubleshooting/diagnose/' | relative_url }}).

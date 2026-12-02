@@ -5,9 +5,11 @@ title: "Troubleshooting Trees"
 description: "Structured troubleshooting paths for crashes, freezes, network issues, and unstable performance."
 lang: en
 translation_key: troubleshooting-decision-trees
-permalink: /docs/15-troubleshooting-decision-trees.html
+permalink: /docs/troubleshooting/diagnose/
 last_checked: 2026-11-03
 applicable_to: Windows 11, Windows 10 (legacy), NVIDIA, AMD, Intel GPU and CPU
+redirect_from:
+  - /docs/15-troubleshooting-decision-trees.html
 ---
 
 
@@ -55,7 +57,7 @@ Find the symptom, follow one decision tree, and test one fix at a time.
    - **No:** Continue to the background-activity check.
 3. **Does it coincide with recording, browser video, downloads, or overlays?**
    - **Yes:** Pause downloads and test with one overlay disabled at a time.
-   - **No:** Capture frame times and use [Find the Bottleneck](02-find-the-bottleneck.html) to identify the limiting component.
+   - **No:** Capture frame times and use [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}) to identify the limiting component.
 
 | Pattern | Likely cause |
 | --- | --- |
@@ -116,7 +118,7 @@ Find the symptom, follow one decision tree, and test one fix at a time.
    - **No:** Mark it inconclusive and repeat the test; do not claim a gain.
    - **Yes:** Keep the change only if stability, frame times, and image quality also meet your goal.
 3. **Is the original bottleneck still unclear?**
-   - **Yes:** Repeat [Find the Bottleneck](02-find-the-bottleneck.html) before trying another tweak.
+   - **Yes:** Repeat [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}) before trying another tweak.
    - **No:** Record the final result and rollback path.
 
 ---
@@ -138,7 +140,7 @@ Undo the latest change before following another branch if it worsens performance
 
 ## Related guides
 
-- [Benchmark Templates](16-benchmark-templates.html)
-- [Find the Bottleneck](02-find-the-bottleneck.html)
-- [Temperatures and Stability](10-temperatures-stability.html)
-- [Drivers and Updates](04-drivers-and-updates.html)
+- [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }})
+- [Temperatures and Stability]({{ '/docs/hardware/temperatures/' | relative_url }})
+- [Drivers and Updates]({{ '/docs/windows/drivers/' | relative_url }})

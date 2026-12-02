@@ -65,7 +65,7 @@ jobs:
 
 
       - name: Validate content metadata and generated routes
-        run: bundle exec ruby scripts/check-content.rb --built --routes
+        run: bundle exec ruby scripts/check-content.rb --built
 
       - name: Validate sitemap and crawler instructions
         run: |

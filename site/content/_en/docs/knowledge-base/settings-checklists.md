@@ -5,7 +5,9 @@ title: "Quick-Start Presets"
 description: "Starting optimization checklists for common gaming PC configurations."
 lang: en
 translation_key: quick-start-presets
-permalink: /docs/14-quick-start-presets.html
+permalink: /docs/knowledge-base/settings-checklists/
+redirect_from:
+  - /docs/14-quick-start-presets.html
 ---
 
 
@@ -18,7 +20,7 @@ Use a preset to get reliable results without random tweaking. Pick the closest h
 1. Choose the preset that matches your PC and problem.
 2. Apply one step.
 3. Test it with the same scene and settings.
-4. Record the result using [Benchmark Templates](16-benchmark-templates.html).
+4. Record the result using [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 5. Keep the change only if it improves performance or stability without side effects.
 
 ## Choose a preset
@@ -27,8 +29,8 @@ Use a preset to get reliable results without random tweaking. Pick the closest h
 | --- | --- |
 | Low FPS in demanding scenes | [Entry-Level PC](#entry-level-pc) or [Mid-Range PC](#mid-range-pc) |
 | Stutter after long sessions | [Gaming Laptop](#gaming-laptop) or [High-Refresh PC](#high-refresh-pc) |
-| Random crashes after tuning | Stop preset changes and use [Temperatures & Stability](10-temperatures-stability.html) |
-| Unclear bottleneck | Start with [Find the Bottleneck](02-find-the-bottleneck.html) |
+| Random crashes after tuning | Stop preset changes and use [Temperatures & Stability]({{ '/docs/hardware/temperatures/' | relative_url }}) |
+| Unclear bottleneck | Start with [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}) |
 
 ---
 
@@ -112,4 +114,4 @@ Use a preset to get reliable results without random tweaking. Pick the closest h
 
 ## Next step
 
-[Troubleshooting Trees](15-troubleshooting-decision-trees.html)
+[Troubleshooting Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }})

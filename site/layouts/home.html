@@ -9,7 +9,7 @@ layout: default
     <h1>{{ t.title | escape }} <span>{{ t.accent | escape }}</span></h1>
     <p class="hero-subtitle">{{ t.intro | escape }}</p>
     <div class="hero-actions">
-      <a class="button button-primary" href="{{ prefix | append: '/docs/start-here.html' | relative_url }}">{{ t.cta | escape }} <span aria-hidden="true">→</span></a>
+      <a class="button button-primary" href="{{ prefix | append: '/docs/start/start-here/' | relative_url }}">{{ t.cta | escape }} <span aria-hidden="true">→</span></a>
       <a class="button button-secondary" href="{{ prefix | append: '/docs/' | relative_url }}">{{ t.secondary | escape }}</a>
     </div>
   </div>
@@ -56,4 +56,4 @@ layout: default
   </div>
   {% if t.downloadNote != '' %}<p class="home-note">{{ t.downloadNote | escape }}</p>{% endif %}
 </section>
-<section class="home-principle"><h2>{{ t.noteTitle | escape }}</h2><div><p>{{ t.note | escape }}</p><a href="{{ prefix | append: '/docs/windows-10-legacy.html' | relative_url }}">{{ t.legacy | escape }} →</a></div></section>
+<section class="home-principle"><h2>{{ t.noteTitle | escape }}</h2><div><p>{{ t.note | escape }}</p><a href="{{ prefix | append: '/docs/windows/windows-10/' | relative_url }}">{{ t.legacy | escape }} →</a></div></section>

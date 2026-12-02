@@ -5,8 +5,10 @@ title: "Источники и доказательства"
 description: "Иерархия источников, проверка технических утверждений и маркировка рекомендаций."
 lang: ru
 translation_key: sources
-permalink: /ru/docs/sources.html
+permalink: /ru/docs/knowledge-base/sources/
 applicable_to: Все руководства проекта
+redirect_from:
+  - /ru/docs/sources.html
 ---
 
 Каждую рекомендацию следует связывать с официальной документацией, воспроизводимыми замерами или явно обозначенным сообщением сообщества.
@@ -37,10 +39,10 @@ applicable_to: Все руководства проекта
 4. Изменяй одну настройку за раз и фиксируй условия проверки.
 5. Если утверждение не подтверждено, не выдавай его за проверенный результат.
 
-Дата проверки источника не равнозначна результатам собственного бенчмарка. См. [методику]({{ '/ru/docs/methodology.html' | relative_url }}) и [шаблон замеров]({{ '/ru/docs/16-benchmark-templates.html' | relative_url }}).
+Дата проверки источника не равнозначна результатам собственного бенчмарка. См. [методику]({{ '/ru/docs/benchmarks/methodology/' | relative_url }}) и [шаблон замеров]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ## Сообщить об ошибке
 
 Если источник устарел или рекомендация не подтверждена, [создай issue]({{ site.data.links.new_issue }}) со ссылкой на более точный источник.
 
-[Английская версия]({{ '/docs/sources.html' | relative_url }}).
+[Английская версия]({{ '/docs/knowledge-base/sources/' | relative_url }}).

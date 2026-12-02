@@ -5,7 +5,9 @@ title: "Optimization Tools"
 description: "Evaluate third-party optimization tools based on evidence, risks, and measurable results."
 lang: en
 translation_key: optimization-tools-evidence
-permalink: /docs/18-optimization-tools-evidence.html
+permalink: /docs/utilities/optimization-tools/
+redirect_from:
+  - /docs/18-optimization-tools-evidence.html
 ---
 
 > A third-party tool can publish a claim, documentation, and code. Independent testing confirms the actual effect. This guide requires all three layers before citing an FPS or latency number.
@@ -40,13 +42,13 @@ If any action or rollback cannot be verified, do not run the tool on a gaming PC
 
 ## Safer alternatives
 
-- Diagnose the bottleneck with [Find the Bottleneck](02-find-the-bottleneck.html).
+- Diagnose the bottleneck with [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}).
 - Change supported in-game, Windows, or driver settings directly and one at a time.
-- Record results using [Benchmark Templates](16-benchmark-templates.html).
+- Record results using [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 - Never disable Defender, Firewall, Windows Update, or anti-cheat protections for a performance claim.
 
 ---
 
 ## Next step
 
-[AI, Software & Disk Cleanup](19-ai-software-and-disk-cleanup.html)
+[AI, Software & Disk Cleanup]({{ '/docs/windows/disk-cleanup/' | relative_url }})

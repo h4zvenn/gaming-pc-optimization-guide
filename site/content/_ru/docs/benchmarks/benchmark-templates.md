@@ -5,12 +5,14 @@ title: "Шаблоны бенчмарков"
 description: "Проводи повторяемые тесты производительности и сравнивай результаты до и после изменений."
 lang: ru
 translation_key: benchmark-templates
-permalink: /ru/docs/16-benchmark-templates.html
+permalink: /ru/docs/benchmarks/benchmark-templates/
+redirect_from:
+  - /ru/docs/16-benchmark-templates.html
 ---
 
 Используй одну и ту же версию игры, сцену, настройки и метод измерения до и после каждого изменения. Результат должен повторяться.
 
-> Это русская версия [английского руководства Benchmark Templates](../../docs/16-benchmark-templates.html). Не сравнивай метрики, рассчитанные разными инструментами или по разным определениям.
+> Это русская версия [английского руководства Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}). Не сравнивай метрики, рассчитанные разными инструментами или по разным определениям.
 
 ## Метрики
 
@@ -153,7 +155,7 @@ permalink: /ru/docs/16-benchmark-templates.html
 
 ## Связанные руководства
 
-- [Поиск узкого места](02-find-the-bottleneck.html)
-- [Температуры и стабильность](10-temperatures-stability.html)
-- [Поиск неисправностей](15-troubleshooting-decision-trees.html)
-- [Инструменты оптимизации — EN](../../docs/18-optimization-tools-evidence.html)
+- [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }})
+- [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
+- [Поиск неисправностей]({{ '/ru/docs/troubleshooting/diagnose/' | relative_url }})
+- [Инструменты оптимизации — EN]({{ '/docs/utilities/optimization-tools/' | relative_url }})

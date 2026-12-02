@@ -5,12 +5,14 @@ title: "Чего не следует делать"
 description: "Избегай рискованных и неподтверждённых способов ускорения Windows 11 и игр."
 lang: ru
 translation_key: what-not-to-do
-permalink: /ru/docs/11-what-not-to-do.html
+permalink: /ru/docs/troubleshooting/mistakes/
+redirect_from:
+  - /ru/docs/11-what-not-to-do.html
 ---
 
 Не применяй твик, если его назначение, влияние на защиту или способ отката неясны.
 
-> Это русская версия [английского руководства What Not To Do](../../docs/11-what-not-to-do.html).
+> Это русская версия [английского руководства What Not To Do]({{ '/docs/troubleshooting/mistakes/' | relative_url }}).
 
 ## Не делай этого ради FPS
 
@@ -30,14 +32,14 @@ permalink: /ru/docs/11-what-not-to-do.html
 
 ## Разгон и андервольтинг
 
-PBO, Curve Optimizer, разгон CPU/GPU и андервольтинг могут вызывать ошибки, WHEA, сбросы драйвера, вылеты и повреждение данных. Не используй чужие значения. Сначала изучи риск, условия гарантии, тестирование стабильности и откат в [руководстве BIOS и оборудования — EN](../../docs/03-bios-and-hardware.html) и [руководстве температур — RU](10-temperatures-stability.html).
+PBO, Curve Optimizer, разгон CPU/GPU и андервольтинг могут вызывать ошибки, WHEA, сбросы драйвера, вылеты и повреждение данных. Не используй чужие значения. Сначала изучи риск, условия гарантии, тестирование стабильности и откат в [руководстве BIOS и оборудования — EN]({{ '/docs/hardware/bios-memory/' | relative_url }}) и [руководстве температур — RU]({{ '/ru/docs/hardware/temperatures/' | relative_url }}).
 
 ## Безопасный порядок
 
-1. Найди ограничение в [диагностике узкого места — RU](02-find-the-bottleneck.html).
+1. Найди ограничение в [диагностике узкого места — RU]({{ '/ru/docs/start/bottleneck/' | relative_url }}).
 2. Выбери одну настройку, связанную с симптомом.
 3. Запиши исходное значение и подготовь откат.
-4. Сравни одинаковые игровые сцены по [шаблону бенчмарка — RU](16-benchmark-templates.html).
+4. Сравни одинаковые игровые сцены по [шаблону бенчмарка — RU]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 5. Откати настройку при ухудшении стабильности или отсутствии повторяемого результата.
 
 ## Проверка результата
@@ -53,6 +55,6 @@ PBO, Curve Optimizer, разгон CPU/GPU и андервольтинг мог�
 
 ## Связанные руководства
 
-- [Службы и безопасность](08-services-and-security.html)
-- [Базовая защита Windows — EN](../../docs/13-security-hardening-baseline.html)
-- [Деревья поиска неисправностей — RU](15-troubleshooting-decision-trees.html)
+- [Службы и безопасность]({{ '/ru/docs/windows/services/' | relative_url }})
+- [Базовая защита Windows — EN]({{ '/docs/windows/security/' | relative_url }})
+- [Деревья поиска неисправностей — RU]({{ '/ru/docs/troubleshooting/diagnose/' | relative_url }})

@@ -5,7 +5,9 @@ title: "Настройки CPU и GPU Intel"
 description: "Настройка профилей памяти, лимитов CPU, драйверов Intel Arc, XeSS и Resizable BAR по характеристикам конкретных моделей."
 lang: ru
 translation_key: hardware-intel
-permalink: /ru/docs/hardware/intel.html
+permalink: /ru/docs/hardware/intel/
+redirect_from:
+  - /ru/docs/hardware/intel.html
 ---
 
 При изменении настроек Intel сверяйся с руководством к материнской плате и характеристиками конкретных CPU и GPU. Для исходных тестов оставляй стандартные лимиты мощности и напряжения процессора.
@@ -50,11 +52,11 @@ permalink: /ru/docs/hardware/intel.html
 
 ## Связанные руководства
 
-- [BIOS и оборудование](../03-bios-and-hardware.html)
-- [Настройки графики](../06-gpu-settings.html)
-- [Драйверы и обновления](../04-drivers-and-updates.html)
-- [Температуры и стабильность](../10-temperatures-stability.html)
-- [Шаблоны измерений](../16-benchmark-templates.html)
+- [BIOS и оборудование]({{ '/ru/docs/hardware/bios-memory/' | relative_url }})
+- [Настройки графики]({{ '/ru/docs/graphics/gpu-settings/' | relative_url }})
+- [Драйверы и обновления]({{ '/ru/docs/windows/drivers/' | relative_url }})
+- [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
+- [Шаблоны измерений]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
 
 ## Официальные источники
 

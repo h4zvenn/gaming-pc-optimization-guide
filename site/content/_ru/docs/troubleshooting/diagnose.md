@@ -5,12 +5,14 @@ title: "Деревья поиска неисправностей"
 description: "Выбери диагностический маршрут для низкого FPS, подёргиваний, сбоев, высокой задержки или отсутствия улучшений."
 lang: ru
 translation_key: troubleshooting-decision-trees
-permalink: /ru/docs/15-troubleshooting-decision-trees.html
+permalink: /ru/docs/troubleshooting/diagnose/
+redirect_from:
+  - /ru/docs/15-troubleshooting-decision-trees.html
 ---
 
 Выбери маршрут по симптому и проверяй только одну причину за раз.
 
-> Это русская версия [английского руководства Troubleshooting Trees](../../docs/15-troubleshooting-decision-trees.html). Для точного сравнения используй одинаковую сцену и настройки игры.
+> Это русская версия [английского руководства Troubleshooting Trees]({{ '/docs/troubleshooting/diagnose/' | relative_url }}). Для точного сравнения используй одинаковую сцену и настройки игры.
 
 ## Как пользоваться
 
@@ -41,7 +43,7 @@ permalink: /ru/docs/15-troubleshooting-decision-trees.html
    - **Нет:** Проверь фоновые задачи.
 3. **Подёргивания совпадают с записью видео, браузером, загрузками или оверлеями?**
    - **Да:** Приостанови загрузки и отключай оверлеи по одному для сравнения.
-   - **Нет:** Запиши время кадра и следуй [диагностике узкого места](02-find-the-bottleneck.html).
+   - **Нет:** Запиши время кадра и следуй [диагностике узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }}).
 
 ## Вылеты и чёрный экран
 
@@ -76,7 +78,7 @@ permalink: /ru/docs/15-troubleshooting-decision-trees.html
    - **Нет:** Повтори тест и отметь результат как неопределённый.
    - **Да:** Оставляй настройку, только если время кадра, изображение и стабильность тоже приемлемы.
 3. **Причина проблемы всё ещё неясна?**
-   - **Да:** Повтори [поиск узкого места](02-find-the-bottleneck.html), прежде чем пробовать новый твик.
+   - **Да:** Повтори [поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }}), прежде чем пробовать новый твик.
    - **Нет:** Запиши итог и способ отката.
 
 ## Проверка результата
@@ -89,7 +91,7 @@ permalink: /ru/docs/15-troubleshooting-decision-trees.html
 
 ## Связанные руководства
 
-- [Поиск узкого места](02-find-the-bottleneck.html)
-- [Температуры и стабильность](10-temperatures-stability.html)
-- [Шаблоны бенчмарков](16-benchmark-templates.html)
-- [Драйверы и обновления — EN](../../docs/04-drivers-and-updates.html)
+- [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }})
+- [Температуры и стабильность]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
+- [Шаблоны бенчмарков]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Драйверы и обновления — EN]({{ '/docs/windows/drivers/' | relative_url }})

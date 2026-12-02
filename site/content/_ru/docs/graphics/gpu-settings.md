@@ -5,12 +5,14 @@ title: "Настройки видеокарты"
 description: "Настрой графику, синхронизацию, ограничение FPS и масштабирование изображения отдельно для каждой игры."
 lang: ru
 translation_key: gpu-settings
-permalink: /ru/docs/06-gpu-settings.html
+permalink: /ru/docs/graphics/gpu-settings/
+redirect_from:
+  - /ru/docs/06-gpu-settings.html
 ---
 
 Используй настройки драйвера отдельно для каждой игры. Сначала проверь параметры самой игры, затем меняй одну настройку за раз и сравнивай результат.
 
-> Это русская версия [английского руководства GPU Settings](../../docs/06-gpu-settings.html). Названия параметров оставлены на английском, если так они отображаются в интерфейсе.
+> Это русская версия [английского руководства GPU Settings]({{ '/docs/graphics/gpu-settings/' | relative_url }}). Названия параметров оставлены на английском, если так они отображаются в интерфейсе.
 
 ## Перед началом
 
@@ -59,9 +61,9 @@ VRR может называться G-SYNC, G-SYNC Compatible, FreeSync или A
 
 Параметры, названия функций и способы отката зависят от видеокарты:
 
-- [Настройки NVIDIA]({{ '/ru/docs/hardware/nvidia.html' | relative_url }}): NVIDIA App/Control Panel, Reflex, DLSS и G-SYNC.
-- [Настройки AMD]({{ '/ru/docs/hardware/amd.html' | relative_url }}): Adrenalin, Anti-Lag, FSR, FreeSync и Smart Access Memory.
-- [Настройки Intel]({{ '/ru/docs/hardware/intel.html' | relative_url }}): графическое ПО Intel, XeSS и Resizable BAR.
+- [Настройки NVIDIA]({{ '/ru/docs/hardware/nvidia/' | relative_url }}): NVIDIA App/Control Panel, Reflex, DLSS и G-SYNC.
+- [Настройки AMD]({{ '/ru/docs/hardware/amd/' | relative_url }}): Adrenalin, Anti-Lag, FSR, FreeSync и Smart Access Memory.
+- [Настройки Intel]({{ '/ru/docs/hardware/intel/' | relative_url }}): графическое ПО Intel, XeSS и Resizable BAR.
 
 ### Апскейлинг и генерация кадров
 
@@ -81,9 +83,9 @@ Frame Generation может увеличить отображаемый FPS, н�
 
 ## Связанные руководства
 
-- [Поиск узкого места](02-find-the-bottleneck.html)
-- [Температуры и стабильность — EN](10-temperatures-stability.html)
-- [Шаблоны бенчмарков — EN](16-benchmark-templates.html)
-- [Настройки NVIDIA]({{ '/ru/docs/hardware/nvidia.html' | relative_url }})
-- [Настройки AMD]({{ '/ru/docs/hardware/amd.html' | relative_url }})
-- [Настройки Intel]({{ '/ru/docs/hardware/intel.html' | relative_url }})
+- [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }})
+- [Температуры и стабильность — EN]({{ '/ru/docs/hardware/temperatures/' | relative_url }})
+- [Шаблоны бенчмарков — EN]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }})
+- [Настройки NVIDIA]({{ '/ru/docs/hardware/nvidia/' | relative_url }})
+- [Настройки AMD]({{ '/ru/docs/hardware/amd/' | relative_url }})
+- [Настройки Intel]({{ '/ru/docs/hardware/intel/' | relative_url }})

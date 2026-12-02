@@ -5,12 +5,14 @@ title: "Температуры и стабильность"
 description: "Проверь температуры, троттлинг, охлаждение и стабильность компонентов игрового ПК на Windows 11."
 lang: ru
 translation_key: temperatures-stability
-permalink: /ru/docs/10-temperatures-stability.html
+permalink: /ru/docs/hardware/temperatures/
+redirect_from:
+  - /ru/docs/10-temperatures-stability.html
 ---
 
 Высокая температура важна, когда она сопровождается снижением частот, троттлингом, нестабильностью или заметным падением производительности.
 
-> Это русская версия [английского руководства Temperatures & Stability](../../docs/10-temperatures-stability.html). У разных моделей разные датчики и температурные пределы.
+> Это русская версия [английского руководства Temperatures & Stability]({{ '/docs/hardware/temperatures/' | relative_url }}). У разных моделей разные датчики и температурные пределы.
 
 ## Перед началом
 
@@ -120,8 +122,8 @@ NVMe SSD может нагреваться при установке игр, р�
 
 ## Связанные руководства
 
-- [Поиск узкого места](02-find-the-bottleneck.html)
-- [BIOS и оборудование — EN](03-bios-and-hardware.html)
-- [Настройки CPU AMD]({{ '/ru/docs/hardware/amd.html' | relative_url }})
-- [Настройки CPU Intel]({{ '/ru/docs/hardware/intel.html' | relative_url }})
-- [Шаблоны бенчмарков — EN](../../docs/16-benchmark-templates.html)
+- [Поиск узкого места]({{ '/ru/docs/start/bottleneck/' | relative_url }})
+- [BIOS и оборудование — EN]({{ '/ru/docs/hardware/bios-memory/' | relative_url }})
+- [Настройки CPU AMD]({{ '/ru/docs/hardware/amd/' | relative_url }})
+- [Настройки CPU Intel]({{ '/ru/docs/hardware/intel/' | relative_url }})
+- [Шаблоны бенчмарков — EN]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }})

@@ -16,7 +16,7 @@ permalink: /ru/docs/games/cs2/config/
 2. В Steam открой папку установленных файлов CS2. Помести файл в `game/csgo/cfg/` под именем `cs2-autoexec.cfg` без расширения `.txt`.
 3. Открой его в текстовом редакторе. Убери `//` только перед нужной командой. Для ограничения FPS подбери значение по своим замерам. Число 144 приведено для примера.
 4. Включи консоль разработчика в игре. В тренировочной сессии введи `exec cs2-autoexec.cfg`. Если команда не поддерживается, снова закомментируй её.
-5. Сравни минимум три одинаковых прогона до и после изменения по [шаблону замеров]({{ '/ru/docs/16-benchmark-templates.html' | relative_url }}).
+5. Сравни минимум три одинаковых прогона до и после изменения по [шаблону замеров]({{ '/ru/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 ## Как отменить изменение
 
@@ -28,4 +28,4 @@ permalink: /ru/docs/games/cs2/config/
 
 - [Обновления Counter-Strike](https://www.counter-strike.net/news/updates)
 - [Консоль разработчика в Steam Support](https://help.steampowered.com/en/faqs/view/4700-D10E-26BE-DDDD)
-- [Настройки и производительность CS2]({{ '/ru/docs/games/cs2.html' | relative_url }})
+- [Настройки и производительность CS2]({{ '/ru/docs/games/cs2/' | relative_url }})

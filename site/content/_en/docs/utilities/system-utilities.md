@@ -5,10 +5,12 @@ title: System Utilities
 layout: doc
 lang: en
 description: "Diagnostic utilities for memory, processes, temperatures, frame times and driver latency."
-permalink: /docs/tools.html
+permalink: /docs/utilities/system-utilities/
+redirect_from:
+  - /docs/tools.html
 ---
 
-Free tools for measuring what your PC is doing. They show data. They do not make a PC faster by themselves, so test every change with the [Benchmark Templates]({{ '/docs/16-benchmark-templates.html' | relative_url }}).
+Free tools for measuring what your PC is doing. They show data. They do not make a PC faster by themselves, so test every change with the [Benchmark Templates]({{ '/docs/benchmarks/benchmark-templates/' | relative_url }}).
 
 > **Note:** Download these tools only from the official pages linked below. Avoid "RAM booster" clones and repacks.
 
@@ -75,6 +77,6 @@ How to test:
 
 - **Process Explorer** replaces Task Manager when you need to see what a process is doing.
 - **Resource Monitor** replaces the old DiskMon for disk activity (Disk tab).
-- **Wireshark** is for advanced network analysis. Most players only need the steps in [Network & Wi-Fi]({{ '/docs/20-network-and-wifi.html' | relative_url }}).
+- **Wireshark** is for advanced network analysis. Most players only need the steps in [Network & Wi-Fi]({{ '/docs/network/ping-wifi/' | relative_url }}).
 
-Related guides: [Find the Bottleneck]({{ '/docs/02-find-the-bottleneck.html' | relative_url }}) and [Temperatures & Stability]({{ '/docs/10-temperatures-stability.html' | relative_url }}).
+Related guides: [Find the Bottleneck]({{ '/docs/start/bottleneck/' | relative_url }}) and [Temperatures & Stability]({{ '/docs/hardware/temperatures/' | relative_url }}).
