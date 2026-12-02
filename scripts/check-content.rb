@@ -101,15 +101,15 @@ if ARGV.include?('--built')
   routes.each do |output, path|
     next unless File.file?("_site#{output}")
     html = File.read("_site#{output}", encoding: 'utf-8')
-    sidebar = html[/<aside class="doc-nav"[^>]*>(.*?)<\/aside>/m, 1]
-    next unless sidebar
-    errors << "#{path}: removed guide search is present" if sidebar.include?('guide-filter') || sidebar.include?('guide-search')
-    links = sidebar.scan(/<a\b[^>]*\bhref="([^"]+)"/).flatten
-    links.tally.each do |href, count|
-      errors << "#{path}: duplicate sidebar destination #{href}" if count > 1
-    end
-    errors << "#{path}: multiple current sidebar links" if sidebar.scan('aria-current="page"').size > 1
+    errors << "#{path}: removed sidebar or search is present" if html.match?(/class="[^"]*\b(?:doc-nav|guide-menu|guide-search)\b/) || html.include?('id="guide-filter"')
     errors << "#{path}: removed article outline is present" if html.match?(/class="[^"]*\b(?:article-toc|on-this-page)\b/)
+    related = html[/<nav class="related-guides"[^>]*>(.*?)<\/nav>/m, 1]
+    if related
+      links = related.scan(/<a\b[^>]*\bhref="([^"]+)"/).flatten
+      errors << "#{path}: duplicate related guide" unless links.uniq == links
+      canonical = "/trionix-gaming#{output.delete_suffix('index.html')}"
+      errors << "#{path}: related guide links to itself" if links.include?(canonical)
+    end
   end
 end
 
